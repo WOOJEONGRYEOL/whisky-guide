@@ -636,7 +636,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 @media (max-width: 820px) {
   .container { padding: 0 18px; }
   .header-inner { gap: 8px 10px; padding-top: 8px; padding-bottom: 6px; }
-  .nav { order: 3; width: 100%; margin-left: 0; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
+  .nav { order: 3; width: 100%; margin-left: 0; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; -ms-overflow-style: none; -webkit-overflow-scrolling: touch; }
+  .nav::-webkit-scrollbar { display: none; }
   .nav a, .nav-compare { padding: 7px 11px; font-size: .86rem; }
   .theme-toggle { margin-left: auto; }
   .hero { padding: 40px 0 44px; }
