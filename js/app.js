@@ -4,6 +4,11 @@
 (function () {
   'use strict';
 
+  // 진단용: 발생한 JS 오류를 window.__errors 에 기록한다 (검증·디버깅 공용).
+  window.__errors = window.__errors || [];
+  window.addEventListener('error', function (e) { window.__errors.push(String((e && e.message) || e)); });
+  window.addEventListener('unhandledrejection', function (e) { window.__errors.push('unhandledrejection: ' + String(e && e.reason)); });
+
   const DOC = window.WHISKY_DATA || { whiskies: [] };
   const WHISKIES = DOC.whiskies.slice();
   const BY_ID = new Map(WHISKIES.map(w => [w.id, w]));
@@ -94,7 +99,7 @@
     const accent = REGION_COLORS[w.region] || '#b4561b';
     const sh = SHAPES[shapeOf(w)];
     const capColor = w.price_tier === '하이엔드' ? '#2a2320' : (w.price_tier === '프리미엄' ? '#3b2c20' : '#59432e');
-    const dname = shortDist(w).slice(0, 11);
+    const dname = shortDist(w).replace(/^The\s+/i, '').slice(0, 12);
     const line2 = ageText(w);
     const line3 = abvText(w);
     return '<svg class="' + (opts.cls || 'bottle-svg') + '" viewBox="0 0 120 210" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">' +

@@ -184,7 +184,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   line-height: 1.12; letter-spacing: -.025em; font-weight: 800;
   text-wrap: balance;
 }
-.h1-dot { color: var(--gold); }
+.h1-dot { color: var(--gold); margin: 0 .06em; }
 .h1-accent { display: inline-block; color: var(--accent); }
 .hero-lead { margin-top: 18px; font-size: 1.08rem; color: var(--ink-2); max-width: 62ch; line-height: 1.75; }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
