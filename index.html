@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>위스키 도감 · 내게 맞는 위스키 파인더</title>
-<meta name="description" content="110종 위스키를 사진·5축 맛 프로파일·제조 방식으로 탐색하고, 내 입맛에 맞는 위스키를 찾아보는 인터랙티브 위스키 도감.">
+<title>주류 도감 · 위스키 · 맥주 · 와인 · 사케 취향 파인더</title>
+<meta name="description" content="위스키 110종·맥주 58종·와인 54종·사케 45종을 사진·5축 맛 프로파일·제조 방식으로 탐색하고, 내 입맛에 맞는 한 잔을 찾아보는 인터랙티브 주류 도감.">
 <meta name="theme-color" content="#1d1712">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="위스키 도감">
+<meta property="og:site_name" content="주류 도감">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="위스키 도감 · 내게 맞는 위스키 파인더">
-<meta property="og:description" content="110종 위스키의 사진·맛·가격대·제조 방식을 한눈에. 5축 취향 슬라이더로 내게 맞는 한 병을 찾아보세요.">
+<meta property="og:title" content="주류 도감 · 위스키 · 맥주 · 와인 · 사케 취향 파인더">
+<meta property="og:description" content="위스키·맥주·와인·사케 267종의 사진·맛·가격대·제조 방식을 한눈에. 5축 취향 슬라이더로 내게 맞는 한 잔을 찾아보세요.">
 <meta property="og:url" content="https://woojeongryeol.github.io/whisky-guide/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="위스키 도감 · 내게 맞는 위스키 파인더">
-<meta name="twitter:description" content="110종 위스키를 사진·맛·제조 방식으로 탐색하고 내 입맛에 맞는 한 병을 찾아보세요.">
+<meta name="twitter:title" content="주류 도감 · 위스키 · 맥주 · 와인 · 사케 취향 파인더">
+<meta name="twitter:description" content="위스키·맥주·와인·사케를 사진과 5축 맛 프로파일로 탐색하는 통합 주류 도감.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1712'/%3E%3Cpath d='M24 8h16v6h-3v12c6 4 9 10 9 18v8c0 4-3 7-7 7H25c-4 0-7-3-7-7v-8c0-8 3-14 9-18V14h-3z' fill='%23e0913f'/%3E%3Crect x='22' y='36' width='20' height='14' rx='2' fill='%23f6f2ea'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/styles.css?v=20261218c">
+<link rel="stylesheet" href="css/styles.css?v=20261218d">
 <script>
   // 첫 페인트 전에 저장된 테마를 적용해 깜빡임을 막는다.
   (function () {
@@ -27,16 +27,16 @@
   })();
 </script>
 </head>
-<body>
+<body data-cat="whisky">
 <a class="skip-link" href="#explore">본문으로 건너뛰기</a>
 
 <header class="site-header" id="siteHeader">
   <div class="container header-inner">
-    <a class="brand" href="#top" aria-label="위스키 도감 홈">
+    <a class="brand" href="#top" aria-label="주류 도감 홈">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 32 40" width="22" height="28"><path d="M11 2h10v4h-2v7c4 2.6 6 6.4 6 11v7c0 2.6-2 4.6-4.6 4.6H11.6C9 35.6 7 33.6 7 31v-7c0-4.6 2-8.4 6-11V6h-2z" fill="currentColor"/><rect x="10" y="22" width="12" height="8" rx="1.5" fill="#fff" opacity=".85"/></svg>
       </span>
-      <span class="brand-text"><strong>위스키 도감</strong><small>Whisky Guide &amp; Finder</small></span>
+      <span class="brand-text"><strong>주류 도감</strong><small>Drinks Guide &amp; Finder</small></span>
     </a>
     <nav class="nav" aria-label="주 메뉴">
       <a href="#explore">도감 탐색</a>
@@ -54,24 +54,36 @@
   </div>
 </header>
 
+<!-- 주종 전환 탭 -->
+<div class="cat-bar" id="catBar">
+  <div class="container">
+    <div class="cat-tabs" id="catTabs" role="tablist" aria-label="주종 선택">
+      <button type="button" class="cat-tab active" role="tab" aria-selected="true" data-cat="whisky"><span class="cat-emoji" aria-hidden="true">🥃</span><span class="cat-name">위스키</span></button>
+      <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="beer"><span class="cat-emoji" aria-hidden="true">🍺</span><span class="cat-name">맥주</span></button>
+      <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="wine"><span class="cat-emoji" aria-hidden="true">🍷</span><span class="cat-name">와인</span></button>
+      <button type="button" class="cat-tab" role="tab" aria-selected="false" data-cat="sake"><span class="cat-emoji" aria-hidden="true">🍶</span><span class="cat-name">사케</span></button>
+    </div>
+  </div>
+</div>
+
 <main id="top">
   <!-- 히어로 -->
   <section class="hero" id="hero">
     <div class="hero-glow" aria-hidden="true"></div>
     <div class="container hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow">SINGLE MALT · BOURBON · BLENDED · WORLD</p>
-        <h1>위스키 도감 <span class="h1-dot">·</span> <span class="h1-accent">내게 맞는 위스키 파인더</span></h1>
-        <p class="hero-lead">110종의 스카치·아메리칸·아이리시·재패니즈·월드 위스키를 <strong>사진</strong>, <strong>5축 맛 프로파일</strong>, <strong>제조 방식</strong>으로 살펴보고 내 입맛에 맞는 한 병을 찾아보세요.</p>
+        <p class="eyebrow" id="heroEyebrow"></p>
+        <h1 id="heroTitle"></h1>
+        <p class="hero-lead" id="heroLead"></p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#finder">취향 파인더 시작</a>
           <a class="btn btn-ghost" href="#explore">도감 둘러보기</a>
         </div>
         <dl class="hero-stats" id="heroStats">
-          <div><dt>수록 위스키</dt><dd id="statCount">110</dd></div>
-          <div><dt>실사 사진 (Wikimedia)</dt><dd id="statPhotos">110</dd></div>
-          <div><dt>증류소</dt><dd id="statDistilleries">—</dd></div>
-          <div><dt>산지</dt><dd id="statRegions">—</dd></div>
+          <div><dt id="statCountLabel">수록 위스키</dt><dd id="statCount">110</dd></div>
+          <div><dt id="statPhotosLabel">실사 사진 (Wikimedia)</dt><dd id="statPhotos">110</dd></div>
+          <div><dt id="statProducerLabel">증류소</dt><dd id="statDistilleries">—</dd></div>
+          <div><dt id="statRegionsLabel">산지</dt><dd id="statRegions">—</dd></div>
         </dl>
       </div>
       <div class="hero-visual" aria-hidden="true">
@@ -86,60 +98,28 @@
     <div class="container">
       <div class="section-head">
         <div>
-          <p class="eyebrow">EXPLORE THE COLLECTION</p>
-          <h2>위스키 탐색 &amp; 교차 필터</h2>
-          <p class="section-desc">종류 · 산지 · 캐스크 · 가격대 · 피트 유무 · 키워드를 조합해 110종을 즉시 걸러냅니다. 카드의 <strong>비교 담기</strong>로 최대 3병을 나란히 비교할 수 있어요.</p>
+          <p class="eyebrow" id="exploreEyebrow">EXPLORE THE COLLECTION</p>
+          <h2 id="exploreTitle">위스키 탐색 &amp; 교차 필터</h2>
+          <p class="section-desc" id="exploreDesc"></p>
         </div>
       </div>
 
       <div class="toolbar" role="search">
         <div class="search-wrap">
           <span class="search-icon" aria-hidden="true">⌕</span>
-          <input type="search" id="searchInput" placeholder="위스키 · 증류소 · 키워드 검색 (한글/영문, 예: 셰리, 피트, Islay)" aria-label="위스키 검색" autocomplete="off">
+          <input type="search" id="searchInput" placeholder="" aria-label="검색" autocomplete="off">
         </div>
-        <div class="filter-grid">
-          <label class="field"><span>종류</span>
-            <select id="fType"><option value="">전체 종류</option></select>
-          </label>
-          <label class="field"><span>산지</span>
-            <select id="fRegion"><option value="">전체 산지</option></select>
-          </label>
-          <label class="field"><span>캐스크</span>
-            <select id="fCask"><option value="">전체 캐스크</option></select>
-          </label>
-          <label class="field"><span>가격대</span>
-            <select id="fPrice"><option value="">전체 가격대</option></select>
-          </label>
-          <label class="field"><span>피트</span>
-            <select id="fPeat">
-              <option value="">피트 무관</option>
-              <option value="none">피트 없음</option>
-              <option value="any">피트 있음 (약~강)</option>
-              <option value="strong">강한 피트만</option>
-            </select>
-          </label>
-          <label class="field"><span>정렬</span>
-            <select id="fSort">
-              <option value="default">추천순</option>
-              <option value="name">이름 가나다순</option>
-              <option value="abv_desc">도수 높은순</option>
-              <option value="abv_asc">도수 낮은순</option>
-              <option value="price_asc">가격 낮은순</option>
-              <option value="price_desc">가격 높은순</option>
-              <option value="peat_desc">피트 강한순</option>
-            </select>
-          </label>
-        </div>
+        <div class="filter-grid" id="filterGrid"></div>
       </div>
 
       <div class="result-bar">
-        <p id="resultCount" aria-live="polite">110종 표시 중</p>
+        <p id="resultCount" aria-live="polite"></p>
         <div class="active-chips" id="activeChips"></div>
         <button type="button" class="btn btn-small btn-ghost" id="resetFilters">필터 초기화</button>
       </div>
 
       <div class="card-grid" id="whiskyGrid"></div>
-      <p class="empty-state" id="emptyState" hidden>조건에 맞는 위스키가 없습니다. 필터를 조금 넓혀 보세요. 🥃</p>
+      <p class="empty-state" id="emptyState" hidden></p>
     </div>
   </section>
 
@@ -148,9 +128,9 @@
     <div class="container">
       <div class="section-head">
         <div>
-          <p class="eyebrow">TASTE FINDER</p>
-          <h2>내게 맞는 위스키 파인더</h2>
-          <p class="section-desc">다섯 축의 맛 선호와 음용 목적 · 예산 · 도수를 고르면, 전체 110종 DB와의 코사인 유사도 + 가중 거리로 매칭률(%)을 실시간 계산해 상위 추천을 보여줍니다.</p>
+          <p class="eyebrow" id="finderEyebrow">TASTE FINDER</p>
+          <h2 id="finderTitle">내게 맞는 위스키 파인더</h2>
+          <p class="section-desc" id="finderDesc"></p>
         </div>
       </div>
 
@@ -158,41 +138,18 @@
         <form class="finder-panel panel" id="finderForm" onsubmit="return false">
           <h3 class="panel-title">내 입맛 슬라이더</h3>
           <p class="panel-sub">0 = 전혀 선호 안 함 · 100 = 아주 좋아함</p>
-          <div class="presets" id="finderPresets" role="group" aria-label="취향 프리셋">
-            <button type="button" class="chip-btn" data-preset="easy">부드러운 입문</button>
-            <button type="button" class="chip-btn" data-preset="sherry">셰리 러버</button>
-            <button type="button" class="chip-btn" data-preset="peat">피트 러버</button>
-            <button type="button" class="chip-btn" data-preset="highball">하이볼·가성비</button>
-          </div>
+          <div class="presets" id="finderPresets" role="group" aria-label="취향 프리셋"></div>
           <div class="sliders" id="flavorSliders"></div>
 
           <h3 class="panel-title">음용 목적</h3>
-          <div class="segmented" id="purposeGroup" role="radiogroup" aria-label="음용 목적">
-            <button type="button" class="seg-btn active" data-purpose="any" role="radio" aria-checked="true">무관</button>
-            <button type="button" class="seg-btn" data-purpose="입문" role="radio" aria-checked="false">입문</button>
-            <button type="button" class="seg-btn" data-purpose="니트" role="radio" aria-checked="false">니트</button>
-            <button type="button" class="seg-btn" data-purpose="하이볼" role="radio" aria-checked="false">하이볼</button>
-            <button type="button" class="seg-btn" data-purpose="선물" role="radio" aria-checked="false">선물</button>
-          </div>
+          <div class="segmented" id="purposeGroup" role="radiogroup" aria-label="음용 목적"></div>
 
           <div class="finder-selects">
             <label class="field"><span>예산대</span>
-              <select id="pBudget">
-                <option value="any">전체 예산</option>
-                <option value="5">5만원 이하</option>
-                <option value="10">10만원 이하</option>
-                <option value="20">20만원 이하</option>
-                <option value="30">30만원 이하</option>
-              </select>
+              <select id="pBudget"></select>
             </label>
             <label class="field"><span>도수 선호</span>
-              <select id="pAbv">
-                <option value="any">무관</option>
-                <option value="low">낮게 (40% 이하)</option>
-                <option value="mid">중간 (40~46%)</option>
-                <option value="high">높게 (46% 이상)</option>
-                <option value="cs">캐스크 스트렝스만</option>
-              </select>
+              <select id="pAbv"></select>
             </label>
           </div>
           <button type="button" class="btn btn-ghost btn-small" id="finderReset">취향 초기화</button>
@@ -201,7 +158,7 @@
         <div class="finder-results">
           <div class="panel radar-panel">
             <div class="radar-head">
-              <h3 class="panel-title">내 취향 vs 추천 위스키</h3>
+              <h3 class="panel-title" id="radarTitle">내 취향 vs 추천 위스키</h3>
               <div class="radar-legend">
                 <span class="lg"><i class="dot user"></i>내 취향</span>
                 <span class="lg"><i class="dot pick"></i><span id="radarPickName">1순위</span></span>
@@ -225,13 +182,13 @@
     <div class="container">
       <div class="section-head">
         <div>
-          <p class="eyebrow">HOW IT'S MADE · WHERE IT'S FROM</p>
-          <h2>제조 방식 · 산지 도감</h2>
-          <p class="section-desc">보리가 위스키가 되기까지의 6단계를 눌러 따라가 보고, 산지별 맛의 지형과 내 위스키가 어디서 왔는지 확인해 보세요.</p>
+          <p class="eyebrow" id="guideEyebrow">HOW IT'S MADE · WHERE IT'S FROM</p>
+          <h2 id="guideTitle">제조 방식 · 산지 도감</h2>
+          <p class="section-desc" id="guideDesc"></p>
         </div>
       </div>
 
-      <h3 class="sub-heading">위스키 제조 6단계 — 직접 눌러 보세요</h3>
+      <h3 class="sub-heading" id="processHeading">위스키 제조 6단계 — 직접 눌러 보세요</h3>
       <div class="process-wrap panel">
         <div class="process-diagram" id="processDiagram" aria-hidden="true"></div>
         <div class="process-steps" id="processSteps" role="tablist" aria-label="제조 6단계"></div>
@@ -239,7 +196,7 @@
       </div>
 
       <h3 class="sub-heading" id="regionGuideTitle">산지 특성 가이드</h3>
-      <p class="panel-sub region-sub">카드의 맛 경향은 수록된 위스키 DB의 5축 값을 평균낸 값입니다. 카드를 누르면 그 산지로 도감이 필터링됩니다.</p>
+      <p class="panel-sub region-sub" id="regionSub">카드의 맛 경향은 수록된 위스키 DB의 5축 값을 평균낸 값입니다. 카드를 누르면 그 산지로 도감이 필터링됩니다.</p>
       <div class="region-grid" id="regionGrid"></div>
     </div>
   </section>
@@ -249,15 +206,15 @@
     <div class="container">
       <div class="section-head">
         <div>
-          <p class="eyebrow">WHISKY GLOSSARY</p>
-          <h2>위스키 용어 사전</h2>
-          <p class="section-desc">라벨에서 마주치는 약어부터 제조·캐스크 용어까지, 검색하거나 탭으로 골라 빠르게 확인하세요.</p>
+          <p class="eyebrow" id="glossaryEyebrow">DRINKS GLOSSARY</p>
+          <h2 id="glossaryTitle">위스키 용어 사전</h2>
+          <p class="section-desc" id="glossaryDesc"></p>
         </div>
       </div>
       <div class="glossary-tools">
         <div class="search-wrap">
           <span class="search-icon" aria-hidden="true">⌕</span>
-          <input type="search" id="glossarySearch" placeholder="용어 검색 (예: NAS, 셰리, PPM, 피니시)" aria-label="용어 검색" autocomplete="off">
+          <input type="search" id="glossarySearch" placeholder="" aria-label="용어 검색" autocomplete="off">
         </div>
         <div class="segmented wrap" id="glossaryTabs" role="tablist" aria-label="용어 분류"></div>
       </div>
@@ -270,8 +227,8 @@
 <footer class="site-footer">
   <div class="container footer-inner">
     <div>
-      <strong>🥃 위스키 도감 · 내게 맞는 위스키 파인더</strong>
-      <p class="footer-note">사진: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>에서 실사용 가능한 라이선스(CC/PD)로 공개된 이미지를 항목별 출처 링크와 함께 사용했습니다. 가격대는 국내 유통 기준 참고용이며 시점·판매처에 따라 달라질 수 있습니다. 과음은 건강에 해롭습니다 — 19세 미만 음주 금지.</p>
+      <strong>🥃🍺🍷🍶 주류 도감 · 위스키 · 맥주 · 와인 · 사케 취향 파인더</strong>
+      <p class="footer-note">사진: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>에서 실사용 가능한 라이선스(CC/PD)로 공개된 이미지를 항목별 출처 링크와 함께 사용했으며, 실사가 없는 항목은 주종별 도감 일러스트로 보완했습니다. 가격대는 국내 유통 기준 참고용이며 시점·판매처에 따라 달라질 수 있습니다. 과음은 건강에 해롭습니다 — 19세 미만 음주 금지.</p>
     </div>
     <div class="footer-links">
       <a href="#explore">도감 탐색</a>
@@ -303,7 +260,9 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="js/data.js?v=20261218c"></script>
-<script src="js/app.js?v=20261218c"></script>
+<script src="js/data.js?v=20261218d"></script>
+<script src="js/drinks-data.js?v=20261218d"></script>
+<script src="js/whisky-extra.js?v=20261218d"></script>
+<script src="js/app.js?v=20261218d"></script>
 </body>
 </html>

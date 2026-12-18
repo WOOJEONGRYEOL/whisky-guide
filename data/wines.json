@@ -1,0 +1,2598 @@
+{
+ "generated_at": "2026-12-18T14:05:35Z",
+ "source": "Wikimedia Commons (https://commons.wikimedia.org)",
+ "count": 54,
+ "wines": [
+  {
+   "id": "chateau-margaux",
+   "name_ko": "샤토 마고",
+   "name_en": "Château Margaux",
+   "winery": "Château Margaux",
+   "type": "레드",
+   "variety": "카베르네 소비뇽",
+   "variety_detail": "카베르네 소비뇽 90% · 메를로 7% · 프티 베르도 3%",
+   "region": "보르도 마고",
+   "country": "프랑스",
+   "vintage": "2019",
+   "abv": 13.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "70만~110만원",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "body": 88,
+    "tannin": 82,
+    "acidity": 56,
+    "sweetness": 6,
+    "fruit_oak": 92
+   },
+   "tasting": {
+    "nose": "제비꽃·블랙커런트·시더우드·은은한 바닐라",
+    "palate": "실크 같은 타닌과 농축된 검은 과일, 우아한 산미",
+    "finish": "길고 정교한 오크와 꽃 향의 여운"
+   },
+   "craft_note": "1855년 보르도 등급 1급. 마고의 자갈 토양과 카베르네 중심 블렌드, 프렌치 오크에서 18~20개월 숙성해 우아함과 구조감을 동시에 냅니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "스테이크, 양갈비, 숙성 치즈",
+   "tags": [
+    "보르도 1등급",
+    "하이엔드",
+    "선물/기념일"
+   ],
+   "image": {
+    "title": "Chateau-Margaux 1947.JPG",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chateau-Margaux_1947.JPG/500px-Chateau-Margaux_1947.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Chateau-Margaux_1947.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chateau-Margaux_1947.JPG",
+    "artist": "Frank J. Schmidt",
+    "license": "CC BY 3.0",
+    "width": 1684,
+    "height": 3156,
+    "note": ""
+   }
+  },
+  {
+   "id": "lafite-rothschild",
+   "name_ko": "샤토 라피트 로칠드",
+   "name_en": "Château Lafite Rothschild",
+   "winery": "Château Lafite Rothschild",
+   "type": "레드",
+   "variety": "카베르네 소비뇽",
+   "variety_detail": "카베르네 소비뇽 90% 내외 · 메를로 블렌드",
+   "region": "보르도 포이약",
+   "country": "프랑스",
+   "vintage": "2018",
+   "abv": 13.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "70만~110만원",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "body": 82,
+    "tannin": 78,
+    "acidity": 60,
+    "sweetness": 6,
+    "fruit_oak": 90
+   },
+   "tasting": {
+    "nose": "시더·연필심·블랙베리·담뱃잎",
+    "palate": "중간~풀 바디, 섬세한 타닌과 흙·오크의 복합미",
+    "finish": "길고 우아하게 남는 미네랄과 스파이스"
+   },
+   "craft_note": "1855년 1급 샤토. 포이약 북부의 자갈 토양과 카베르네 소비뇽 중심 블렌드로, 프렌치 오크에서 장기 숙성해 \"라피트 향\"으로 불리는 시더·연필심 향을 냅니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "로스트 비프, 양고기, 트러플 요리",
+   "tags": [
+    "보르도 1등급",
+    "하이엔드",
+    "선물/기념일"
+   ],
+   "image": {
+    "title": "Bouteille de château Lafite Rothschild 2002..jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bouteille_de_ch%C3%A2teau_Lafite_Rothschild_2002..jpg/500px-Bouteille_de_ch%C3%A2teau_Lafite_Rothschild_2002..jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Bouteille_de_ch%C3%A2teau_Lafite_Rothschild_2002..jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bouteille_de_ch%C3%A2teau_Lafite_Rothschild_2002..jpg",
+    "artist": "MaT-WiKi1",
+    "license": "CC BY-SA 4.0",
+    "width": 5726,
+    "height": 3810,
+    "note": ""
+   }
+  },
+  {
+   "id": "lynch-bages",
+   "name_ko": "샤토 랑슬로",
+   "name_en": "Château Lynch-Bages",
+   "winery": "Château Lynch-Bages",
+   "type": "레드",
+   "variety": "카베르네 소비뇽",
+   "variety_detail": "카베르네 소비뇽 75% · 메를로 20%",
+   "region": "보르도 포이약",
+   "country": "프랑스",
+   "vintage": "2018",
+   "abv": 13.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "20만~32만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 86,
+    "tannin": 80,
+    "acidity": 54,
+    "sweetness": 6,
+    "fruit_oak": 86
+   },
+   "tasting": {
+    "nose": "블랙커런트·자두·시더·다크초콜릿",
+    "palate": "풀 바디, 탄탄한 탄닌과 농축된 과실",
+    "finish": "길고 스파이시한 오크 여운"
+   },
+   "craft_note": "1855년 5급이지만 1급에 버금가는 평가를 받는 포이약의 명가. 카베르네 중심의 파워풀한 블렌드로, 16~18개월 프렌치 오크 숙성을 거칩니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "스테이크, 바비큐, 하드 치즈",
+   "tags": [
+    "보르도",
+    "파워풀",
+    "프리미엄"
+   ],
+   "image": {
+    "title": "Château Lynch-Bages 1989 J2.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ch%C3%A2teau_Lynch-Bages_1989_J2.jpg/500px-Ch%C3%A2teau_Lynch-Bages_1989_J2.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Ch%C3%A2teau_Lynch-Bages_1989_J2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Lynch-Bages_1989_J2.jpg",
+    "artist": "Jamain",
+    "license": "CC BY-SA 3.0",
+    "width": 2227,
+    "height": 3272,
+    "note": ""
+   }
+  },
+  {
+   "id": "petrus",
+   "name_ko": "페트뤼스",
+   "name_en": "Pétrus",
+   "winery": "Pétrus",
+   "type": "레드",
+   "variety": "메를로",
+   "variety_detail": "메를로 100%",
+   "region": "보르도 포므롤",
+   "country": "프랑스",
+   "vintage": "2017",
+   "abv": 14.0,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "200만원 이상",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "body": 92,
+    "tannin": 80,
+    "acidity": 52,
+    "sweetness": 8,
+    "fruit_oak": 94
+   },
+   "tasting": {
+    "nose": "트러플·자두·바이올렛·다크초콜릿",
+    "palate": "벨벳 같은 질감과 풍성한 검은 과일, 둥근 타닌",
+    "finish": "매우 길고 화려한 여운"
+   },
+   "craft_note": "포므롤의 점토(크레) 고원에서 100% 메를로로 만드는 전설적인 와인. 메를로의 부드러움과 복합미를 극한까지 끌어올린 것으로 평가받습니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "트러플 요리, 스테이크, 양갈비",
+   "tags": [
+    "메를로",
+    "컬트",
+    "선물/기념일"
+   ],
+   "image": {
+    "title": "Several bottles of 1982 Petrus.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Several_bottles_of_1982_Petrus.jpg/500px-Several_bottles_of_1982_Petrus.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Several_bottles_of_1982_Petrus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Several_bottles_of_1982_Petrus.jpg",
+    "artist": "Andrew Phillips",
+    "license": "CC BY 2.0",
+    "width": 2592,
+    "height": 1944,
+    "note": ""
+   }
+  },
+  {
+   "id": "cheval-blanc",
+   "name_ko": "샤토 슈발 블랑",
+   "name_en": "Château Cheval Blanc",
+   "winery": "Château Cheval Blanc",
+   "type": "레드",
+   "variety": "카베르네 프랑",
+   "variety_detail": "카베르네 프랑 55% · 메를로 45%",
+   "region": "보르도 생테밀리옹",
+   "country": "프랑스",
+   "vintage": "2016",
+   "abv": 14.0,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "80만~120만원",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "body": 88,
+    "tannin": 78,
+    "acidity": 58,
+    "sweetness": 8,
+    "fruit_oak": 92
+   },
+   "tasting": {
+    "nose": "붉은 과일·장미·세더·스파이스",
+    "palate": "부드럽고 실키한 바디, 카베르네 프랑의 향긋함",
+    "finish": "길고 우아한 과실과 오크"
+   },
+   "craft_note": "생테밀리옹에서 카베르네 프랑을 주품종으로 쓴 이례적인 1급 샤토. 점토·자갈 토양과 긴 오크 숙성으로 향긋하고 우아한 스타일을 냅니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "송아지 고기, 버섯 요리, 숙성 치즈",
+   "tags": [
+    "카베르네 프랑",
+    "하이엔드",
+    "선물/기념일"
+   ],
+   "image": {
+    "title": "Château Cheval Blanc 1989 J2.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ch%C3%A2teau_Cheval_Blanc_1989_J2.jpg/500px-Ch%C3%A2teau_Cheval_Blanc_1989_J2.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ch%C3%A2teau_Cheval_Blanc_1989_J2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Cheval_Blanc_1989_J2.jpg",
+    "artist": "Jamain",
+    "license": "CC BY-SA 3.0",
+    "width": 2610,
+    "height": 3590,
+    "note": ""
+   }
+  },
+  {
+   "id": "chateau-yquem",
+   "name_ko": "샤토 디켐",
+   "name_en": "Château d'Yquem",
+   "winery": "Château d'Yquem",
+   "type": "디저트",
+   "variety": "세미용",
+   "variety_detail": "세미용 100% (귀부 포도)",
+   "region": "보르도 소테른",
+   "country": "프랑스",
+   "vintage": "2015",
+   "abv": 14.0,
+   "body_level": "풀",
+   "sweetness_level": "스위트",
+   "price_krw_band": "40만~70만원",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "body": 80,
+    "tannin": 30,
+    "acidity": 62,
+    "sweetness": 96,
+    "fruit_oak": 90
+   },
+   "tasting": {
+    "nose": "살구·꿀·사프란·귀부 포도의 농축 향",
+    "palate": "점도 높은 달콤함과 상쾌한 산미의 균형",
+    "finish": "매우 길고 화려한 꿀·살구 여운"
+   },
+   "craft_note": "보르도 소테른의 1급 Premier Cru Supérieur. 가을 안개와 햇볕으로 귀부균(Botrytis)이 핀 포도만을 골라 늦게 수확해 세계 최고의 디저트 와인을 만듭니다.",
+   "serve": "10~12℃ · 디저트 와인 잔",
+   "pairing": "푸아그라, 블루치즈, 과일 타르트",
+   "tags": [
+    "디저트 와인",
+    "귀부",
+    "선물/기념일"
+   ],
+   "image": {
+    "title": "Assortment of Château d’Yquem, Sauternes.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Assortment_of_Ch%C3%A2teau_d%E2%80%99Yquem%2C_Sauternes.jpg/500px-Assortment_of_Ch%C3%A2teau_d%E2%80%99Yquem%2C_Sauternes.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Assortment_of_Ch%C3%A2teau_d%E2%80%99Yquem%2C_Sauternes.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Assortment_of_Ch%C3%A2teau_d%E2%80%99Yquem,_Sauternes.jpg",
+    "artist": "Megan Mallen",
+    "license": "CC BY 2.0",
+    "width": 3456,
+    "height": 2304,
+    "note": ""
+   }
+  },
+  {
+   "id": "romanee-conti",
+   "name_ko": "로마네 콩티",
+   "name_en": "Domaine de la Romanée-Conti Romanée-Conti",
+   "winery": "Domaine de la Romanée-Conti",
+   "type": "레드",
+   "variety": "피노 누아",
+   "variety_detail": "피노 누아 100%",
+   "region": "부르고뉴",
+   "country": "프랑스",
+   "vintage": "2018",
+   "abv": 13.0,
+   "body_level": "미디엄",
+   "sweetness_level": "드라이",
+   "price_krw_band": "200만원 이상",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "body": 78,
+    "tannin": 66,
+    "acidity": 64,
+    "sweetness": 4,
+    "fruit_oak": 92
+   },
+   "tasting": {
+    "nose": "장미·체리·향신료·젖은 흙",
+    "palate": "섬세하고 층진 붉은 과일, 긴 산미",
+    "finish": "길고 향기로운 피노 누아의 여운"
+   },
+   "craft_note": "부르고뉴 보네말 크뤼의 단일 포도밭 그랑 크뤼. 피노 누아의 정수를 보여주는 희귀 와인으로, 전 세계 최고가 와인 중 하나입니다.",
+   "serve": "15~17℃ · 부르고뉴 글라스",
+   "pairing": "오리 요리, 버섯, 트러플",
+   "tags": [
+    "피노 누아",
+    "그랑 크뤼",
+    "하이엔드"
+   ],
+   "image": {
+    "title": "Bouteille de Romanée Conti.JPG",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bouteille_de_Roman%C3%A9e_Conti.JPG/500px-Bouteille_de_Roman%C3%A9e_Conti.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Bouteille_de_Roman%C3%A9e_Conti.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Bouteille_de_Roman%C3%A9e_Conti.JPG",
+    "artist": "PRA",
+    "license": "CC BY-SA 3.0",
+    "width": 2592,
+    "height": 3888,
+    "note": ""
+   }
+  },
+  {
+   "id": "jadot-corton-charlemagne",
+   "name_ko": "루이 자도 코르통 샤를마뉴",
+   "name_en": "Louis Jadot Corton-Charlemagne Grand Cru",
+   "winery": "Maison Louis Jadot",
+   "type": "화이트",
+   "variety": "샤르도네",
+   "variety_detail": "샤르도네 100%",
+   "region": "부르고뉴",
+   "country": "프랑스",
+   "vintage": "2020",
+   "abv": 13.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "25만~40만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 82,
+    "tannin": 40,
+    "acidity": 70,
+    "sweetness": 6,
+    "fruit_oak": 86
+   },
+   "tasting": {
+    "nose": "사과·레몬·아몬드·바닐라",
+    "palate": "풀 바디, 크리미한 질감과 뚜렷한 미네랄",
+    "finish": "길고 우아한 산미와 오크"
+   },
+   "craft_note": "부르고뉴 꼬뜨 드 본의 그랑 크뤼 코르통 샤를마뉴. 석회암 경사지의 샤르도네를 프렌치 오크에서 숙성해 힘과 우아함을 함께 냅니다.",
+   "serve": "11~13℃ · 샤르도네 글라스",
+   "pairing": "랍스터, 크림 소스 요리, 송아지",
+   "tags": [
+    "그랑 크뤼",
+    "샤르도네",
+    "프리미엄"
+   ],
+   "image": {
+    "title": "Pernand-Vergelesses (21) Le bourg vu depuis le climat En Charlemagne (Grand Cru Corton).jpg",
+    "kind": "vineyard",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Pernand-Vergelesses_%2821%29_Le_bourg_vu_depuis_le_climat_En_Charlemagne_%28Grand_Cru_Corton%29.jpg/500px-Pernand-Vergelesses_%2821%29_Le_bourg_vu_depuis_le_climat_En_Charlemagne_%28Grand_Cru_Corton%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Pernand-Vergelesses_%2821%29_Le_bourg_vu_depuis_le_climat_En_Charlemagne_%28Grand_Cru_Corton%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pernand-Vergelesses_(21)_Le_bourg_vu_depuis_le_climat_En_Charlemagne_(Grand_Cru_Corton).jpg",
+    "artist": "GO69",
+    "license": "CC BY-SA 4.0",
+    "width": 6000,
+    "height": 4000,
+    "note": ""
+   }
+  },
+  {
+   "id": "leflaive-puligny",
+   "name_ko": "도멘 르플레브 퓔리니 몽라셰",
+   "name_en": "Domaine Leflaive Puligny-Montrachet",
+   "winery": "Domaine Leflaive",
+   "type": "화이트",
+   "variety": "샤르도네",
+   "variety_detail": "샤르도네 100%",
+   "region": "부르고뉴",
+   "country": "프랑스",
+   "vintage": "2020",
+   "abv": 13.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "28만~45만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 80,
+    "tannin": 38,
+    "acidity": 74,
+    "sweetness": 4,
+    "fruit_oak": 84
+   },
+   "tasting": {
+    "nose": "흰 꽃·레몬 제스트·미네랄·은은한 바닐라",
+    "palate": "우아한 산미와 정교한 오크, 긴 미네랄",
+    "finish": "길고 상쾌한 미네랄 여운"
+   },
+   "craft_note": "부르고뉴 샤르도네의 정점으로 불리는 도멘 르플레브. 퓔리니 몽라셰의 석회질 토양과 생물역학 농법으로 섬세하고 긴 와인을 만듭니다.",
+   "serve": "11~13℃ · 샤르도네 글라스",
+   "pairing": "도버솔, 생선 스테이크, 버섯 크림",
+   "tags": [
+    "샤르도네",
+    "미네랄",
+    "프리미엄"
+   ],
+   "image": {
+    "title": "Puligny-Montrachet - Vignoble - 3.jpg",
+    "kind": "vineyard",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Puligny-Montrachet_-_Vignoble_-_3.jpg/500px-Puligny-Montrachet_-_Vignoble_-_3.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Puligny-Montrachet_-_Vignoble_-_3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Puligny-Montrachet_-_Vignoble_-_3.jpg",
+    "artist": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "width": 6318,
+    "height": 4215,
+    "note": ""
+   }
+  },
+  {
+   "id": "drouhin-meursault",
+   "name_ko": "조제프 드루앵 뫼르소",
+   "name_en": "Joseph Drouhin Meursault",
+   "winery": "Joseph Drouhin",
+   "type": "화이트",
+   "variety": "샤르도네",
+   "variety_detail": "샤르도네 100%",
+   "region": "부르고뉴",
+   "country": "프랑스",
+   "vintage": "2020",
+   "abv": 13.0,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "7만~12만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 78,
+    "tannin": 34,
+    "acidity": 64,
+    "sweetness": 8,
+    "fruit_oak": 80
+   },
+   "tasting": {
+    "nose": "버터·헤이즐넛·구운 사과·레몬",
+    "palate": "부드럽고 둥근 바디, 크리미한 질감",
+    "finish": "길고 고소한 오크 여운"
+   },
+   "craft_note": "부르고뉴 뫼르소의 대표 네고시앙. 뫼르소 특유의 버터·헤이즐넛 풍미를 살린 둥글고 풍만한 샤르도네입니다.",
+   "serve": "11~13℃ · 샤르도네 글라스",
+   "pairing": "크림 파스타, 닭고기, 생선 구이",
+   "tags": [
+    "샤르도네",
+    "부르고뉴",
+    "부드러움"
+   ],
+   "image": {
+    "title": "Meursault wine.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Meursault_wine.jpg/500px-Meursault_wine.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Meursault_wine.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Meursault_wine.jpg",
+    "artist": "Agne27",
+    "license": "CC BY-SA 3.0",
+    "width": 1936,
+    "height": 2592,
+    "note": ""
+   }
+  },
+  {
+   "id": "duboeuf-beaujolais",
+   "name_ko": "조르주 뒤뵈프 보졸레 빌라주",
+   "name_en": "Georges Duboeuf Beaujolais-Villages",
+   "winery": "Georges Duboeuf",
+   "type": "레드",
+   "variety": "가메",
+   "variety_detail": "가메 100%",
+   "region": "보졸레",
+   "country": "프랑스",
+   "vintage": "2021",
+   "abv": 12.5,
+   "body_level": "라이트",
+   "sweetness_level": "드라이",
+   "price_krw_band": "1.5만~2.5만원",
+   "price_tier": "입문",
+   "flavor": {
+    "body": 34,
+    "tannin": 26,
+    "acidity": 62,
+    "sweetness": 8,
+    "fruit_oak": 62
+   },
+   "tasting": {
+    "nose": "딸기·라즈베리·장미·바나나",
+    "palate": "가볍고 과즙 많은 바디, 부드러운 타닌",
+    "finish": "상쾌하고 짧은 과일 여운"
+   },
+   "craft_note": "보졸레의 대표 네고시앙 조르주 뒤뵈프. 탄산 침용(마세라시옹 카르보닉)으로 가메 특유의 신선한 베리 향과 부드러운 타닌을 끌어냅니다.",
+   "serve": "13~15℃ · 피노 글라스",
+   "pairing": "샤커트리, 치킨, 가벼운 육류 요리",
+   "tags": [
+    "가메",
+    "가벼움",
+    "입문자 추천"
+   ],
+   "image": {
+    "title": "Georges Duboeuf Beaujolais nouveau.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Georges_Duboeuf_Beaujolais_nouveau.jpg/500px-Georges_Duboeuf_Beaujolais_nouveau.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Georges_Duboeuf_Beaujolais_nouveau.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Georges_Duboeuf_Beaujolais_nouveau.jpg",
+    "artist": "bradleypjohnson",
+    "license": "CC BY 2.0",
+    "width": 1600,
+    "height": 1200,
+    "note": ""
+   }
+  },
+  {
+   "id": "dom-perignon",
+   "name_ko": "돔 페리뇽",
+   "name_en": "Dom Pérignon Vintage",
+   "winery": "Dom Pérignon",
+   "type": "스파클링",
+   "variety": "샴페인 블렌드",
+   "variety_detail": "피노 누아 · 샤르도네 블렌드",
+   "region": "샴파뉴",
+   "country": "프랑스",
+   "vintage": "2013",
+   "abv": 12.5,
+   "body_level": "미디엄",
+   "sweetness_level": "드라이",
+   "price_krw_band": "30만~50만원",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "body": 66,
+    "tannin": 50,
+    "acidity": 78,
+    "sweetness": 6,
+    "fruit_oak": 80
+   },
+   "tasting": {
+    "nose": "구운 브리오슈·시트러스·아몬드·꽃",
+    "palate": "미세한 거품, 크리미한 질감과 긴 산미",
+    "finish": "길고 복합적인 미네랄 여운"
+   },
+   "craft_note": "벤티지 샴페인의 대명사. 그랑 크뤼 포도만을 사용해 특정 연도에만 생산하며, 오랜 효모 숙성으로 브리오슈·아몬드 같은 복합미를 냅니다.",
+   "serve": "8~10℃ · 샴페인 플루트",
+   "pairing": "굴, 캐비어, 가벼운 프라이",
+   "tags": [
+    "샴페인",
+    "빈티지",
+    "선물/기념일"
+   ],
+   "image": {
+    "title": "Dom Perignon 1999.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Dom_Perignon_1999.jpg/500px-Dom_Perignon_1999.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Dom_Perignon_1999.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dom_Perignon_1999.jpg",
+    "artist": "PlatinumSunlight at English Wikipedia",
+    "license": "Public domain",
+    "width": 1875,
+    "height": 2035,
+    "note": ""
+   }
+  },
+  {
+   "id": "moet-imperial",
+   "name_ko": "뫼 에 샹동 앵페리알 브뤼",
+   "name_en": "Moët & Chandon Impérial Brut",
+   "winery": "Moët & Chandon",
+   "type": "스파클링",
+   "variety": "샴페인 블렌드",
+   "variety_detail": "피노 누아 40~50% · 무니에 30~40% · 샤르도네 10~20%",
+   "region": "샴파뉴",
+   "country": "프랑스",
+   "vintage": "NV",
+   "abv": 12.0,
+   "body_level": "미디엄",
+   "sweetness_level": "드라이",
+   "price_krw_band": "5만~9만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 58,
+    "tannin": 44,
+    "acidity": 74,
+    "sweetness": 12,
+    "fruit_oak": 72
+   },
+   "tasting": {
+    "nose": "청사과·흰 복숭아·시트러스·브리오슈",
+    "palate": "상쾌한 거품과 둥근 과실, 균형 잡힌 산미",
+    "finish": "깔끔하고 약간 단맛이 도는 여운"
+   },
+   "craft_note": "1743년 창립된 샴페인 하우스의 대표 브뤼. 피노 누아 중심 블렌드와 2년 내외의 병 숙성으로 과실 풍미와 신선함의 균형을 냅니다.",
+   "serve": "7~9℃ · 샴페인 플루트",
+   "pairing": "카나페, 해산물, 가벼운 전채",
+   "tags": [
+    "샴페인",
+    "축하",
+    "선물/기념일"
+   ],
+   "image": {
+    "title": "Moët & Chandon Brut Impérial bottle (Fareham Wine).jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Mo%C3%ABt_%26_Chandon_Brut_Imp%C3%A9rial_bottle_%28Fareham_Wine%29.jpg/500px-Mo%C3%ABt_%26_Chandon_Brut_Imp%C3%A9rial_bottle_%28Fareham_Wine%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Mo%C3%ABt_%26_Chandon_Brut_Imp%C3%A9rial_bottle_%28Fareham_Wine%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mo%C3%ABt_%26_Chandon_Brut_Imp%C3%A9rial_bottle_(Fareham_Wine).jpg",
+    "artist": "Dominic Lockyer",
+    "license": "CC BY 2.0",
+    "width": 719,
+    "height": 1830,
+    "note": ""
+   }
+  },
+  {
+   "id": "veuve-clicquot",
+   "name_ko": "뵈브 클리코 옐로 레이블",
+   "name_en": "Veuve Clicquot Yellow Label",
+   "winery": "Veuve Clicquot",
+   "type": "스파클링",
+   "variety": "샴페인 블렌드",
+   "variety_detail": "피노 누아 50~55% · 샤르도네 · 무니에",
+   "region": "샴파뉴",
+   "country": "프랑스",
+   "vintage": "NV",
+   "abv": 12.0,
+   "body_level": "미디엄",
+   "sweetness_level": "드라이",
+   "price_krw_band": "6만~10만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 60,
+    "tannin": 48,
+    "acidity": 72,
+    "sweetness": 12,
+    "fruit_oak": 74
+   },
+   "tasting": {
+    "nose": "흰 과일·시트러스·비스킷",
+    "palate": "피노 누아 중심의 탄탄한 구조와 신선한 산미",
+    "finish": "길고 우아한 미네랄"
+   },
+   "craft_note": "1772년 창립된 샴페인 하우스 뵈브 클리코의 대표작. 피노 누아 비중이 높아 구조감이 있고, 상징적인 노란 라벨로 유명합니다.",
+   "serve": "8~10℃ · 샴페인 플루트",
+   "pairing": "초밥, 해산물, 가벼운 육류",
+   "tags": [
+    "샴페인",
+    "피노 누아",
+    "선물/기념일"
+   ],
+   "image": {
+    "title": "Veuve Clicquot - bottle.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Veuve_Clicquot_-_bottle.jpg/500px-Veuve_Clicquot_-_bottle.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Veuve_Clicquot_-_bottle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Veuve_Clicquot_-_bottle.jpg",
+    "artist": "Renzo Grosso",
+    "license": "CC BY-SA 3.0",
+    "width": 1536,
+    "height": 2048,
+    "note": ""
+   }
+  },
+  {
+   "id": "huet-vouvray",
+   "name_ko": "도멘 위에 부브레",
+   "name_en": "Domaine Huet Vouvray Le Haut-Lieu Sec",
+   "winery": "Domaine Huet",
+   "type": "화이트",
+   "variety": "슈냉 블랑",
+   "variety_detail": "슈냉 블랑 100%",
+   "region": "루아르",
+   "country": "프랑스",
+   "vintage": "2021",
+   "abv": 12.5,
+   "body_level": "미디엄",
+   "sweetness_level": "드라이",
+   "price_krw_band": "3만~5만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 66,
+    "tannin": 34,
+    "acidity": 80,
+    "sweetness": 6,
+    "fruit_oak": 68
+   },
+   "tasting": {
+    "nose": "퀸스·배·아카시아 꽃·미네랄",
+    "palate": "드라이하고 날카로운 산미, 살짝 오일리한 질감",
+    "finish": "길고 미네랄한 여운"
+   },
+   "craft_note": "루아르 부브레의 명가 도멘 위에. 슈냉 블랑 특유의 높은 산미와 석회질 토양의 미네랄을 살린 드라이 화이트 와인입니다.",
+   "serve": "10~12℃ · 화이트 와인 잔",
+   "pairing": "염소 치즈, 생선 요리, 가벼운 크림",
+   "tags": [
+    "슈냉 블랑",
+    "루아르",
+    "드라이"
+   ],
+   "image": {
+    "title": "Vouvray AOC moelleux Domaine Huet 1985.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Vouvray_AOC_moelleux_Domaine_Huet_1985.jpg/500px-Vouvray_AOC_moelleux_Domaine_Huet_1985.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Vouvray_AOC_moelleux_Domaine_Huet_1985.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vouvray_AOC_moelleux_Domaine_Huet_1985.jpg",
+    "artist": "jamesonf",
+    "license": "CC BY 2.0",
+    "width": 3625,
+    "height": 2998,
+    "note": ""
+   }
+  },
+  {
+   "id": "trimbach-riesling",
+   "name_ko": "트린바크 리슬링 프레데릭 에밀",
+   "name_en": "Trimbach Riesling Cuvée Frédéric Emile",
+   "winery": "Trimbach",
+   "type": "화이트",
+   "variety": "리슬링",
+   "variety_detail": "리슬링 100%",
+   "region": "알자스",
+   "country": "프랑스",
+   "vintage": "2019",
+   "abv": 13.0,
+   "body_level": "미디엄",
+   "sweetness_level": "드라이",
+   "price_krw_band": "10만~15만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 70,
+    "tannin": 38,
+    "acidity": 86,
+    "sweetness": 4,
+    "fruit_oak": 72
+   },
+   "tasting": {
+    "nose": "라임·자몽·석유·흰 꽃",
+    "palate": "매우 드라이하고 또렷한 산미, 복합적인 미네랄",
+    "finish": "길고 상쾌한 산미"
+   },
+   "craft_note": "알자스 트린바크 하우스의 대표 리슬링. 13대째 이어온 가문 양조장으로, 장기 숙성이 가능한 드라이 리슬링을 만듭니다.",
+   "serve": "10~12℃ · 리슬링 글라스",
+   "pairing": "생선 구이, 훈제 연어, 소시지",
+   "tags": [
+    "리슬링",
+    "알자스",
+    "드라이"
+   ],
+   "image": {
+    "title": "2009 Trimbach Riesling (8130797570).jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/2009_Trimbach_Riesling_%288130797570%29.jpg/500px-2009_Trimbach_Riesling_%288130797570%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/2009_Trimbach_Riesling_%288130797570%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2009_Trimbach_Riesling_(8130797570).jpg",
+    "artist": "Michal Osmenda from Brussels, Belgium",
+    "license": "CC BY 2.0",
+    "width": 2266,
+    "height": 3877,
+    "note": ""
+   }
+  },
+  {
+   "id": "jaboulet-crozes",
+   "name_ko": "폴 자뇌르 크로즈 에르미타주",
+   "name_en": "Paul Jaboulet Aîné Crozes-Hermitage Les Jalets",
+   "winery": "Paul Jaboulet Aîné",
+   "type": "레드",
+   "variety": "시라/쉬라즈",
+   "variety_detail": "시라 100%",
+   "region": "론",
+   "country": "프랑스",
+   "vintage": "2021",
+   "abv": 13.0,
+   "body_level": "미디엄",
+   "sweetness_level": "드라이",
+   "price_krw_band": "3만~5만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 66,
+    "tannin": 64,
+    "acidity": 60,
+    "sweetness": 6,
+    "fruit_oak": 70
+   },
+   "tasting": {
+    "nose": "검은 후추·블랙베리·훈제·바이올렛",
+    "palate": "중간 바디, 시라 특유의 스파이스와 탄닌",
+    "finish": "후추와 과일이 깔끔하게 남음"
+   },
+   "craft_note": "론 북부 크로즈 에르미타주의 시라. 폴 자뇌르 하우스가 화강암·자갈 토양의 포도를 사용해 후추·베리 풍미의 시라를 만듭니다.",
+   "serve": "15~17℃ · 시라 글라스",
+   "pairing": "그릴드 소시지, 양고기, 스테이크",
+   "tags": [
+    "시라",
+    "론",
+    "스파이시"
+   ],
+   "image": {
+    "title": "Vignoble de Paul Jaboulet à Tain-l'Hermitage.jpg",
+    "kind": "vineyard",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Vignoble_de_Paul_Jaboulet_%C3%A0_Tain-l%27Hermitage.jpg/500px-Vignoble_de_Paul_Jaboulet_%C3%A0_Tain-l%27Hermitage.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Vignoble_de_Paul_Jaboulet_%C3%A0_Tain-l%27Hermitage.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vignoble_de_Paul_Jaboulet_%C3%A0_Tain-l%27Hermitage.jpg",
+    "artist": "Guerinf",
+    "license": "CC BY-SA 4.0",
+    "width": 5524,
+    "height": 2855,
+    "note": ""
+   }
+  },
+  {
+   "id": "whispering-angel",
+   "name_ko": "위스퍼링 엔젤",
+   "name_en": "Château d'Esclans Whispering Angel",
+   "winery": "Château d'Esclans",
+   "type": "로제",
+   "variety": "블렌드",
+   "variety_detail": "그르나슈 · 상소 · 롤 · 티불 블렌드",
+   "region": "프로방스",
+   "country": "프랑스",
+   "vintage": "2022",
+   "abv": 13.0,
+   "body_level": "라이트",
+   "sweetness_level": "드라이",
+   "price_krw_band": "4만~6만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 36,
+    "tannin": 18,
+    "acidity": 66,
+    "sweetness": 6,
+    "fruit_oak": 58
+   },
+   "tasting": {
+    "nose": "복숭아·딸기·시트러스·허브",
+    "palate": "매우 가볍고 상쾌한 드라이 로제",
+    "finish": "상큼하고 깔끔한 여운"
+   },
+   "craft_note": "프로방스 에스클랑 샤토의 대표 로제. 이른 아침에 수확한 포도를 낮은 온도에서 발효해 섬세한 과실 향과 옅은 분홍빛을 냅니다.",
+   "serve": "8~10℃ · 로제 글라스",
+   "pairing": "샐러드, 해산물, 지중해 요리",
+   "tags": [
+    "로제",
+    "프로방스",
+    "가벼움"
+   ],
+   "image": {
+    "title": "2026-04-03 Whispering Angel at the BA Lounge, Heathrow T3.jpg",
+    "kind": "glass",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/2026-04-03_Whispering_Angel_at_the_BA_Lounge%2C_Heathrow_T3.jpg/500px-2026-04-03_Whispering_Angel_at_the_BA_Lounge%2C_Heathrow_T3.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/2026-04-03_Whispering_Angel_at_the_BA_Lounge%2C_Heathrow_T3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2026-04-03_Whispering_Angel_at_the_BA_Lounge,_Heathrow_T3.jpg",
+    "artist": "Bex Walton",
+    "license": "CC BY 4.0",
+    "width": 8064,
+    "height": 6048,
+    "note": ""
+   }
+  },
+  {
+   "id": "antinori-chianti",
+   "name_ko": "안티노리 키안티 클라시코 리제르바",
+   "name_en": "Marchesi Antinori Chianti Classico Riserva",
+   "winery": "Marchesi Antinori",
+   "type": "레드",
+   "variety": "산지오베제",
+   "variety_detail": "산지오베제 90% · 메를로 10%",
+   "region": "토스카나",
+   "country": "이탈리아",
+   "vintage": "2019",
+   "abv": 13.5,
+   "body_level": "미디엄",
+   "sweetness_level": "드라이",
+   "price_krw_band": "5만~8만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 68,
+    "tannin": 66,
+    "acidity": 66,
+    "sweetness": 6,
+    "fruit_oak": 74
+   },
+   "tasting": {
+    "nose": "체리·자두·토마토 잎·바닐라",
+    "palate": "중간 바디, 산지오베제의 산미와 부드러운 탄닌",
+    "finish": "길고 향긋한 과일과 오크"
+   },
+   "craft_note": "1385년부터 이어진 피렌체 명가 안티노리의 키안티 클라시코 리제르바. 산지오베제 중심 블렌드로 신선한 산미와 고전적인 토스카나 풍미를 냅니다.",
+   "serve": "16~18℃ · 키안티 글라스",
+   "pairing": "토마토 파스타, 비스테카, 페코리노 치즈",
+   "tags": [
+    "산지오베제",
+    "토스카나",
+    "식사 와인"
+   ],
+   "image": {
+    "title": "2006 Chianti Classico from Peppoli (4754042451).jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/2006_Chianti_Classico_from_Peppoli_%284754042451%29.jpg/500px-2006_Chianti_Classico_from_Peppoli_%284754042451%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/2006_Chianti_Classico_from_Peppoli_%284754042451%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2006_Chianti_Classico_from_Peppoli_(4754042451).jpg",
+    "artist": "Michal Osmenda from Brussels, Belgium",
+    "license": "CC BY-SA 2.0",
+    "width": 1000,
+    "height": 1506,
+    "note": ""
+   }
+  },
+  {
+   "id": "brovia-barolo",
+   "name_ko": "브로비오 바롤로",
+   "name_en": "Brovia Barolo",
+   "winery": "Fratelli Brovia",
+   "type": "레드",
+   "variety": "네비올로",
+   "variety_detail": "네비올로 100%",
+   "region": "피에몬테",
+   "country": "이탈리아",
+   "vintage": "2018",
+   "abv": 14.0,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "12만~18만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 72,
+    "tannin": 80,
+    "acidity": 72,
+    "sweetness": 4,
+    "fruit_oak": 76
+   },
+   "tasting": {
+    "nose": "타르·장미·체리·말린 허브",
+    "palate": "강한 탄닌과 높은 산미, 층진 붉은 과일",
+    "finish": "길고 구조적인 탄닌 여운"
+   },
+   "craft_note": "피에몬테 바롤로의 전통적인 생산자 브로비오. 세라룽가·카스틸리오네의 포도밭에서 네비올로를 키워 오랜 숙성 잠재력을 가진 바롤로를 만듭니다.",
+   "serve": "17~19℃ · 바롤로 글라스",
+   "pairing": "트러플 리조또, 스테이크, 브라사토",
+   "tags": [
+    "네비올로",
+    "바롤로",
+    "프리미엄"
+   ],
+   "image": {
+    "title": "Barolo Village (163795471).jpeg",
+    "kind": "vineyard",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Barolo_Village_%28163795471%29.jpeg/500px-Barolo_Village_%28163795471%29.jpeg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Barolo_Village_%28163795471%29.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Barolo_Village_(163795471).jpeg",
+    "artist": "Bruno Sulis",
+    "license": "CC0",
+    "width": 2048,
+    "height": 1362,
+    "note": ""
+   }
+  },
+  {
+   "id": "ruffino-prosecco",
+   "name_ko": "루피노 프로세코",
+   "name_en": "Ruffino Prosecco",
+   "winery": "Ruffino",
+   "type": "스파클링",
+   "variety": "블렌드",
+   "variety_detail": "글레라 100%",
+   "region": "베네토",
+   "country": "이탈리아",
+   "vintage": "NV",
+   "abv": 11.0,
+   "body_level": "라이트",
+   "sweetness_level": "드라이",
+   "price_krw_band": "2만~3만원",
+   "price_tier": "입문",
+   "flavor": {
+    "body": 38,
+    "tannin": 18,
+    "acidity": 70,
+    "sweetness": 14,
+    "fruit_oak": 60
+   },
+   "tasting": {
+    "nose": "청사과·배·아카시아 꽃",
+    "palate": "가볍고 상쾌한 거품, 은은한 과일 단맛",
+    "finish": "깔끔하고 짧은 여운"
+   },
+   "craft_note": "토스카나와 베네토에서 활동하는 루피노의 프로세코. 글레라 포도를 샤르마 방식으로 2차 발효해 신선한 사과·배 향의 스파클링을 냅니다.",
+   "serve": "6~8℃ · 플루트",
+   "pairing": "전채, 과일, 가벼운 해산물",
+   "tags": [
+    "프로세코",
+    "스파클링",
+    "입문자 추천"
+   ],
+   "image": {
+    "title": "Prosecco-gold-arrangement-1.jpg",
+    "kind": "glass",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Prosecco-gold-arrangement-1.jpg/500px-Prosecco-gold-arrangement-1.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Prosecco-gold-arrangement-1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Prosecco-gold-arrangement-1.jpg",
+    "artist": "Demonic Drinks",
+    "license": "CC BY 3.0",
+    "width": 1000,
+    "height": 1500,
+    "note": ""
+   }
+  },
+  {
+   "id": "sassicaia",
+   "name_ko": "사시카이아",
+   "name_en": "Tenuta San Guido Sassicaia",
+   "winery": "Tenuta San Guido",
+   "type": "레드",
+   "variety": "카베르네 소비뇽",
+   "variety_detail": "카베르네 소비뇽 85% · 카베르네 프랑 15%",
+   "region": "토스카나",
+   "country": "이탈리아",
+   "vintage": "2019",
+   "abv": 14.0,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "35만~50만원",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "body": 86,
+    "tannin": 78,
+    "acidity": 62,
+    "sweetness": 6,
+    "fruit_oak": 88
+   },
+   "tasting": {
+    "nose": "블랙커런트·시더·허브·은은한 미네랄",
+    "palate": "우아한 풀 바디, 부드러운 타닌과 긴 산미",
+    "finish": "길고 정교한 오크 여운"
+   },
+   "craft_note": "토스카나 볼게리에서 탄생한 \"슈퍼 토스카나\"의 원조. 카베르네 중심 블렌드를 프렌치 오크에서 숙성해 보르도에 버금가는 우아함을 보여줍니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "스테이크, 양갈비, 숙성 치즈",
+   "tags": [
+    "슈퍼 토스카나",
+    "하이엔드",
+    "선물/기념일"
+   ],
+   "image": {
+    "title": "Sassicaia.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Sassicaia.jpg/500px-Sassicaia.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sassicaia.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sassicaia.jpg",
+    "artist": "Lucarelli",
+    "license": "CC BY-SA 3.0",
+    "width": 3312,
+    "height": 1704,
+    "note": ""
+   }
+  },
+  {
+   "id": "allegrini-amarone",
+   "name_ko": "알레그리니 아마로네",
+   "name_en": "Allegrini Amarone della Valpolicella",
+   "winery": "Allegrini",
+   "type": "레드",
+   "variety": "블렌드",
+   "variety_detail": "코르비나 70% · 론디넬라 · 로시놀라",
+   "region": "베네토",
+   "country": "이탈리아",
+   "vintage": "2018",
+   "abv": 15.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "15만~25만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 90,
+    "tannin": 74,
+    "acidity": 56,
+    "sweetness": 12,
+    "fruit_oak": 86
+   },
+   "tasting": {
+    "nose": "말린 체리·건포도·초콜릿·스파이스",
+    "palate": "매우 풍성한 바디, 말린 과일과 따뜻한 알코올",
+    "finish": "길고 농축된 여운"
+   },
+   "craft_note": "베네토의 전통 아마로네. 수확한 포도를 바람으로 말린 뒤 발효·숙성해 말린 과일과 초콜릿 같은 농축미를 냅니다.",
+   "serve": "17~19℃ · 아마로네 글라스",
+   "pairing": "브라사토, 숙성 치즈, 진한 스튜",
+   "tags": [
+    "아마로네",
+    "풀 바디",
+    "프리미엄"
+   ],
+   "image": {
+    "title": "A bottle of Amarone della Valpolicella.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/A_bottle_of_Amarone_della_Valpolicella.jpg/500px-A_bottle_of_Amarone_della_Valpolicella.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/A_bottle_of_Amarone_della_Valpolicella.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_bottle_of_Amarone_della_Valpolicella.jpg",
+    "artist": "Jerzy Kociatkiewicz",
+    "license": "CC BY-SA 2.0",
+    "width": 2304,
+    "height": 3072,
+    "note": ""
+   }
+  },
+  {
+   "id": "gaja-barbaresco",
+   "name_ko": "가야 바르바레스코",
+   "name_en": "Gaja Barbaresco",
+   "winery": "Gaja",
+   "type": "레드",
+   "variety": "네비올로",
+   "variety_detail": "네비올로 100%",
+   "region": "피에몬테",
+   "country": "이탈리아",
+   "vintage": "2018",
+   "abv": 14.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "35만~55만원",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "body": 76,
+    "tannin": 82,
+    "acidity": 70,
+    "sweetness": 4,
+    "fruit_oak": 82
+   },
+   "tasting": {
+    "nose": "장미·타르·체리·스파이스",
+    "palate": "정교한 탄닌과 우아한 산미, 긴 구조감",
+    "finish": "매우 길고 복합적인 여운"
+   },
+   "craft_note": "피에몬테 바르바레스코의 거장 가야. 네비올로 단일 포도밭을 정교하게 블렌딩해 우아함과 힘을 겸비한 와인을 만듭니다.",
+   "serve": "17~19℃ · 바롤로 글라스",
+   "pairing": "트러플 요리, 송아지, 숙성 치즈",
+   "tags": [
+    "네비올로",
+    "바르바레스코",
+    "하이엔드"
+   ],
+   "image": {
+    "title": "Sori San Lorenzo Gaja - bottle.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Sori_San_Lorenzo_Gaja_-_bottle.jpg/500px-Sori_San_Lorenzo_Gaja_-_bottle.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Sori_San_Lorenzo_Gaja_-_bottle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sori_San_Lorenzo_Gaja_-_bottle.jpg",
+    "artist": "Renzo Grosso",
+    "license": "CC BY-SA 3.0",
+    "width": 1536,
+    "height": 2048,
+    "note": ""
+   }
+  },
+  {
+   "id": "santa-margherita-pinot-grigio",
+   "name_ko": "산타 마르게리타 피노 그리지오",
+   "name_en": "Santa Margherita Pinot Grigio",
+   "winery": "Santa Margherita",
+   "type": "화이트",
+   "variety": "피노 그리지오",
+   "variety_detail": "피노 그리지오 100%",
+   "region": "알토 아디제",
+   "country": "이탈리아",
+   "vintage": "2022",
+   "abv": 12.5,
+   "body_level": "라이트",
+   "sweetness_level": "드라이",
+   "price_krw_band": "3만~5만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 42,
+    "tannin": 16,
+    "acidity": 70,
+    "sweetness": 6,
+    "fruit_oak": 54
+   },
+   "tasting": {
+    "nose": "레몬·청사과·흰 꽃",
+    "palate": "가볍고 깔끔한 드라이 화이트",
+    "finish": "상쾌하고 짧은 여운"
+   },
+   "craft_note": "이탈리아 알토 아디제의 피노 그리지오. 알프스 산록의 시원한 기후에서 자란 포도로 깨끗하고 산뜻한 화이트 와인을 만듭니다.",
+   "serve": "8~10℃ · 화이트 와인 잔",
+   "pairing": "해산물, 샐러드, 가벼운 파스타",
+   "tags": [
+    "피노 그리지오",
+    "드라이",
+    "가벼움"
+   ],
+   "image": {
+    "title": "Alto adige Pinot grigio.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Alto_adige_Pinot_grigio.jpg/500px-Alto_adige_Pinot_grigio.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Alto_adige_Pinot_grigio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alto_adige_Pinot_grigio.jpg",
+    "artist": "Agne27",
+    "license": "CC BY-SA 3.0",
+    "width": 1936,
+    "height": 2592,
+    "note": ""
+   }
+  },
+  {
+   "id": "cvne-imperial",
+   "name_ko": "CVNE 임페리얼 그란 레세르바",
+   "name_en": "CVNE Imperial Gran Reserva",
+   "winery": "CVNE",
+   "type": "레드",
+   "variety": "템프라니요",
+   "variety_detail": "템프라니요 85% · 그라시아노 · 마주엘로",
+   "region": "리오하",
+   "country": "스페인",
+   "vintage": "2015",
+   "abv": 14.0,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "10만~15만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 78,
+    "tannin": 72,
+    "acidity": 62,
+    "sweetness": 6,
+    "fruit_oak": 84
+   },
+   "tasting": {
+    "nose": "말린 무화과·가죽·바닐라·담뱃잎",
+    "palate": "부드러운 타닌과 오크 숙성의 복합미",
+    "finish": "길고 우아한 스파이스 여운"
+   },
+   "craft_note": "리오하 알타의 역사적인 양조장 CVNE. 최소 5년 이상 오크·병 숙성하는 그란 레세르바로 템프라니요의 우아한 복합미를 보여줍니다.",
+   "serve": "16~18℃ · 리오하 글라스",
+   "pairing": "양고기, 로스트 비프, 하몽",
+   "tags": [
+    "리오하",
+    "그란 레세르바",
+    "프리미엄"
+   ],
+   "image": {
+    "title": "CVNE bodega Imperial 1.jpg",
+    "kind": "winery",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/CVNE_bodega_Imperial_1.jpg/500px-CVNE_bodega_Imperial_1.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/CVNE_bodega_Imperial_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:CVNE_bodega_Imperial_1.jpg",
+    "artist": "Txo",
+    "license": "CC BY-SA 4.0",
+    "width": 4032,
+    "height": 3024,
+    "note": ""
+   }
+  },
+  {
+   "id": "vega-sicilia-unico",
+   "name_ko": "베가 실비아 우니코",
+   "name_en": "Vega Sicilia Único",
+   "winery": "Vega Sicilia",
+   "type": "레드",
+   "variety": "템프라니요",
+   "variety_detail": "템프라니요 · 카베르네 소비뇽 블렌드",
+   "region": "리베라 델 두에로",
+   "country": "스페인",
+   "vintage": "2011",
+   "abv": 14.0,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "50만원 이상",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "body": 88,
+    "tannin": 80,
+    "acidity": 64,
+    "sweetness": 6,
+    "fruit_oak": 92
+   },
+   "tasting": {
+    "nose": "말린 과일·가죽·시더·코코아",
+    "palate": "매우 풍성하고 부드러운 타닌, 긴 복합미",
+    "finish": "극도로 길고 우아한 여운"
+   },
+   "craft_note": "스페인 리베라 델 두에로의 전설적인 와이너리 베가 실비아. 수확 후 오랜 오크와 병 숙성을 거치는 우니코는 스페인 최고의 와인으로 꼽힙니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "로스트 램, 사냥 고기, 숙성 치즈",
+   "tags": [
+    "스페인",
+    "하이엔드",
+    "선물/기념일"
+   ],
+   "image": {
+    "title": "Vega Sicilia Único 2000.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Vega_Sicilia_%C3%9Anico_2000.jpg/500px-Vega_Sicilia_%C3%9Anico_2000.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Vega_Sicilia_%C3%9Anico_2000.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vega_Sicilia_%C3%9Anico_2000.jpg",
+    "artist": "Dominic Lockyer",
+    "license": "CC BY 2.0",
+    "width": 2322,
+    "height": 4128,
+    "note": ""
+   }
+  },
+  {
+   "id": "faustino-i",
+   "name_ko": "파우스티노 1 그란 레세르바",
+   "name_en": "Faustino I Gran Reserva",
+   "winery": "Bodegas Faustino",
+   "type": "레드",
+   "variety": "템프라니요",
+   "variety_detail": "템프라니요 85% · 그라시아노 · 마주엘로",
+   "region": "리오하",
+   "country": "스페인",
+   "vintage": "2010",
+   "abv": 13.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "4만~6만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 74,
+    "tannin": 66,
+    "acidity": 60,
+    "sweetness": 6,
+    "fruit_oak": 80
+   },
+   "tasting": {
+    "nose": "말린 자두·바닐라·가죽·스파이스",
+    "palate": "부드러운 오크와 둥근 과실",
+    "finish": "길고 따뜻한 스파이스 여운"
+   },
+   "craft_note": "리오하 오얀의 파우스티노는 전 세계에서 사랑받는 그란 레세르바 생산자. 장기 오크 숙성으로 부드럽고 클래식한 리오하 스타일을 만듭니다.",
+   "serve": "16~18℃ · 리오하 글라스",
+   "pairing": "양고기 구이, 치즈, 스튜",
+   "tags": [
+    "리오하",
+    "가성비",
+    "클래식"
+   ],
+   "image": {
+    "title": "1998 Gran Riserva Faustino I Rioja (5946943296).jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/1998_Gran_Riserva_Faustino_I_Rioja_%285946943296%29.jpg/500px-1998_Gran_Riserva_Faustino_I_Rioja_%285946943296%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/1998_Gran_Riserva_Faustino_I_Rioja_%285946943296%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1998_Gran_Riserva_Faustino_I_Rioja_(5946943296).jpg",
+    "artist": "Michal Osmenda from Brussels, Belgium",
+    "license": "CC BY-SA 2.0",
+    "width": 2848,
+    "height": 4288,
+    "note": ""
+   }
+  },
+  {
+   "id": "freixenet-cava",
+   "name_ko": "프레시넷 코르돈 네그로 카바",
+   "name_en": "Freixenet Cordon Negro Cava Brut",
+   "winery": "Freixenet",
+   "type": "스파클링",
+   "variety": "블렌드",
+   "variety_detail": "파레야다 · 마카베오 · 샤렐로",
+   "region": "카탈루냐",
+   "country": "스페인",
+   "vintage": "NV",
+   "abv": 11.5,
+   "body_level": "라이트",
+   "sweetness_level": "드라이",
+   "price_krw_band": "1만~2만원",
+   "price_tier": "입문",
+   "flavor": {
+    "body": 36,
+    "tannin": 18,
+    "acidity": 72,
+    "sweetness": 12,
+    "fruit_oak": 58
+   },
+   "tasting": {
+    "nose": "청사과·레몬·은은한 구운 빵",
+    "palate": "가볍고 청량한 거품, 신선한 산미",
+    "finish": "깔끔하고 짧은 여운"
+   },
+   "craft_note": "스페인 카탈루냐의 전통 스파클링 카바. 전통 방식(메토드 트라디시오날)으로 병내 2차 발효해 신선하고 가성비 좋은 스파클링을 만듭니다.",
+   "serve": "6~8℃ · 플루트",
+   "pairing": "타파스, 해산물, 전채",
+   "tags": [
+    "카바",
+    "스파클링",
+    "가성비"
+   ],
+   "image": {
+    "title": "Freixenet Cordon Negro Cava (8600473487).jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Freixenet_Cordon_Negro_Cava_%288600473487%29.jpg/500px-Freixenet_Cordon_Negro_Cava_%288600473487%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Freixenet_Cordon_Negro_Cava_%288600473487%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Freixenet_Cordon_Negro_Cava_(8600473487).jpg",
+    "artist": "Michal Osmenda from Brussels, Belgium",
+    "license": "CC BY 2.0",
+    "width": 2623,
+    "height": 3949,
+    "note": ""
+   }
+  },
+  {
+   "id": "tio-pepe-fino",
+   "name_ko": "티오 페페 피노",
+   "name_en": "Tío Pepe Fino Sherry",
+   "winery": "González Byass",
+   "type": "주정강화",
+   "variety": "팔로미노",
+   "variety_detail": "팔로미노 100%",
+   "region": "헤레스",
+   "country": "스페인",
+   "vintage": "NV",
+   "abv": 15.0,
+   "body_level": "라이트",
+   "sweetness_level": "드라이",
+   "price_krw_band": "2만~3만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 32,
+    "tannin": 24,
+    "acidity": 74,
+    "sweetness": 4,
+    "fruit_oak": 40
+   },
+   "tasting": {
+    "nose": "아몬드·그린 올리브·빵·바닷바람",
+    "palate": "매우 드라이하고 상쾌한 미네랄",
+    "finish": "짧고 깔끔한 아몬드 여운"
+   },
+   "craft_note": "헤레스의 대표 피노 셰리. 팔로미노 포도를 발효한 뒤 크림산으로 강화하고 플로르 효모 아래 숙성해 드라이하고 짭조름한 풍미를 냅니다.",
+   "serve": "6~8℃ · 코피타 잔",
+   "pairing": "하몽, 올리브, 해산물, 타파스",
+   "tags": [
+    "셰리",
+    "피노",
+    "드라이"
+   ],
+   "image": {
+    "title": "Tio Pepe En Rama 2020 bottleshot (1).jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Tio_Pepe_En_Rama_2020_bottleshot_%281%29.jpg/500px-Tio_Pepe_En_Rama_2020_bottleshot_%281%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Tio_Pepe_En_Rama_2020_bottleshot_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tio_Pepe_En_Rama_2020_bottleshot_(1).jpg",
+    "artist": "Nigab Pressbilder",
+    "license": "CC BY 2.0",
+    "width": 2123,
+    "height": 5222,
+    "note": ""
+   }
+  },
+  {
+   "id": "martin-codax-albarino",
+   "name_ko": "마르틴 코드악스 알바리뇨",
+   "name_en": "Martín Códax Albariño",
+   "winery": "Martín Códax",
+   "type": "화이트",
+   "variety": "알바리뇨",
+   "variety_detail": "알바리뇨 100%",
+   "region": "리아스 바이사스",
+   "country": "스페인",
+   "vintage": "2022",
+   "abv": 12.5,
+   "body_level": "라이트",
+   "sweetness_level": "드라이",
+   "price_krw_band": "2만~4만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 44,
+    "tannin": 18,
+    "acidity": 78,
+    "sweetness": 6,
+    "fruit_oak": 60
+   },
+   "tasting": {
+    "nose": "복숭아·라임·흰 꽃·바닷바람",
+    "palate": "상쾌한 산미와 약간의 기포감 있는 미네랄",
+    "finish": "길고 짭조름한 여운"
+   },
+   "craft_note": "스페인 갈리시아 리아스 바이사스의 알바리뇨. 해안의 시원한 기후와 화강암 토양이 신선한 산미와 짭조름한 미네랄을 만듭니다.",
+   "serve": "8~10℃ · 화이트 와인 잔",
+   "pairing": "굴, 조개, 문어, 해산물",
+   "tags": [
+    "알바리뇨",
+    "해산물",
+    "상쾌"
+   ],
+   "image": {
+    "title": "Fachada principal da adega Martín Codax (27-09-2008).jpg",
+    "kind": "winery",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Fachada_principal_da_adega_Mart%C3%ADn_Codax_%2827-09-2008%29.jpg/500px-Fachada_principal_da_adega_Mart%C3%ADn_Codax_%2827-09-2008%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Fachada_principal_da_adega_Mart%C3%ADn_Codax_%2827-09-2008%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fachada_principal_da_adega_Mart%C3%ADn_Codax_(27-09-2008).jpg",
+    "artist": "gl:User:Iago Pillado",
+    "license": "CC BY-SA 2.5 es",
+    "width": 3888,
+    "height": 2592,
+    "note": ""
+   }
+  },
+  {
+   "id": "gonzalez-byass-nectar",
+   "name_ko": "곤살레스 비야스 넥타르 PX",
+   "name_en": "González Byass Nectar Pedro Ximénez",
+   "winery": "González Byass",
+   "type": "디저트",
+   "variety": "페드로 히메네스",
+   "variety_detail": "페드로 히메네스 100%",
+   "region": "헤레스",
+   "country": "스페인",
+   "vintage": "NV",
+   "abv": 15.0,
+   "body_level": "풀",
+   "sweetness_level": "스위트",
+   "price_krw_band": "2만~4만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 74,
+    "tannin": 30,
+    "acidity": 40,
+    "sweetness": 98,
+    "fruit_oak": 78
+   },
+   "tasting": {
+    "nose": "건포도·무화과·다크초콜릿·커피",
+    "palate": "시럽처럼 농축된 달콤함, 부드러운 산미",
+    "finish": "매우 길고 진한 건과일 여운"
+   },
+   "craft_note": "헤레스의 페드로 히메네스 셰리. 햇볕에 건조한 포도를 농축 발효해 건포도·커피·초콜릿 같은 진한 단맛을 냅니다.",
+   "serve": "12~14℃ · 디저트 와인 잔",
+   "pairing": "바닐라 아이스크림, 다크초콜릿, 블루치즈",
+   "tags": [
+    "디저트 와인",
+    "PX 셰리",
+    "스위트"
+   ],
+   "image": {
+    "title": "Nectar pedro ximenez nigab.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Nectar_pedro_ximenez_nigab.jpg/500px-Nectar_pedro_ximenez_nigab.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nectar_pedro_ximenez_nigab.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nectar_pedro_ximenez_nigab.jpg",
+    "artist": "Nigab Pressbilder",
+    "license": "CC BY 2.0",
+    "width": 593,
+    "height": 2362,
+    "note": ""
+   }
+  },
+  {
+   "id": "opus-one",
+   "name_ko": "오퍼스 원",
+   "name_en": "Opus One",
+   "winery": "Opus One Winery",
+   "type": "레드",
+   "variety": "카베르네 소비뇽",
+   "variety_detail": "카베르네 소비뇽 80% · 메를로 · 카베르네 프랑",
+   "region": "나파밸리",
+   "country": "미국",
+   "vintage": "2019",
+   "abv": 14.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "50만원 이상",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "body": 88,
+    "tannin": 80,
+    "acidity": 58,
+    "sweetness": 8,
+    "fruit_oak": 90
+   },
+   "tasting": {
+    "nose": "블랙커런트·베르가못·모카·오크",
+    "palate": "벨벳 같은 타닌과 농축된 과실, 긴 산미",
+    "finish": "길고 우아한 오크 여운"
+   },
+   "craft_note": "프랑스 샤토 무통과 미국 로버트 몬다비가 1979년 공동 설립한 나파밸리 와이너리. 보르도식 블렌드와 나파밸리 과실의 힘을 결합했습니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "스테이크, 로스트 비프, 숙성 치즈",
+   "tags": [
+    "나파밸리",
+    "하이엔드",
+    "선물/기념일"
+   ],
+   "image": {
+    "title": "Opus One 1997.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Opus_One_1997.jpg/500px-Opus_One_1997.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Opus_One_1997.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Opus_One_1997.jpg",
+    "artist": "Diego Cosenza",
+    "license": "CC BY 2.0",
+    "width": 576,
+    "height": 768,
+    "note": ""
+   }
+  },
+  {
+   "id": "screaming-eagle",
+   "name_ko": "스크리밍 이글 카베르네 소비뇽",
+   "name_en": "Screaming Eagle Cabernet Sauvignon",
+   "winery": "Screaming Eagle",
+   "type": "레드",
+   "variety": "카베르네 소비뇽",
+   "variety_detail": "카베르네 소비뇽 100%",
+   "region": "나파밸리",
+   "country": "미국",
+   "vintage": "2019",
+   "abv": 14.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "100만원 이상",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "body": 90,
+    "tannin": 78,
+    "acidity": 60,
+    "sweetness": 8,
+    "fruit_oak": 92
+   },
+   "tasting": {
+    "nose": "블랙커런트·바이올렛·모카·시더",
+    "palate": "매우 정교한 풀 바디, 실크 같은 타닌",
+    "finish": "길고 화려한 여운"
+   },
+   "craft_note": "나파밸리 오크빌의 컬트 와인. 소량 생산으로 필수 할당제로만 유통되며, 섬세함과 농축미를 동시에 지닌 카베르네로 유명합니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "스테이크, 양갈비, 트러플 요리",
+   "tags": [
+    "컬트",
+    "나파밸리",
+    "하이엔드"
+   ],
+   "image": null
+  },
+  {
+   "id": "stags-leap-cabernet",
+   "name_ko": "스태그스 리프 카베르네 소비뇽",
+   "name_en": "Stag's Leap Wine Cellars Cabernet Sauvignon",
+   "winery": "Stag's Leap Wine Cellars",
+   "type": "레드",
+   "variety": "카베르네 소비뇽",
+   "variety_detail": "카베르네 소비뇽 90% 내외",
+   "region": "나파밸리",
+   "country": "미국",
+   "vintage": "2019",
+   "abv": 14.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "20만~30만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 86,
+    "tannin": 78,
+    "acidity": 60,
+    "sweetness": 8,
+    "fruit_oak": 86
+   },
+   "tasting": {
+    "nose": "블랙커런트·자두·시더·초콜릿",
+    "palate": "풀 바디, 탄탄한 타닌과 균형 잡힌 산미",
+    "finish": "길고 스파이시한 오크 여운"
+   },
+   "craft_note": "1976년 \"파리의 심판\"에서 프랑스 와인을 꺾고 주목받은 나파밸리 와이너리. 카베르네 소비뇽 중심으로 우아한 나파밸리 스타일을 만듭니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "스테이크, 바비큐, 하드 치즈",
+   "tags": [
+    "나파밸리",
+    "카베르네",
+    "프리미엄"
+   ],
+   "image": {
+    "title": "Stag's Leap Wine Cellars Cabernet Sauvignon CASK 23 1997.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Stag%27s_Leap_Wine_Cellars_Cabernet_Sauvignon_CASK_23_1997.jpg/500px-Stag%27s_Leap_Wine_Cellars_Cabernet_Sauvignon_CASK_23_1997.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stag%27s_Leap_Wine_Cellars_Cabernet_Sauvignon_CASK_23_1997.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stag%27s_Leap_Wine_Cellars_Cabernet_Sauvignon_CASK_23_1997.jpg",
+    "artist": "Nagarazoku",
+    "license": "CC BY-SA 2.0",
+    "width": 2000,
+    "height": 3008,
+    "note": ""
+   }
+  },
+  {
+   "id": "caymus-special-selection",
+   "name_ko": "케일러스 스페셜 셀렉션",
+   "name_en": "Caymus Special Selection Cabernet Sauvignon",
+   "winery": "Caymus Vineyards",
+   "type": "레드",
+   "variety": "카베르네 소비뇽",
+   "variety_detail": "카베르네 소비뇽 100%",
+   "region": "나파밸리",
+   "country": "미국",
+   "vintage": "2020",
+   "abv": 14.8,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "25만~35만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 90,
+    "tannin": 74,
+    "acidity": 54,
+    "sweetness": 12,
+    "fruit_oak": 88
+   },
+   "tasting": {
+    "nose": "진한 블랙베리·자두·모카·바닐라",
+    "palate": "매우 풍성하고 달콤한 과실, 부드러운 타닌",
+    "finish": "길고 농축된 여운"
+   },
+   "craft_note": "나파밸리 케일러스의 최상급 셀렉션. 잘 익은 카베르네 포도를 사용해 과실의 농축미와 부드러운 타닌을 극대화했습니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "스테이크, 갈비, 바비큐",
+   "tags": [
+    "나파밸리",
+    "풀 바디",
+    "프리미엄"
+   ],
+   "image": null
+  },
+  {
+   "id": "duckhorn-cabernet",
+   "name_ko": "덕혼 나파밸리 카베르네 소비뇽",
+   "name_en": "Duckhorn Napa Valley Cabernet Sauvignon",
+   "winery": "Duckhorn Vineyards",
+   "type": "레드",
+   "variety": "카베르네 소비뇽",
+   "variety_detail": "카베르네 소비뇽 85% · 메를로 블렌드",
+   "region": "나파밸리",
+   "country": "미국",
+   "vintage": "2020",
+   "abv": 14.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "10만~15만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 84,
+    "tannin": 74,
+    "acidity": 58,
+    "sweetness": 8,
+    "fruit_oak": 84
+   },
+   "tasting": {
+    "nose": "블랙커런트·자두·모카·시더",
+    "palate": "풀 바디, 부드러운 타닌과 균형 잡힌 산미",
+    "finish": "길고 매끄러운 오크 여운"
+   },
+   "craft_note": "1976년 설립된 나파밸리 덕혼 빈야드. 메를로와 카베르네를 정교하게 블렌딩해 풍만하면서 균형 잡힌 나파밸리 레드를 만듭니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "스테이크, 버섯 요리, 치즈",
+   "tags": [
+    "나파밸리",
+    "카베르네",
+    "밸런스"
+   ],
+   "image": {
+    "title": "Duckhorn Vineyards Estate House.jpg",
+    "kind": "winery",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Duckhorn_Vineyards_Estate_House.jpg/500px-Duckhorn_Vineyards_Estate_House.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Duckhorn_Vineyards_Estate_House.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Duckhorn_Vineyards_Estate_House.jpg",
+    "artist": "Robert McClenahan, photographer",
+    "license": "CC BY-SA 3.0",
+    "width": 3007,
+    "height": 2254,
+    "note": ""
+   }
+  },
+  {
+   "id": "kendall-jackson-chardonnay",
+   "name_ko": "켄달 잭슨 샤르도네",
+   "name_en": "Kendall-Jackson Vintner's Reserve Chardonnay",
+   "winery": "Kendall-Jackson",
+   "type": "화이트",
+   "variety": "샤르도네",
+   "variety_detail": "샤르도네 100%",
+   "region": "캘리포니아",
+   "country": "미국",
+   "vintage": "2022",
+   "abv": 13.5,
+   "body_level": "미디엄",
+   "sweetness_level": "드라이",
+   "price_krw_band": "2만~3만원",
+   "price_tier": "입문",
+   "flavor": {
+    "body": 64,
+    "tannin": 26,
+    "acidity": 58,
+    "sweetness": 10,
+    "fruit_oak": 74
+   },
+   "tasting": {
+    "nose": "파인애플·복숭아·바닐라·버터",
+    "palate": "풍만한 과실과 크리미한 오크",
+    "finish": "부드럽고 약간 단맛이 도는 여운"
+   },
+   "craft_note": "캘리포니아 켄달 잭슨의 대표 샤르도네. 오크 숙성으로 바닐라·버터 풍미를 더하고 잘 익은 열대과일을 살려 풍만한 스타일을 냅니다.",
+   "serve": "10~12℃ · 샤르도네 글라스",
+   "pairing": "닭고기, 크림 파스타, 연어",
+   "tags": [
+    "샤르도네",
+    "캘리포니아",
+    "가성비"
+   ],
+   "image": {
+    "title": "Kendall-Jackson Wine Center, Santa Rosa, California, USA (6842392634).jpg",
+    "kind": "winery",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Kendall-Jackson_Wine_Center%2C_Santa_Rosa%2C_California%2C_USA_%286842392634%29.jpg/500px-Kendall-Jackson_Wine_Center%2C_Santa_Rosa%2C_California%2C_USA_%286842392634%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Kendall-Jackson_Wine_Center%2C_Santa_Rosa%2C_California%2C_USA_%286842392634%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kendall-Jackson_Wine_Center,_Santa_Rosa,_California,_USA_(6842392634).jpg",
+    "artist": "Jim G from Silicon Valley, CA, USA",
+    "license": "CC BY 2.0",
+    "width": 4320,
+    "height": 3240,
+    "note": ""
+   }
+  },
+  {
+   "id": "king-estate-pinot-gris",
+   "name_ko": "킹 에스테이트 피노 그리",
+   "name_en": "King Estate Pinot Gris",
+   "winery": "King Estate Winery",
+   "type": "화이트",
+   "variety": "피노 그리지오",
+   "variety_detail": "피노 그리지오 100%",
+   "region": "오리건",
+   "country": "미국",
+   "vintage": "2022",
+   "abv": 13.0,
+   "body_level": "라이트",
+   "sweetness_level": "드라이",
+   "price_krw_band": "3만~4만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 44,
+    "tannin": 16,
+    "acidity": 68,
+    "sweetness": 8,
+    "fruit_oak": 58
+   },
+   "tasting": {
+    "nose": "복숭아·배·시트러스·흰 꽃",
+    "palate": "상쾌하고 둥근 바디, 부드러운 산미",
+    "finish": "깔끔하고 과일 향이 남음"
+   },
+   "craft_note": "오리건 유진의 유기농 와이너리 킹 에스테이트. 서늘한 기후의 피노 그리로 섬세한 과실과 산미를 냅니다.",
+   "serve": "8~10℃ · 화이트 와인 잔",
+   "pairing": "연어, 샐러드, 닭고기",
+   "tags": [
+    "피노 그리지오",
+    "오리건",
+    "드라이"
+   ],
+   "image": {
+    "title": "Glass of Pinot Gris, King Estate, Oregon.jpg",
+    "kind": "glass",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Glass_of_Pinot_Gris%2C_King_Estate%2C_Oregon.jpg/500px-Glass_of_Pinot_Gris%2C_King_Estate%2C_Oregon.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Glass_of_Pinot_Gris%2C_King_Estate%2C_Oregon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Glass_of_Pinot_Gris,_King_Estate,_Oregon.jpg",
+    "artist": "Jeff Kubina",
+    "license": "CC BY-SA 2.0",
+    "width": 1999,
+    "height": 2000,
+    "note": ""
+   }
+  },
+  {
+   "id": "almaviva",
+   "name_ko": "알마비바",
+   "name_en": "Almaviva",
+   "winery": "Viña Almaviva",
+   "type": "레드",
+   "variety": "카베르네 소비뇽",
+   "variety_detail": "카베르네 소비뇽 70% · 카르메네르 25%",
+   "region": "마이포",
+   "country": "칠레",
+   "vintage": "2020",
+   "abv": 14.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "20만~30만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 86,
+    "tannin": 78,
+    "acidity": 58,
+    "sweetness": 8,
+    "fruit_oak": 88
+   },
+   "tasting": {
+    "nose": "블랙커런트·카시스·모카·시더",
+    "palate": "풀 바디, 부드러운 타닌과 농축된 과실",
+    "finish": "길고 우아한 오크 여운"
+   },
+   "craft_note": "프랑스 샤토 무통과 칠레 콘차 이 토로가 합작한 와이너리. 카베르네와 칠레 전통 카르메네르를 블렌딩해 칠레 최고의 와인 중 하나로 꼽힙니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "스테이크, 양갈비, 치즈",
+   "tags": [
+    "칠레",
+    "프리미엄",
+    "선물/기념일"
+   ],
+   "image": null
+  },
+  {
+   "id": "montes-alpha-cabernet",
+   "name_ko": "몬테스 알파 카베르네 소비뇽",
+   "name_en": "Montes Alpha Cabernet Sauvignon",
+   "winery": "Viña Montes",
+   "type": "레드",
+   "variety": "카베르네 소비뇽",
+   "variety_detail": "카베르네 소비뇽 90% · 메를로 10%",
+   "region": "콜차구아",
+   "country": "칠레",
+   "vintage": "2020",
+   "abv": 14.0,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "3만~5만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 80,
+    "tannin": 72,
+    "acidity": 58,
+    "sweetness": 8,
+    "fruit_oak": 82
+   },
+   "tasting": {
+    "nose": "블랙커런트·자두·바닐라·스파이스",
+    "palate": "풀 바디, 부드러운 타닌과 둥근 과실",
+    "finish": "길고 오크 향이 남음"
+   },
+   "craft_note": "칠레 몬테스의 간판 라인. 콜차구아 계곡의 포도를 사용하고 프렌치 오크에서 숙성해 풍만한 과실과 오크의 균형을 냅니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "스테이크, 바비큐, 파스타",
+   "tags": [
+    "칠레",
+    "카베르네",
+    "가성비"
+   ],
+   "image": null
+  },
+  {
+   "id": "casillero-del-diablo-cabernet",
+   "name_ko": "카시예로 델 디아블로 카베르네 소비뇽",
+   "name_en": "Casillero del Diablo Cabernet Sauvignon",
+   "winery": "Concha y Toro",
+   "type": "레드",
+   "variety": "카베르네 소비뇽",
+   "variety_detail": "카베르네 소비뇽 90% 내외",
+   "region": "마이포",
+   "country": "칠레",
+   "vintage": "2022",
+   "abv": 13.5,
+   "body_level": "미디엄",
+   "sweetness_level": "드라이",
+   "price_krw_band": "1만~2만원",
+   "price_tier": "입문",
+   "flavor": {
+    "body": 68,
+    "tannin": 62,
+    "acidity": 56,
+    "sweetness": 8,
+    "fruit_oak": 70
+   },
+   "tasting": {
+    "nose": "블랙베리·체리·바닐라·후추",
+    "palate": "중간 바디, 부드러운 타닌과 둥근 과실",
+    "finish": "깔끔하고 약간 스파이시한 여운"
+   },
+   "craft_note": "칠레 콘차 이 토로의 대표 브랜드. 마이포 계곡의 카베르네를 오크 숙성해 풍만하고 마시기 쉬운 스타일로 만듭니다.",
+   "serve": "15~17℃ · 보르도 글라스",
+   "pairing": "스테이크, 타코, 바비큐",
+   "tags": [
+    "칠레",
+    "가성비",
+    "입문자 추천"
+   ],
+   "image": {
+    "title": "Casillero del Diablo wine.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Casillero_del_Diablo_wine.jpg/500px-Casillero_del_Diablo_wine.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Casillero_del_Diablo_wine.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Casillero_del_Diablo_wine.jpg",
+    "artist": "No machine-readable author provided. Jorgebarrios assumed (based on copyright cl",
+    "license": "Public domain",
+    "width": 1661,
+    "height": 2500,
+    "note": ""
+   }
+  },
+  {
+   "id": "catena-malbec",
+   "name_ko": "카테나 말벡",
+   "name_en": "Catena Zapata Catena Malbec",
+   "winery": "Catena Zapata",
+   "type": "레드",
+   "variety": "말벡",
+   "variety_detail": "말벡 100%",
+   "region": "멘도사",
+   "country": "아르헨티나",
+   "vintage": "2021",
+   "abv": 14.0,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "3만~5만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 80,
+    "tannin": 70,
+    "acidity": 56,
+    "sweetness": 10,
+    "fruit_oak": 84
+   },
+   "tasting": {
+    "nose": "자두·블랙베리·바이올렛·모카",
+    "palate": "풀 바디, 부드러운 타닌과 풍성한 과실",
+    "finish": "길고 약간 단맛이 도는 여운"
+   },
+   "craft_note": "아르헨티나 멘도사의 카테나 자파타가 말벡의 잠재력을 세계에 알린 대표작. 고도가 높은 포도밭에서 잘 익은 말벡을 수확합니다.",
+   "serve": "16~18℃ · 말벡 글라스",
+   "pairing": "그릴드 비프, 엠파나다, 바비큐",
+   "tags": [
+    "말벡",
+    "아르헨티나",
+    "가성비"
+   ],
+   "image": {
+    "title": "DV Catena wine at La Brigada - Buenos Aires Argentina (5269213557).jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/DV_Catena_wine_at_La_Brigada_-_Buenos_Aires_Argentina_%285269213557%29.jpg/500px-DV_Catena_wine_at_La_Brigada_-_Buenos_Aires_Argentina_%285269213557%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/DV_Catena_wine_at_La_Brigada_-_Buenos_Aires_Argentina_%285269213557%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DV_Catena_wine_at_La_Brigada_-_Buenos_Aires_Argentina_(5269213557).jpg",
+    "artist": "David Berkowitz from New York, NY, USA",
+    "license": "CC BY 2.0",
+    "width": 4320,
+    "height": 3240,
+    "note": ""
+   }
+  },
+  {
+   "id": "luigi-bosca-malbec",
+   "name_ko": "루이지 보스카 말벡",
+   "name_en": "Luigi Bosca Malbec",
+   "winery": "Luigi Bosca",
+   "type": "레드",
+   "variety": "말벡",
+   "variety_detail": "말벡 100%",
+   "region": "멘도사",
+   "country": "아르헨티나",
+   "vintage": "2020",
+   "abv": 14.0,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "4만~6만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 78,
+    "tannin": 68,
+    "acidity": 58,
+    "sweetness": 8,
+    "fruit_oak": 82
+   },
+   "tasting": {
+    "nose": "자두·체리·바이올렛·스파이스",
+    "palate": "풀 바디, 실키한 타닌과 균형 잡힌 산미",
+    "finish": "길고 우아한 과실 여운"
+   },
+   "craft_note": "1901년부터 이어진 아르헨티나 멘도사의 명가 루이지 보스카. 멘도사 말벡의 전통적인 우아함을 보여줍니다.",
+   "serve": "16~18℃ · 말벡 글라스",
+   "pairing": "스테이크, 양고기, 숙성 치즈",
+   "tags": [
+    "말벡",
+    "아르헨티나",
+    "밸런스"
+   ],
+   "image": {
+    "title": "Bodega Luigi Bosca.jpg",
+    "kind": "winery",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bodega_Luigi_Bosca.jpg/500px-Bodega_Luigi_Bosca.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Bodega_Luigi_Bosca.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bodega_Luigi_Bosca.jpg",
+    "artist": "Bodega Luigi Bosca",
+    "license": "Public domain",
+    "width": 842,
+    "height": 561,
+    "note": ""
+   }
+  },
+  {
+   "id": "penfolds-grange",
+   "name_ko": "펜폴즈 그란지",
+   "name_en": "Penfolds Grange",
+   "winery": "Penfolds",
+   "type": "레드",
+   "variety": "시라/쉬라즈",
+   "variety_detail": "시라 96% · 카베르네 소비뇽 4%",
+   "region": "바로사",
+   "country": "호주",
+   "vintage": "2018",
+   "abv": 14.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "60만~100만원",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "body": 88,
+    "tannin": 80,
+    "acidity": 60,
+    "sweetness": 8,
+    "fruit_oak": 92
+   },
+   "tasting": {
+    "nose": "블랙베리·블랙페퍼·모카·시더",
+    "palate": "매우 풍성한 풀 바디, 탄탄한 타닌",
+    "finish": "길고 화려한 오크 여운"
+   },
+   "craft_note": "1951년 첫 빈티지를 시작으로 호주 최고의 와인으로 자리 잡은 펜폴즈 그란지. 미국산 오크와 다지역 시라 블렌드로 장기 숙성 잠재력을 지닙니다.",
+   "serve": "16~18℃ · 시라 글라스",
+   "pairing": "스테이크, 로스트 램, 트러플",
+   "tags": [
+    "호주",
+    "하이엔드",
+    "선물/기념일"
+   ],
+   "image": {
+    "title": "PenfoldsGrange.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/PenfoldsGrange.jpg/500px-PenfoldsGrange.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/PenfoldsGrange.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:PenfoldsGrange.jpg",
+    "artist": "CocktailSteward",
+    "license": "Public domain",
+    "width": 1000,
+    "height": 2890,
+    "note": ""
+   }
+  },
+  {
+   "id": "penfolds-bin-389",
+   "name_ko": "펜폴즈 빈 389 카베르네 쉬라즈",
+   "name_en": "Penfolds Bin 389 Cabernet Shiraz",
+   "winery": "Penfolds",
+   "type": "레드",
+   "variety": "카베르네 소비뇽",
+   "variety_detail": "카베르네 소비뇽 57% · 시라 43%",
+   "region": "사우스오스트레일리아",
+   "country": "호주",
+   "vintage": "2019",
+   "abv": 14.5,
+   "body_level": "풀",
+   "sweetness_level": "드라이",
+   "price_krw_band": "12만~18만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 86,
+    "tannin": 78,
+    "acidity": 58,
+    "sweetness": 8,
+    "fruit_oak": 88
+   },
+   "tasting": {
+    "nose": "블랙커런트·블랙베리·모카·스파이스",
+    "palate": "풀 바디, 탄탄한 탄닌과 풍성한 과실",
+    "finish": "길고 오크 향이 남음"
+   },
+   "craft_note": "펜폴즈의 대표 블렌드로 \"베이비 그란지\"라 불립니다. 그란지와 같은 오크통에서 숙성해 카베르네의 구조와 시라의 풍만함을 결합했습니다.",
+   "serve": "16~18℃ · 보르도 글라스",
+   "pairing": "스테이크, 바비큐, 하드 치즈",
+   "tags": [
+    "호주",
+    "블렌드",
+    "프리미엄"
+   ],
+   "image": {
+    "title": "Penfolds Magill 20190626 155109.jpg",
+    "kind": "winery",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Penfolds_Magill_20190626_155109.jpg/500px-Penfolds_Magill_20190626_155109.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Penfolds_Magill_20190626_155109.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Penfolds_Magill_20190626_155109.jpg",
+    "artist": "Picadder",
+    "license": "CC BY-SA 4.0",
+    "width": 4608,
+    "height": 3456,
+    "note": ""
+   }
+  },
+  {
+   "id": "yellowtail-shiraz",
+   "name_ko": "옐로 테일 쉬라즈",
+   "name_en": "[yellow tail] Shiraz",
+   "winery": "Casella Family Brands",
+   "type": "레드",
+   "variety": "시라/쉬라즈",
+   "variety_detail": "시라 100%",
+   "region": "사우스이스턴 오스트레일리아",
+   "country": "호주",
+   "vintage": "2022",
+   "abv": 13.5,
+   "body_level": "미디엄",
+   "sweetness_level": "드라이",
+   "price_krw_band": "1만~2만원",
+   "price_tier": "입문",
+   "flavor": {
+    "body": 64,
+    "tannin": 56,
+    "acidity": 52,
+    "sweetness": 14,
+    "fruit_oak": 68
+   },
+   "tasting": {
+    "nose": "자두·블랙베리·바닐라·약간의 후추",
+    "palate": "중간 바디, 부드럽고 둥근 과실",
+    "finish": "짧고 약간 단맛이 남음"
+   },
+   "craft_note": "호주 카셀라 패밀리가 만드는 대표적인 데일리 와인. 잘 익은 시라 과실과 부드러운 타닌으로 처음 와인을 접하는 사람도 편하게 마시도록 설계했습니다.",
+   "serve": "15~17℃ · 레드 와인 잔",
+   "pairing": "바비큐, 버거, 매콤한 고기",
+   "tags": [
+    "호주",
+    "가성비",
+    "입문자 추천"
+   ],
+   "image": {
+    "title": "Yellowtail.jpg",
+    "kind": "bottle",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Yellowtail.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Yellowtail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yellowtail.jpg",
+    "artist": "Byung do jung",
+    "license": "CC BY-SA 3.0",
+    "width": 420,
+    "height": 559,
+    "note": ""
+   }
+  },
+  {
+   "id": "cloudy-bay-sauvignon-blanc",
+   "name_ko": "클라우디 베이 소비뇽 블랑",
+   "name_en": "Cloudy Bay Sauvignon Blanc",
+   "winery": "Cloudy Bay Vineyards",
+   "type": "화이트",
+   "variety": "소비뇽 블랑",
+   "variety_detail": "소비뇽 블랑 100%",
+   "region": "말보로",
+   "country": "뉴질랜드",
+   "vintage": "2023",
+   "abv": 13.5,
+   "body_level": "미디엄",
+   "sweetness_level": "드라이",
+   "price_krw_band": "5만~7만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 50,
+    "tannin": 20,
+    "acidity": 84,
+    "sweetness": 6,
+    "fruit_oak": 66
+   },
+   "tasting": {
+    "nose": "패션프루트·라임·구스베리·풀",
+    "palate": "강렬한 산미와 열대과일, 드라이한 바디",
+    "finish": "길고 상쾌한 산미"
+   },
+   "craft_note": "1985년 말보로에 설립된 클라우디 베이. 뉴질랜드 소비뇽 블랑의 세계적 기준을 세운 와이너리로, 향긋한 열대과일과 산미가 특징입니다.",
+   "serve": "8~10℃ · 화이트 와인 잔",
+   "pairing": "굴, 해산물, 염소 치즈",
+   "tags": [
+    "소비뇽 블랑",
+    "뉴질랜드",
+    "프리미엄"
+   ],
+   "image": {
+    "title": "Cloudy Bay Vineyard.jpg",
+    "kind": "vineyard",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cloudy_Bay_Vineyard.jpg/500px-Cloudy_Bay_Vineyard.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Cloudy_Bay_Vineyard.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cloudy_Bay_Vineyard.jpg",
+    "artist": "Matt Boulton",
+    "license": "CC BY-SA 2.0",
+    "width": 3660,
+    "height": 2663,
+    "note": ""
+   }
+  },
+  {
+   "id": "villa-maria-sauvignon-blanc",
+   "name_ko": "빌라 마리아 소비뇽 블랑",
+   "name_en": "Villa Maria Private Bin Sauvignon Blanc",
+   "winery": "Villa Maria",
+   "type": "화이트",
+   "variety": "소비뇽 블랑",
+   "variety_detail": "소비뇽 블랑 100%",
+   "region": "말보로",
+   "country": "뉴질랜드",
+   "vintage": "2023",
+   "abv": 13.0,
+   "body_level": "라이트",
+   "sweetness_level": "드라이",
+   "price_krw_band": "2만~3만원",
+   "price_tier": "입문",
+   "flavor": {
+    "body": 46,
+    "tannin": 18,
+    "acidity": 82,
+    "sweetness": 8,
+    "fruit_oak": 62
+   },
+   "tasting": {
+    "nose": "패션프루트·레몬·허브",
+    "palate": "상쾌한 산미와 가벼운 바디",
+    "finish": "깔끔하고 짧은 여운"
+   },
+   "craft_note": "뉴질랜드 빌라 마리아의 대표 라인. 말보로의 시원한 기후에서 자란 소비뇽 블랑으로 신선하면서 가성비 좋은 화이트를 만듭니다.",
+   "serve": "8~10℃ · 화이트 와인 잔",
+   "pairing": "샐러드, 해산물, 닭고기",
+   "tags": [
+    "소비뇽 블랑",
+    "뉴질랜드",
+    "가성비"
+   ],
+   "image": null
+  },
+  {
+   "id": "dr-loosen-riesling",
+   "name_ko": "닥터 로젠 리슬링 카비네트",
+   "name_en": "Dr. Loosen Riesling Kabinett",
+   "winery": "Dr. Loosen",
+   "type": "화이트",
+   "variety": "리슬링",
+   "variety_detail": "리슬링 100%",
+   "region": "모젤",
+   "country": "독일",
+   "vintage": "2021",
+   "abv": 8.5,
+   "body_level": "라이트",
+   "sweetness_level": "오프드라이",
+   "price_krw_band": "3만~5만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 48,
+    "tannin": 20,
+    "acidity": 88,
+    "sweetness": 32,
+    "fruit_oak": 62
+   },
+   "tasting": {
+    "nose": "청사과·라임·흰 꽃·슬레이트",
+    "palate": "낮은 도수와 높은 산미, 은은한 단맛",
+    "finish": "상쾌하고 긴 산미"
+   },
+   "craft_note": "독일 모젤의 닥터 로젠이 만든 카비네트 리슬링. 슬레이트 경사지의 리슬링을 일찍 수확해 낮은 도수와 높은 산미, 가벼운 단맛을 냅니다.",
+   "serve": "8~10℃ · 리슬링 글라스",
+   "pairing": "매운 태국 음식, 돼지고기, 치즈",
+   "tags": [
+    "리슬링",
+    "모젤",
+    "오프드라이"
+   ],
+   "image": {
+    "title": "DrLoosen BA 2006.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/DrLoosen_BA_2006.jpg/500px-DrLoosen_BA_2006.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/DrLoosen_BA_2006.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DrLoosen_BA_2006.jpg",
+    "artist": "Tomas er",
+    "license": "CC BY-SA 3.0",
+    "width": 722,
+    "height": 1977,
+    "note": ""
+   }
+  },
+  {
+   "id": "robert-weil-riesling",
+   "name_ko": "로베르트 바일 리슬링 카비네트",
+   "name_en": "Robert Weil Riesling Kabinett",
+   "winery": "Weingut Robert Weil",
+   "type": "화이트",
+   "variety": "리슬링",
+   "variety_detail": "리슬링 100%",
+   "region": "라인가우",
+   "country": "독일",
+   "vintage": "2021",
+   "abv": 10.0,
+   "body_level": "라이트",
+   "sweetness_level": "오프드라이",
+   "price_krw_band": "4만~6만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 52,
+    "tannin": 22,
+    "acidity": 86,
+    "sweetness": 30,
+    "fruit_oak": 66
+   },
+   "tasting": {
+    "nose": "복숭아·살구·라임·미네랄",
+    "palate": "섬세한 단맛과 날카로운 산미의 균형",
+    "finish": "길고 우아한 미네랄 여운"
+   },
+   "craft_note": "라인가우의 명가 로베르트 바일. 리슬링 특유의 높은 산미와 섬세한 과실, 미네랄을 살린 카비네트 와인입니다.",
+   "serve": "8~10℃ · 리슬링 글라스",
+   "pairing": "아시안 요리, 훈제 연어, 과일",
+   "tags": [
+    "리슬링",
+    "라인가우",
+    "밸런스"
+   ],
+   "image": {
+    "title": "Robert Weil 2011.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Robert_Weil_2011.jpg/500px-Robert_Weil_2011.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Robert_Weil_2011.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Robert_Weil_2011.jpg",
+    "artist": "Boberger",
+    "license": "CC BY-SA 3.0",
+    "width": 3024,
+    "height": 2815,
+    "note": ""
+   }
+  },
+  {
+   "id": "taylors-10-tawny",
+   "name_ko": "테일러스 10년 토니 포트",
+   "name_en": "Taylor's 10 Year Old Tawny Port",
+   "winery": "Taylor's",
+   "type": "주정강화",
+   "variety": "블렌드",
+   "variety_detail": "토리니가 프랑카 등 포르투갈 전통 품종 블렌드",
+   "region": "도우루",
+   "country": "포르투갈",
+   "vintage": "NV",
+   "abv": 20.0,
+   "body_level": "풀",
+   "sweetness_level": "스위트",
+   "price_krw_band": "4만~6만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 76,
+    "tannin": 44,
+    "acidity": 52,
+    "sweetness": 88,
+    "fruit_oak": 84
+   },
+   "tasting": {
+    "nose": "말린 무화과·카라멜·견과·오렌지 껍질",
+    "palate": "부드럽고 둥근 단맛, 산뜻한 산미",
+    "finish": "길고 견과류·오크 여운"
+   },
+   "craft_note": "포르투갈 도우루의 명가 테일러스. 오크통에서 평균 10년 숙성한 토니 포트로, 산화 숙성에서 오는 견과·카라멜 풍미가 특징입니다.",
+   "serve": "14~16℃ · 포트 글라스",
+   "pairing": "훈제 아몬드, 다크초콜릿, 블루치즈",
+   "tags": [
+    "포트",
+    "토니",
+    "디저트 와인"
+   ],
+   "image": {
+    "title": "Taylor’s Port Wine Cellar, Vila Nova de Gaia, Oporto (48730636822).jpg",
+    "kind": "winery",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Taylor%E2%80%99s_Port_Wine_Cellar%2C_Vila_Nova_de_Gaia%2C_Oporto_%2848730636822%29.jpg/500px-Taylor%E2%80%99s_Port_Wine_Cellar%2C_Vila_Nova_de_Gaia%2C_Oporto_%2848730636822%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Taylor%E2%80%99s_Port_Wine_Cellar%2C_Vila_Nova_de_Gaia%2C_Oporto_%2848730636822%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Taylor%E2%80%99s_Port_Wine_Cellar,_Vila_Nova_de_Gaia,_Oporto_(48730636822).jpg",
+    "artist": "Ray in Manila",
+    "license": "CC BY 2.0",
+    "width": 5076,
+    "height": 3226,
+    "note": ""
+   }
+  },
+  {
+   "id": "taylors-lbv",
+   "name_ko": "테일러스 레이트 보틀드 빈티지 포트",
+   "name_en": "Taylor's Late Bottled Vintage Port",
+   "winery": "Taylor's",
+   "type": "주정강화",
+   "variety": "블렌드",
+   "variety_detail": "투리가 나시오날 등 블렌드",
+   "region": "도우루",
+   "country": "포르투갈",
+   "vintage": "2016",
+   "abv": 20.0,
+   "body_level": "풀",
+   "sweetness_level": "스위트",
+   "price_krw_band": "2만~4만원",
+   "price_tier": "중급",
+   "flavor": {
+    "body": 72,
+    "tannin": 56,
+    "acidity": 52,
+    "sweetness": 84,
+    "fruit_oak": 82
+   },
+   "tasting": {
+    "nose": "블랙베리·자두·다크초콜릿·스파이스",
+    "palate": "풍성한 과실과 부드러운 타닌",
+    "finish": "길고 진한 과실 여운"
+   },
+   "craft_note": "테일러스의 LBV 포트. 오크통에서 4~6년 숙성한 뒤 여과 없이 병입해 빈티지 포트의 농축미를 더 접근하기 쉽게 담았습니다.",
+   "serve": "14~16℃ · 포트 글라스",
+   "pairing": "스테이크, 다크초콜릿, 숙성 치즈",
+   "tags": [
+    "포트",
+    "LBV",
+    "디저트 와인"
+   ],
+   "image": {
+    "title": "Taylor's Port.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Taylor%27s_Port.jpg/500px-Taylor%27s_Port.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Taylor%27s_Port.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Taylor%27s_Port.jpg",
+    "artist": "Ayack",
+    "license": "CC BY 2.5",
+    "width": 1536,
+    "height": 2048,
+    "note": ""
+   }
+  },
+  {
+   "id": "grahams-20-tawny",
+   "name_ko": "그레이엄스 20년 토니 포트",
+   "name_en": "Graham's 20 Year Old Tawny Port",
+   "winery": "Graham's",
+   "type": "주정강화",
+   "variety": "블렌드",
+   "variety_detail": "토리니가 프랑카 등 블렌드",
+   "region": "도우루",
+   "country": "포르투갈",
+   "vintage": "NV",
+   "abv": 20.0,
+   "body_level": "풀",
+   "sweetness_level": "스위트",
+   "price_krw_band": "8만~12만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "body": 78,
+    "tannin": 46,
+    "acidity": 56,
+    "sweetness": 90,
+    "fruit_oak": 90
+   },
+   "tasting": {
+    "nose": "말린 살구·아몬드·카라멜·오렌지",
+    "palate": "매우 부드럽고 복합적인 단맛",
+    "finish": "길고 우아한 견과류 여운"
+   },
+   "craft_note": "포르투갈 도우루의 그레이엄스. 평균 20년 오크 숙성한 토니 포트로, 견과류와 말린 과일의 복합미가 깊습니다.",
+   "serve": "14~16℃ · 포트 글라스",
+   "pairing": "견과류, 블루치즈, 다크초콜릿",
+   "tags": [
+    "포트",
+    "토니",
+    "프리미엄"
+   ],
+   "image": {
+    "title": "Graham Tawny Vino de Oporto.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Graham_Tawny_Vino_de_Oporto.jpg/500px-Graham_Tawny_Vino_de_Oporto.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Graham_Tawny_Vino_de_Oporto.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Graham_Tawny_Vino_de_Oporto.jpg",
+    "artist": "Javier Lastras",
+    "license": "CC BY 2.0",
+    "width": 768,
+    "height": 1024,
+    "note": ""
+   }
+  }
+ ]
+}

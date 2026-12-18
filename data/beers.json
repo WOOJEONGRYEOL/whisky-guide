@@ -1,0 +1,2551 @@
+{
+ "generated_at": "2026-12-18T14:05:33Z",
+ "source": "Wikimedia Commons (https://commons.wikimedia.org)",
+ "count": 58,
+ "beers": [
+  {
+   "id": "pilsner-urquell",
+   "name_ko": "필스너 우르켈",
+   "name_en": "Pilsner Urquell",
+   "brewery": "Plzeňský Prazdroj",
+   "type": "라거·필스너",
+   "region": "플젠",
+   "country": "체코",
+   "abv": 4.4,
+   "ibu": 40,
+   "price_krw_band": "3천~5천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 58,
+    "malt_grain": 42,
+    "fruity_ester": 6,
+    "roast_chocolate": 2,
+    "sour_dry": 38
+   },
+   "tasting": {
+    "nose": "신선한 사차홉의 풀·레몬 제스트, 은은한 캐러멜 몰트",
+    "palate": "크리스프한 탄산과 홉의 쌉싸름함, 깔끔한 몰트 바디",
+    "finish": "길게 남는 드라이한 홉 비터"
+   },
+   "craft_note": "1842년 플젠에서 탄생한 세계 필스너 라거의 원형. 연수(軟水)와 체코산 사츠 홉, 라거 효모, 오픈 발효 탱크와 피터슨 방식의 3중 당화로 만들어 목넘김이 살아 있다.",
+   "serve": "6~8℃ · 필스너 잔",
+   "pairing": "슈니첼, 소시지, 치즈 플래터",
+   "tags": [
+    "필스너 원조",
+    "클래식",
+    "가성비"
+   ],
+   "image": {
+    "title": "A bottle of Pilsner Urquell.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/A_bottle_of_Pilsner_Urquell.jpg/500px-A_bottle_of_Pilsner_Urquell.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/A_bottle_of_Pilsner_Urquell.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_bottle_of_Pilsner_Urquell.jpg",
+    "artist": "M4r51n",
+    "license": "CC BY-SA 4.0",
+    "width": 3000,
+    "height": 4000,
+    "note": ""
+   }
+  },
+  {
+   "id": "budvar",
+   "name_ko": "부드바르 프리미엄 라거",
+   "name_en": "Budweiser Budvar Original",
+   "brewery": "Budejovicky Budvar",
+   "type": "라거·필스너",
+   "region": "체스케 부데요비체",
+   "country": "체코",
+   "abv": 5.0,
+   "ibu": 22,
+   "price_krw_band": "3천~5천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 42,
+    "malt_grain": 50,
+    "fruity_ester": 8,
+    "roast_chocolate": 2,
+    "sour_dry": 30
+   },
+   "tasting": {
+    "nose": "달콤한 몰트와 풀 홉, 갓 구운 빵",
+    "palate": "둥근 몰트 바디와 부드러운 홉 쌉싸름함",
+    "finish": "깔끔하고 약간 단맛이 남는 여운"
+   },
+   "craft_note": "1265년부터 이어진 양조 전통을 가진 체코 부데요비체의 국영 양조장. 약 100일간의 긴 저온 숙성과 자체 홉·맥아만을 사용하는 것이 특징이다.",
+   "serve": "7~9℃ · 필스너 잔",
+   "pairing": "구운 닭고기, 감자 요리, 굴",
+   "tags": [
+    "라거",
+    "부드러움",
+    "가성비"
+   ],
+   "image": {
+    "title": "Budweiser Budvar bottle.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Budweiser_Budvar_bottle.jpg/500px-Budweiser_Budvar_bottle.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Budweiser_Budvar_bottle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Budweiser_Budvar_bottle.jpg",
+    "artist": "Michele M. F.",
+    "license": "CC BY-SA 2.0",
+    "width": 540,
+    "height": 1032,
+    "note": ""
+   }
+  },
+  {
+   "id": "heineken",
+   "name_ko": "하이네켄",
+   "name_en": "Heineken Original",
+   "brewery": "Heineken",
+   "type": "라거·필스너",
+   "region": "암스테르담",
+   "country": "네덜란드",
+   "abv": 5.0,
+   "ibu": 23,
+   "price_krw_band": "2천~4천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 40,
+    "malt_grain": 46,
+    "fruity_ester": 12,
+    "roast_chocolate": 2,
+    "sour_dry": 28
+   },
+   "tasting": {
+    "nose": "풀 같은 홉 향과 은은한 바나나 에스테르",
+    "palate": "가볍고 청량한 몰트, 부드러운 쓴맛",
+    "finish": "짧고 깔끔한 드라이 피니시"
+   },
+   "craft_note": "1864년 설립된 네덜란드 대표 라거. 세계에서 재배되는 하이네켄 A-홉 품종과 녹색 병 특유의 이산화황 보호로 안정적인 맛을 유지한다.",
+   "serve": "3~6℃ · 필스너 잔",
+   "pairing": "치킨, 프렌치프라이, 샌드위치",
+   "tags": [
+    "라거",
+    "청량감",
+    "가성비"
+   ],
+   "image": {
+    "title": "Piwo Heineken - duże - wrzesień 2018.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Piwo_Heineken_-_du%C5%BCe_-_wrzesie%C5%84_2018.jpg/500px-Piwo_Heineken_-_du%C5%BCe_-_wrzesie%C5%84_2018.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Piwo_Heineken_-_du%C5%BCe_-_wrzesie%C5%84_2018.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Piwo_Heineken_-_du%C5%BCe_-_wrzesie%C5%84_2018.jpg",
+    "artist": "Koefbac",
+    "license": "CC BY-SA 4.0",
+    "width": 1944,
+    "height": 2592,
+    "note": ""
+   }
+  },
+  {
+   "id": "corona-extra",
+   "name_ko": "코로나 엑스트라",
+   "name_en": "Corona Extra",
+   "brewery": "Grupo Modelo",
+   "type": "라거·필스너",
+   "region": "멕시코시티",
+   "country": "멕시코",
+   "abv": 4.5,
+   "ibu": 18,
+   "price_krw_band": "2천~4천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 18,
+    "malt_grain": 44,
+    "fruity_ester": 22,
+    "roast_chocolate": 2,
+    "sour_dry": 18
+   },
+   "tasting": {
+    "nose": "옥수수·쌀 같은 가벼운 곡물향과 레몬 시트러스",
+    "palate": "매우 가볍고 산뜻한 바디, 거의 없는 쓴맛",
+    "finish": "짧고 깨끗한 목넘김"
+   },
+   "craft_note": "1925년 시작된 멕시코 라거. 라임 웨지 한 조각을 병목에 끼워 마시는 스타일로 널리 알려졌으며, 부드러운 물과 가벼운 홉 사용이 특징이다.",
+   "serve": "2~4℃ · 병에 라임",
+   "pairing": "타코, 세비체, 훈제 고기",
+   "tags": [
+    "라거",
+    "라임",
+    "가벼움"
+   ],
+   "image": {
+    "title": "Corona Extra bottle.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Corona_Extra_bottle.jpg/500px-Corona_Extra_bottle.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Corona_Extra_bottle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Corona_Extra_bottle.jpg",
+    "artist": "Kimjon12",
+    "license": "CC BY-SA 4.0",
+    "width": 1573,
+    "height": 3024,
+    "note": ""
+   }
+  },
+  {
+   "id": "asahi-super-dry",
+   "name_ko": "아사히 슈퍼 드라이",
+   "name_en": "Asahi Super Dry",
+   "brewery": "Asahi Breweries",
+   "type": "라거·필스너",
+   "region": "도쿄",
+   "country": "일본",
+   "abv": 5.0,
+   "ibu": 20,
+   "price_krw_band": "2천~4천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 35,
+    "malt_grain": 42,
+    "fruity_ester": 10,
+    "roast_chocolate": 1,
+    "sour_dry": 42
+   },
+   "tasting": {
+    "nose": "깨끗한 곡물향과 옅은 홉",
+    "palate": "날카로울 정도로 청량한 탄산과 드라이한 목넘김",
+    "finish": "쌉싸름함 없이 짧고 사뿐한 여운"
+   },
+   "craft_note": "1987년 일본에서 \"카라쿠치(辛口)\" 콘셉트로 출시된 라거. 아로마 홉 사용을 줄이고 깨끗한 발효와 급속 냉각 여과로 잡미 없는 드라이함을 구현했다.",
+   "serve": "4~6℃ · 드라이 잔",
+   "pairing": "사시미, 튀김, 야키토리",
+   "tags": [
+    "카라쿠치",
+    "일본",
+    "가성비"
+   ],
+   "image": {
+    "title": "Asahi Super Dry.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Asahi_Super_Dry.jpg/500px-Asahi_Super_Dry.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Asahi_Super_Dry.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Asahi_Super_Dry.jpg",
+    "artist": "Uttamstef12",
+    "license": "CC BY-SA 3.0",
+    "width": 1764,
+    "height": 3996,
+    "note": ""
+   }
+  },
+  {
+   "id": "tsingtao",
+   "name_ko": "칭따오",
+   "name_en": "Tsingtao Premium Lager",
+   "brewery": "Tsingtao Brewery",
+   "type": "라거·필스너",
+   "region": "칭다오",
+   "country": "중국",
+   "abv": 4.7,
+   "ibu": 20,
+   "price_krw_band": "2천~4천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 26,
+    "malt_grain": 48,
+    "fruity_ester": 12,
+    "roast_chocolate": 2,
+    "sour_dry": 22
+   },
+   "tasting": {
+    "nose": "가벼운 몰트와 은은한 꽃 홉",
+    "palate": "부드럽고 둥근 곡물 단맛, 낮은 쓴맛",
+    "finish": "깔끔하고 약간 단맛이 도는 마무리"
+   },
+   "craft_note": "1903년 독일 이주민이 칭다오에 세운 양조장에서 시작된 중국 대표 라거. 라오산 광천수를 쓰고 쌀·옥수수를 부원료로 더해 가벼운 목넘김을 낸다.",
+   "serve": "4~6℃ · 필스너 잔",
+   "pairing": "딤섬, 탕수육, 마라 요리",
+   "tags": [
+    "라거",
+    "중국",
+    "가성비"
+   ],
+   "image": {
+    "title": "Bottle of Tsingtao beer.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bottle_of_Tsingtao_beer.jpg/500px-Bottle_of_Tsingtao_beer.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Bottle_of_Tsingtao_beer.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bottle_of_Tsingtao_beer.jpg",
+    "artist": "EAKI78",
+    "license": "CC BY-SA 4.0",
+    "width": 3056,
+    "height": 3056,
+    "note": ""
+   }
+  },
+  {
+   "id": "becks",
+   "name_ko": "벡스",
+   "name_en": "Beck's Original",
+   "brewery": "Beck's",
+   "type": "라거·필스너",
+   "region": "브레멘",
+   "country": "독일",
+   "abv": 4.9,
+   "ibu": 25,
+   "price_krw_band": "3천~5천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 38,
+    "malt_grain": 46,
+    "fruity_ester": 8,
+    "roast_chocolate": 2,
+    "sour_dry": 32
+   },
+   "tasting": {
+    "nose": "허브 같은 홉과 구운 몰트",
+    "palate": "드라이하고 균형 잡힌 몰트-홉 밸런스",
+    "finish": "깔끔한 홉 쌉싸름함"
+   },
+   "craft_note": "1873년 브레멘에서 시작된 독일 북부 필스너. 1516년 독일 순수법(라인하이트스게보트)을 따르는 원료만 사용하며, 세계 수출용으로 동일한 맛을 유지한다.",
+   "serve": "5~8℃ · 유리잔",
+   "pairing": "소시지, 프레첼, 샐러드",
+   "tags": [
+    "필스너",
+    "독일",
+    "클래식"
+   ],
+   "image": {
+    "title": "Beck's (Brauerei Beck & Co.).jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Beck%27s_%28Brauerei_Beck_%26_Co.%29.jpg/500px-Beck%27s_%28Brauerei_Beck_%26_Co.%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Beck%27s_%28Brauerei_Beck_%26_Co.%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beck%27s_(Brauerei_Beck_%26_Co.).jpg",
+    "artist": "Pansebert",
+    "license": "CC0",
+    "width": 3024,
+    "height": 4032,
+    "note": ""
+   }
+  },
+  {
+   "id": "stella-artois",
+   "name_ko": "스텔라 아르투아",
+   "name_en": "Stella Artois",
+   "brewery": "Anheuser-Busch InBev",
+   "type": "라거·필스너",
+   "region": "루벤",
+   "country": "벨기에",
+   "abv": 5.0,
+   "ibu": 24,
+   "price_krw_band": "3천~5천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 36,
+    "malt_grain": 44,
+    "fruity_ester": 10,
+    "roast_chocolate": 2,
+    "sour_dry": 34
+   },
+   "tasting": {
+    "nose": "풀·허브 홉과 곡물의 단맛",
+    "palate": "부드러운 몰트 바디와 사뿐한 쓴맛",
+    "finish": "드라이하고 청량한 여운"
+   },
+   "craft_note": "1366년 벨기에 루벤에서 시작된 양조 전통을 가진 라거. 찬 온도에서 천천히 발효하는 라거 공정과 사차·홀러타우 홉을 사용한다.",
+   "serve": "3~5℃ · 셀레브레ーション 잔",
+   "pairing": "홍합, 스테이크 프릿, 샌드위치",
+   "tags": [
+    "라거",
+    "벨기에",
+    "대중적"
+   ],
+   "image": {
+    "title": "Stella Artois chalice filled.jpg",
+    "kind": "glass",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Stella_Artois_chalice_filled.jpg/500px-Stella_Artois_chalice_filled.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Stella_Artois_chalice_filled.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stella_Artois_chalice_filled.jpg",
+    "artist": "Anheuser-Busch InBev UK",
+    "license": "CC BY-SA 3.0",
+    "width": 3550,
+    "height": 4724,
+    "note": ""
+   }
+  },
+  {
+   "id": "sierra-nevada-pale-ale",
+   "name_ko": "시에라 네바다 페일에일",
+   "name_en": "Sierra Nevada Pale Ale",
+   "brewery": "Sierra Nevada Brewing",
+   "type": "페일에일",
+   "region": "캘리포니아",
+   "country": "미국",
+   "abv": 5.6,
+   "ibu": 38,
+   "price_krw_band": "4천~7천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 72,
+    "malt_grain": 48,
+    "fruity_ester": 40,
+    "roast_chocolate": 6,
+    "sour_dry": 26
+   },
+   "tasting": {
+    "nose": "자몽·파인·시트러스 홉의 강한 아로마",
+    "palate": "드라이한 몰트 위에 카스케이드 홉의 자몽 쓴맛",
+    "finish": "상쾌하고 길게 남는 홉 비터"
+   },
+   "craft_note": "1980년 미국 수제 맥주 혁명을 이끈 에일. 아메리칸 카스케이드 홉을 아낌없이 써서 시트러스·솔향을 냈고, 이후 아메리칸 페일에일의 교과서가 됐다.",
+   "serve": "8~10℃ · 미국식 페일에일 잔",
+   "pairing": "버거, 닭날개, 멕시칸 요리",
+   "tags": [
+    "페일에일",
+    "카스케이드",
+    "클래식"
+   ],
+   "image": {
+    "title": "Sierra Nevada - Pale Ale (15809951871).jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sierra_Nevada_-_Pale_Ale_%2815809951871%29.jpg/500px-Sierra_Nevada_-_Pale_Ale_%2815809951871%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Sierra_Nevada_-_Pale_Ale_%2815809951871%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sierra_Nevada_-_Pale_Ale_(15809951871).jpg",
+    "artist": "Davide D'Amico from London, United Kingdom",
+    "license": "CC BY-SA 2.0",
+    "width": 5760,
+    "height": 3840,
+    "note": ""
+   }
+  },
+  {
+   "id": "fullers-london-pride",
+   "name_ko": "풀러스 런던 프라이드",
+   "name_en": "Fuller's London Pride",
+   "brewery": "Fuller, Smith & Turner",
+   "type": "페일에일",
+   "region": "런던",
+   "country": "영국",
+   "abv": 4.7,
+   "ibu": 30,
+   "price_krw_band": "4천~7천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 38,
+    "malt_grain": 68,
+    "fruity_ester": 44,
+    "roast_chocolate": 8,
+    "sour_dry": 18
+   },
+   "tasting": {
+    "nose": "비스킷 몰트와 오렌지 마멀레이드, 은은한 홉",
+    "palate": "부드러운 캐러멜 몰트와 영국 홉의 균형",
+    "finish": "둥글고 약간 드라이한 몰트 여운"
+   },
+   "craft_note": "런던 템스강변 풀러스 양조장의 대표 베스트 비터. 영국산 마리스 오터 몰트와 골딩스·챌린저 홉으로 영국식 에일 특유의 비스킷 풍미를 낸다.",
+   "serve": "10~12℃ · 파인트 글라스",
+   "pairing": "피시 앤 칩스, 로스트 비프, 체다 치즈",
+   "tags": [
+    "영국 에일",
+    "베스트 비터",
+    "몰트"
+   ],
+   "image": {
+    "title": "London Pride bottle and glass.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/London_Pride_bottle_and_glass.jpg/500px-London_Pride_bottle_and_glass.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/London_Pride_bottle_and_glass.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:London_Pride_bottle_and_glass.jpg",
+    "artist": "Kuriosatempel",
+    "license": "CC BY-SA 4.0",
+    "width": 3024,
+    "height": 4032,
+    "note": ""
+   }
+  },
+  {
+   "id": "newcastle-brown-ale",
+   "name_ko": "뉴캐슬 브라운 에일",
+   "name_en": "Newcastle Brown Ale",
+   "brewery": "Newcastle Brown Ale (Heineken)",
+   "type": "페일에일",
+   "region": "뉴캐슬",
+   "country": "영국",
+   "abv": 4.7,
+   "ibu": 22,
+   "price_krw_band": "4천~7천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 24,
+    "malt_grain": 68,
+    "fruity_ester": 46,
+    "roast_chocolate": 14,
+    "sour_dry": 16
+   },
+   "tasting": {
+    "nose": "카라멜·토피와 구운 견과",
+    "palate": "중간 바디의 달콤한 몰트, 부드러운 탄산",
+    "finish": "깔끔하고 은은한 쌉싸름함"
+   },
+   "craft_note": "1927년 뉴캐슬에서 탄생한 북동부 잉글랜드 브라운 에일. 100% 브리티시 몰트와 워터 출처의 부드러운 물을 사용해 달콤하고 둥근 맛을 낸다.",
+   "serve": "8~10℃ · 파인트 글라스",
+   "pairing": "파이, 소시지 롤, 로스트 치킨",
+   "tags": [
+    "브라운 에일",
+    "달콤",
+    "영국"
+   ],
+   "image": {
+    "title": "Newcastle Brown Ale Bottle.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Newcastle_Brown_Ale_Bottle.jpg/500px-Newcastle_Brown_Ale_Bottle.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Newcastle_Brown_Ale_Bottle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Newcastle_Brown_Ale_Bottle.jpg",
+    "artist": "Powerresethdd",
+    "license": "CC BY-SA 3.0",
+    "width": 1340,
+    "height": 2385,
+    "note": ""
+   }
+  },
+  {
+   "id": "smithwicks",
+   "name_ko": "스미스윅스 레드 에일",
+   "name_en": "Smithwick's Red Ale",
+   "brewery": "Guinness (Diageo)",
+   "type": "페일에일",
+   "region": "킬케니",
+   "country": "아일랜드",
+   "abv": 4.5,
+   "ibu": 25,
+   "price_krw_band": "4천~7천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 32,
+    "malt_grain": 64,
+    "fruity_ester": 38,
+    "roast_chocolate": 12,
+    "sour_dry": 22
+   },
+   "tasting": {
+    "nose": "토피·캐러멜과 약간의 로스트",
+    "palate": "부드럽고 둥근 몰트, 가벼운 홉 쓴맛",
+    "finish": "짧고 매끄러운 마무리"
+   },
+   "craft_note": "1710년 아일랜드 킬케니에서 시작된 아일랜드 레드 에일. 캐러멜 몰트의 붉은빛과 부드러운 바디로 아일랜드 펍의 스테디셀러가 됐다.",
+   "serve": "8~10℃ · 파인트 글라스",
+   "pairing": "아일랜드 스튜, 비프 앤 기니스 파이",
+   "tags": [
+    "아일랜드",
+    "레드 에일",
+    "부드러움"
+   ],
+   "image": {
+    "title": "Smithwicks pint.JPG",
+    "kind": "glass",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Smithwicks_pint.JPG/500px-Smithwicks_pint.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Smithwicks_pint.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Smithwicks_pint.JPG",
+    "artist": "Khruner",
+    "license": "CC BY-SA 3.0",
+    "width": 820,
+    "height": 1708,
+    "note": ""
+   }
+  },
+  {
+   "id": "kilkenny",
+   "name_ko": "킬케니 아이리시 크림 에일",
+   "name_en": "Kilkenny Irish Cream Ale",
+   "brewery": "Guinness (Diageo)",
+   "type": "페일에일",
+   "region": "킬케니",
+   "country": "아일랜드",
+   "abv": 4.3,
+   "ibu": 25,
+   "price_krw_band": "4천~7천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 28,
+    "malt_grain": 66,
+    "fruity_ester": 40,
+    "roast_chocolate": 16,
+    "sour_dry": 20
+   },
+   "tasting": {
+    "nose": "크리미한 몰트와 구운 곡물, 약간의 토피",
+    "palate": "질소 거품의 벨벳 같은 질감과 부드러운 단맛",
+    "finish": "둥글고 은은하게 남는 로스트"
+   },
+   "craft_note": "킬케니의 크림 에일로, 질소 가스를 함께 넣어 미세한 거품과 크리미한 목넘김을 만든다. 붉은 캐러멜 몰트가 풍미의 중심이다.",
+   "serve": "6~8℃ · 질소 탭 파인트",
+   "pairing": "구운 소시지, 감자 퓨레, 스튜",
+   "tags": [
+    "질소",
+    "크림 에일",
+    "아일랜드"
+   ],
+   "image": {
+    "title": "Kilkenny Irish beer.JPG",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Kilkenny_Irish_beer.JPG/500px-Kilkenny_Irish_beer.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Kilkenny_Irish_beer.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Kilkenny_Irish_beer.JPG",
+    "artist": "LeeKeoma",
+    "license": "Public domain",
+    "width": 2954,
+    "height": 3932,
+    "note": ""
+   }
+  },
+  {
+   "id": "little-creatures-pale-ale",
+   "name_ko": "리틀 크리처스 페일에일",
+   "name_en": "Little Creatures Pale Ale",
+   "brewery": "Little Creatures Brewing",
+   "type": "페일에일",
+   "region": "프리맨틀",
+   "country": "호주",
+   "abv": 5.2,
+   "ibu": 35,
+   "price_krw_band": "5천~8천원",
+   "price_tier": "중급",
+   "flavor": {
+    "hop_citrus": 68,
+    "malt_grain": 46,
+    "fruity_ester": 48,
+    "roast_chocolate": 4,
+    "sour_dry": 24
+   },
+   "tasting": {
+    "nose": "패션프루트·감귤 같은 신대륙 홉 향",
+    "palate": "가벼운 몰트와 열대과일 홉의 산뜻함",
+    "finish": "드라이하고 청량한 홉 여운"
+   },
+   "craft_note": "2000년 호주 프리맨틀의 구 양조장에서 시작된 크래프트 브루어리. 미국산 홉을 호주식으로 가볍게 다뤄 열대과일 향과 마시기 쉬운 바디를 냈다.",
+   "serve": "8~10℃ · 파인트 글라스",
+   "pairing": "생선 타코, 새우 그릴, 샐러드",
+   "tags": [
+    "호주",
+    "열대과일",
+    "페일에일"
+   ],
+   "image": {
+    "title": "Little Creatures from the water.jpg",
+    "kind": "brewery",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Little_Creatures_from_the_water.jpg/500px-Little_Creatures_from_the_water.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Little_Creatures_from_the_water.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Little_Creatures_from_the_water.jpg",
+    "artist": "JarrahTree",
+    "license": "CC BY 2.5 au",
+    "width": 4808,
+    "height": 2348,
+    "note": ""
+   }
+  },
+  {
+   "id": "pliny-the-elder",
+   "name_ko": "플리니 더 엘더",
+   "name_en": "Pliny the Elder",
+   "brewery": "Russian River Brewing",
+   "type": "IPA·NEIPA",
+   "region": "캘리포니아",
+   "country": "미국",
+   "abv": 8.0,
+   "ibu": 100,
+   "price_krw_band": "1만~2만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "hop_citrus": 92,
+    "malt_grain": 44,
+    "fruity_ester": 54,
+    "roast_chocolate": 4,
+    "sour_dry": 18
+   },
+   "tasting": {
+    "nose": "자몽·파인애플·레진 같은 폭발적인 홉 아로마",
+    "palate": "드라이한 몰트 위에 층층이 쏟아지는 시트러스 홉",
+    "finish": "길고 쌉싸름한 더블 IPA의 여운"
+   },
+   "craft_note": "러시안 리버 브루잉의 전설적인 더블 IPA. 4가지 미국산 홉을 건식 홉핑해 자몽·솔·열대과일 향을 가득 채우며, 크리스프하고 드라이한 바디가 특징이다.",
+   "serve": "10~13℃ · 튤립 잔",
+   "pairing": "매운 닭날개, 블루치즈, 바비큐",
+   "tags": [
+    "더블 IPA",
+    "홉 몬스터",
+    "컬트"
+   ],
+   "image": {
+    "title": "Pliny the Elder.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Pliny_the_Elder.jpg/500px-Pliny_the_Elder.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Pliny_the_Elder.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pliny_the_Elder.jpg",
+    "artist": "Mike McCune",
+    "license": "CC BY 2.0",
+    "width": 3119,
+    "height": 4158,
+    "note": ""
+   }
+  },
+  {
+   "id": "stone-ipa",
+   "name_ko": "스톤 IPA",
+   "name_en": "Stone IPA",
+   "brewery": "Stone Brewing",
+   "type": "IPA·NEIPA",
+   "region": "캘리포니아",
+   "country": "미국",
+   "abv": 6.9,
+   "ibu": 71,
+   "price_krw_band": "6천~1만원",
+   "price_tier": "중급",
+   "flavor": {
+    "hop_citrus": 86,
+    "malt_grain": 46,
+    "fruity_ester": 46,
+    "roast_chocolate": 4,
+    "sour_dry": 20
+   },
+   "tasting": {
+    "nose": "자몽·레몬·솔 홉의 강한 아로마",
+    "palate": "묵직한 홉 쓴맛과 깔끔한 몰트 바디",
+    "finish": "길고 드라이한 쌉싸름함"
+   },
+   "craft_note": "1996년 샌디에이고에서 탄생한 웨스트 코스트 IPA의 대명사. 센테니얼·심코·마그넘 홉을 사용하고, 맑고 드라이한 바디로 홉 향을 또렷하게 살린다.",
+   "serve": "10℃ · IPA 잔",
+   "pairing": "매운 타코, 치즈버거, 훈제 고기",
+   "tags": [
+    "웨스트코스트 IPA",
+    "쌉싸름",
+    "클래식"
+   ],
+   "image": {
+    "title": "Beers of the Stone Brewing Company.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Beers_of_the_Stone_Brewing_Company.jpg/500px-Beers_of_the_Stone_Brewing_Company.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Beers_of_the_Stone_Brewing_Company.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beers_of_the_Stone_Brewing_Company.jpg",
+    "artist": "Michael Upson",
+    "license": "CC BY-SA 3.0",
+    "width": 767,
+    "height": 928,
+    "note": ""
+   }
+  },
+  {
+   "id": "goose-island-ipa",
+   "name_ko": "구스 아일랜드 IPA",
+   "name_en": "Goose Island IPA",
+   "brewery": "Goose Island Beer Co.",
+   "type": "IPA·NEIPA",
+   "region": "시카고",
+   "country": "미국",
+   "abv": 5.9,
+   "ibu": 55,
+   "price_krw_band": "4천~7천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 72,
+    "malt_grain": 50,
+    "fruity_ester": 44,
+    "roast_chocolate": 6,
+    "sour_dry": 24
+   },
+   "tasting": {
+    "nose": "자몽·오렌지와 카라멜 몰트",
+    "palate": "균형 잡힌 몰트와 홉, 중간 바디",
+    "finish": "부드럽고 약간 쌉싸름한 여운"
+   },
+   "craft_note": "1988년 시카고에서 문을 연 구스 아일랜드의 대표 IPA. 4가지 홉을 사용해 시트러스·플로럴 향을 내고, 몰트가 홉을 받쳐 마시기 편하게 설계했다.",
+   "serve": "8~10℃ · IPA 잔",
+   "pairing": "버거, 피자, 버팔로 윙",
+   "tags": [
+    "IPA",
+    "균형",
+    "입문자 추천"
+   ],
+   "image": {
+    "title": "GIBC Goose IPA.jpg",
+    "kind": "glass",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/GIBC_Goose_IPA.jpg/500px-GIBC_Goose_IPA.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/GIBC_Goose_IPA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:GIBC_Goose_IPA.jpg",
+    "artist": "Sineunju2525",
+    "license": "CC BY-SA 4.0",
+    "width": 7360,
+    "height": 4912,
+    "note": ""
+   }
+  },
+  {
+   "id": "brewdog-punk-ipa",
+   "name_ko": "브루독 펑크 IPA",
+   "name_en": "BrewDog Punk IPA",
+   "brewery": "BrewDog",
+   "type": "IPA·NEIPA",
+   "region": "애버딘셔",
+   "country": "스코틀랜드",
+   "abv": 5.6,
+   "ibu": 35,
+   "price_krw_band": "5천~8천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 80,
+    "malt_grain": 42,
+    "fruity_ester": 58,
+    "roast_chocolate": 4,
+    "sour_dry": 22
+   },
+   "tasting": {
+    "nose": "구아바·패션프루트·자몽의 열대 홉 향",
+    "palate": "가벼운 몰트, 청량한 탄산, 과즙 같은 홉",
+    "finish": "깔끔하고 약간 쌉싸름한 마무리"
+   },
+   "craft_note": "2007년 스코틀랜드에서 시작된 크래프트 브루어리의 간판. 뉴질랜드·미국산 홉을 건식 홉핑해 열대과일 향을 내고, 깔끔한 드라이 바디로 누구나 마시기 좋다.",
+   "serve": "8~10℃ · IPA 잔",
+   "pairing": "치킨, 불고기, 매콤한 안주",
+   "tags": [
+    "IPA",
+    "열대과일",
+    "크래프트"
+   ],
+   "image": {
+    "title": "Crushed Punk IPA cans.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Crushed_Punk_IPA_cans.jpg/500px-Crushed_Punk_IPA_cans.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Crushed_Punk_IPA_cans.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Crushed_Punk_IPA_cans.jpg",
+    "artist": "Matt Brown",
+    "license": "CC BY 2.0",
+    "width": 3333,
+    "height": 2956,
+    "note": ""
+   }
+  },
+  {
+   "id": "sierra-nevada-torpedo",
+   "name_ko": "시에라 네바다 토피도 IPA",
+   "name_en": "Sierra Nevada Torpedo Extra IPA",
+   "brewery": "Sierra Nevada Brewing",
+   "type": "IPA·NEIPA",
+   "region": "캘리포니아",
+   "country": "미국",
+   "abv": 7.2,
+   "ibu": 65,
+   "price_krw_band": "6천~1만원",
+   "price_tier": "중급",
+   "flavor": {
+    "hop_citrus": 88,
+    "malt_grain": 46,
+    "fruity_ester": 48,
+    "roast_chocolate": 5,
+    "sour_dry": 18
+   },
+   "tasting": {
+    "nose": "자몽·파인·허브 홉의 진한 향",
+    "palate": "묵직한 홉 쓴맛과 따뜻한 몰트 바디",
+    "finish": "길고 쌉싸름한 드라이 피니시"
+   },
+   "craft_note": "2009년 독자 개발한 \"토피도\" 홉 추출 장치로 건식 홉핑한 IPA. 홉 오일을 효과적으로 끌어내 시트러스 향이 풍부하고, 7.2%의 도수로 바디가 탄탄하다.",
+   "serve": "10℃ · IPA 잔",
+   "pairing": "스테이크, 바비큐, 매운 안주",
+   "tags": [
+    "IPA",
+    "홉 향",
+    "미국"
+   ],
+   "image": {
+    "title": "Torpedo Ale Label.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Torpedo_Ale_Label.jpg/500px-Torpedo_Ale_Label.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Torpedo_Ale_Label.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Torpedo_Ale_Label.jpg",
+    "artist": "Tpeck111",
+    "license": "CC BY-SA 4.0",
+    "width": 1553,
+    "height": 2239,
+    "note": ""
+   }
+  },
+  {
+   "id": "bells-two-hearted",
+   "name_ko": "벨스 투하티드 에일",
+   "name_en": "Bell's Two Hearted Ale",
+   "brewery": "Bell's Brewery",
+   "type": "IPA·NEIPA",
+   "region": "미시간",
+   "country": "미국",
+   "abv": 7.0,
+   "ibu": 55,
+   "price_krw_band": "6천~1만원",
+   "price_tier": "중급",
+   "flavor": {
+    "hop_citrus": 84,
+    "malt_grain": 48,
+    "fruity_ester": 56,
+    "roast_chocolate": 5,
+    "sour_dry": 20
+   },
+   "tasting": {
+    "nose": "오렌지·자몽·멜론 같은 센테니얼 홉",
+    "palate": "부드러운 몰트와 과즙 같은 홉, 중간 바디",
+    "finish": "길게 남는 시트러스 쓴맛"
+   },
+   "craft_note": "미시간주 벨스 브루어리가 센테니얼 홉 단일 품종으로 빚는 IPA. 홉의 오렌지·자몽 캐릭터를 정면으로 끌어올려 미국에서 가장 사랑받는 IPA 중 하나가 됐다.",
+   "serve": "10℃ · 튤립 잔",
+   "pairing": "버거, 치즈, 그릴드 치킨",
+   "tags": [
+    "IPA",
+    "센테니얼 홉",
+    "밸런스"
+   ],
+   "image": {
+    "title": "Bell's Two Hearted Ale.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Bell%27s_Two_Hearted_Ale.jpg/500px-Bell%27s_Two_Hearted_Ale.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Bell%27s_Two_Hearted_Ale.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bell%27s_Two_Hearted_Ale.jpg",
+    "artist": "edwin",
+    "license": "CC BY 2.0",
+    "width": 2096,
+    "height": 3139,
+    "note": ""
+   }
+  },
+  {
+   "id": "tree-house-julius",
+   "name_ko": "트리 하우스 줄리어스",
+   "name_en": "Tree House Julius",
+   "brewery": "Tree House Brewing",
+   "type": "IPA·NEIPA",
+   "region": "매사추세츠",
+   "country": "미국",
+   "abv": 6.8,
+   "ibu": 45,
+   "price_krw_band": "1.5만~2.5만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "hop_citrus": 70,
+    "malt_grain": 42,
+    "fruity_ester": 78,
+    "roast_chocolate": 2,
+    "sour_dry": 14
+   },
+   "tasting": {
+    "nose": "망고·패션프루트·복숭아 같은 즙 같은 홉 향",
+    "palate": "오렌지 주스처럼 부드럽고 탁한 바디, 낮은 쓴맛",
+    "finish": "부드럽고 과즙이 남는 마무리"
+   },
+   "craft_note": "매사추세츠 트리 하우스의 대표 NEIPA. 대량의 홉을 건식 홉핑하고 효모가 남기는 과일 에스테르와 Cloudy한 질감을 살려 \"주스 같은 IPA\"를 만들었다.",
+   "serve": "8~10℃ · 튤립 잔",
+   "pairing": "치킨, 해산물 튀김, 과일 샐러드",
+   "tags": [
+    "NEIPA",
+    "과즙",
+    "컬트"
+   ],
+   "image": {
+    "title": "Tree House Brewing Company - Deerfield.jpg",
+    "kind": "brewery",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Tree_House_Brewing_Company_-_Deerfield.jpg/500px-Tree_House_Brewing_Company_-_Deerfield.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Tree_House_Brewing_Company_-_Deerfield.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tree_House_Brewing_Company_-_Deerfield.jpg",
+    "artist": "Kenneth C. Zirkel",
+    "license": "CC BY 4.0",
+    "width": 3600,
+    "height": 2700,
+    "note": ""
+   }
+  },
+  {
+   "id": "toppling-goliath-king-sue",
+   "name_ko": "토플링 골라이어스 킹 수",
+   "name_en": "Toppling Goliath King Sue",
+   "brewery": "Toppling Goliath Brewing",
+   "type": "IPA·NEIPA",
+   "region": "아이오와",
+   "country": "미국",
+   "abv": 7.8,
+   "ibu": 60,
+   "price_krw_band": "1.5만~2.5만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "hop_citrus": 82,
+    "malt_grain": 44,
+    "fruity_ester": 74,
+    "roast_chocolate": 3,
+    "sour_dry": 16
+   },
+   "tasting": {
+    "nose": "시트라 홉의 망고·패션프루트·감귤 폭발",
+    "palate": "크리미한 바디와 풍성한 열대과일, 부드러운 쓴맛",
+    "finish": "과즙과 홉 비터가 길게 남음"
+   },
+   "craft_note": "아이오와 토플링 골라이어스의 더블 NEIPA. 시트라 홉을 중심으로 대량 건식 홉핑해 망고·구아바·감귤 향을 채웠으며, 도수에 비해 부드러운 질감이 특징이다.",
+   "serve": "10℃ · 튤립 잔",
+   "pairing": "매운 치킨, 바비큐, 숙성 치즈",
+   "tags": [
+    "NEIPA",
+    "시트라 홉",
+    "더블"
+   ],
+   "image": null
+  },
+  {
+   "id": "ballast-point-sculpin",
+   "name_ko": "발라스트 포인트 스컬핀 IPA",
+   "name_en": "Ballast Point Sculpin IPA",
+   "brewery": "Ballast Point Brewing",
+   "type": "IPA·NEIPA",
+   "region": "샌디에이고",
+   "country": "미국",
+   "abv": 7.0,
+   "ibu": 70,
+   "price_krw_band": "7천~1.1만원",
+   "price_tier": "중급",
+   "flavor": {
+    "hop_citrus": 88,
+    "malt_grain": 46,
+    "fruity_ester": 52,
+    "roast_chocolate": 4,
+    "sour_dry": 18
+   },
+   "tasting": {
+    "nose": "자몽·살구·망고·솔 홉",
+    "palate": "홉이 주도하는 드라이한 바디, 또렷한 쓴맛",
+    "finish": "깔끔하고 쌉싸름한 홉 여운"
+   },
+   "craft_note": "샌디에이고 발라스트 포인트의 대표 IPA. 6가지 홉을 구간별로 나눠 투입해 살구·자몽·망고의 층을 만들고, 맑고 드라이한 피니시를 지향한다.",
+   "serve": "10℃ · IPA 잔",
+   "pairing": "생선 타코, 버거, 매운 해산물",
+   "tags": [
+    "IPA",
+    "웨스트코스트",
+    "홉 향"
+   ],
+   "image": {
+    "title": "Growlers craft beer & ales (5059302101).jpg",
+    "kind": "glass",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Growlers_craft_beer_%26_ales_%285059302101%29.jpg/500px-Growlers_craft_beer_%26_ales_%285059302101%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Growlers_craft_beer_%26_ales_%285059302101%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Growlers_craft_beer_%26_ales_(5059302101).jpg",
+    "artist": "TheDigitel Beaufort from Beaufort, SC, USA",
+    "license": "CC BY 2.0",
+    "width": 4672,
+    "height": 3104,
+    "note": ""
+   }
+  },
+  {
+   "id": "paulaner-hefeweissbier",
+   "name_ko": "파울라너 헤페바이젠",
+   "name_en": "Paulaner Hefe-Weißbier",
+   "brewery": "Paulaner Brauerei",
+   "type": "바이젠·화이트",
+   "region": "뮌헨",
+   "country": "독일",
+   "abv": 5.5,
+   "ibu": 12,
+   "price_krw_band": "4천~6천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 14,
+    "malt_grain": 62,
+    "fruity_ester": 78,
+    "roast_chocolate": 4,
+    "sour_dry": 16
+   },
+   "tasting": {
+    "nose": "바나나·정향·풍부한 밀 맥아",
+    "palate": "크리미한 거품과 둥근 바디, 바나나 에스테르",
+    "finish": "부드럽고 약간 단맛이 남는 여운"
+   },
+   "craft_note": "1634년 뮌헨 파울라너 수도원 양조장에서 이어진 바이에른 밀맥주. 70% 이상 밀 맥아와 특수 효모로 바나나·정향 향을 내고, 병내 2차 발효로 거품을 살린다.",
+   "serve": "8~10℃ · 바이젠 유리잔",
+   "pairing": "바이에른 소시지, 프레첼, 돼지고기 요리",
+   "tags": [
+    "독일",
+    "밀맥주",
+    "바나나"
+   ],
+   "image": {
+    "title": "Paulaner Hefe-Weissbier.JPG",
+    "kind": "glass",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Paulaner_Hefe-Weissbier.JPG/500px-Paulaner_Hefe-Weissbier.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Paulaner_Hefe-Weissbier.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Paulaner_Hefe-Weissbier.JPG",
+    "artist": "LeeKeoma",
+    "license": "CC0",
+    "width": 2893,
+    "height": 3861,
+    "note": ""
+   }
+  },
+  {
+   "id": "erdinger-weissbier",
+   "name_ko": "에르딩거 바이스비어",
+   "name_en": "Erdinger Weissbier",
+   "brewery": "Erdinger Weißbräu",
+   "type": "바이젠·화이트",
+   "region": "에르딩",
+   "country": "독일",
+   "abv": 5.3,
+   "ibu": 12,
+   "price_krw_band": "4천~6천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 12,
+    "malt_grain": 64,
+    "fruity_ester": 72,
+    "roast_chocolate": 3,
+    "sour_dry": 14
+   },
+   "tasting": {
+    "nose": "빵 같은 밀향과 은은한 바나나·꽃",
+    "palate": "부드러운 거품과 둥근 몰트, 가벼운 단맛",
+    "finish": "깨끗하고 부드러운 마무리"
+   },
+   "craft_note": "1886년 바이에른 에르딩에서 시작된 밀맥주 양조장. 병내 숙성 없이 여과·카본화로 거품을 만드는 방식이어서 비교적 가볍고 균일한 맛을 낸다.",
+   "serve": "8~10℃ · 바이젠 잔",
+   "pairing": "바이에른 요리, 샐러드, 치즈",
+   "tags": [
+    "독일",
+    "밀맥주",
+    "부드러움"
+   ],
+   "image": {
+    "title": "Erdinger-bottle-glass RMO.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Erdinger-bottle-glass_RMO.jpg/500px-Erdinger-bottle-glass_RMO.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Erdinger-bottle-glass_RMO.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Erdinger-bottle-glass_RMO.jpg",
+    "artist": "Randyoo at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "width": 1237,
+    "height": 1600,
+    "note": ""
+   }
+  },
+  {
+   "id": "weihenstephaner-hefeweissbier",
+   "name_ko": "바이헨슈테파너 헤페바이스비어",
+   "name_en": "Weihenstephaner Hefeweissbier",
+   "brewery": "Weihenstephan",
+   "type": "바이젠·화이트",
+   "region": "프라이징",
+   "country": "독일",
+   "abv": 5.4,
+   "ibu": 14,
+   "price_krw_band": "4천~7천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 16,
+    "malt_grain": 64,
+    "fruity_ester": 80,
+    "roast_chocolate": 4,
+    "sour_dry": 16
+   },
+   "tasting": {
+    "nose": "바나나·정향·밀빵의 전형적인 바이젠 향",
+    "palate": "풍성한 거품, 크리미한 바디, 둥근 단맛",
+    "finish": "부드럽고 길게 남는 과일 에스테르"
+   },
+   "craft_note": "1040년 창설된 세계에서 가장 오래된 양조장으로 기록된 바이에른 바이헨슈테판. 고유 효모와 밀 맥아로 바나나·정향의 클래식한 헤페바이젠 스타일을 완성한다.",
+   "serve": "8~10℃ · 바이젠 잔",
+   "pairing": "독일 소시지, 훈제 고기, 프레첼",
+   "tags": [
+    "독일",
+    "밀맥주",
+    "클래식"
+   ],
+   "image": {
+    "title": "Weihenstephaner Hefe Weissbier (Bayerische Staatsbrauerei Weihenstephan).jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Weihenstephaner_Hefe_Weissbier_%28Bayerische_Staatsbrauerei_Weihenstephan%29.jpg/500px-Weihenstephaner_Hefe_Weissbier_%28Bayerische_Staatsbrauerei_Weihenstephan%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Weihenstephaner_Hefe_Weissbier_%28Bayerische_Staatsbrauerei_Weihenstephan%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Weihenstephaner_Hefe_Weissbier_(Bayerische_Staatsbrauerei_Weihenstephan).jpg",
+    "artist": "Pansebert",
+    "license": "CC0",
+    "width": 3024,
+    "height": 4032,
+    "note": ""
+   }
+  },
+  {
+   "id": "hoegaarden-original",
+   "name_ko": "호가든 오리지널 화이트",
+   "name_en": "Hoegaarden Original White Ale",
+   "brewery": "Hoegaarden (AB InBev)",
+   "type": "바이젠·화이트",
+   "region": "호가르덴",
+   "country": "벨기에",
+   "abv": 4.9,
+   "ibu": 12,
+   "price_krw_band": "4천~6천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 16,
+    "malt_grain": 52,
+    "fruity_ester": 72,
+    "roast_chocolate": 2,
+    "sour_dry": 22
+   },
+   "tasting": {
+    "nose": "오렌지 껍질·고수 씨·밀 향",
+    "palate": "가볍고 상쾌한 바디, 시트러스와 스파이스",
+    "finish": "깔끔하고 약간 드라이한 여운"
+   },
+   "craft_note": "1445년 벨기에 호가르덴에서 시작된 밀맥주. 밀 맥아에 고수 씨와 퀴라소 오렌지 껍질을 더해 벨지안 화이트 특유의 향신료 아로마를 낸다.",
+   "serve": "2~4℃ · 육각 유리잔",
+   "pairing": "홍합, 샐러드, 가벼운 해산물",
+   "tags": [
+    "벨지안 화이트",
+    "고수",
+    "상쾌"
+   ],
+   "image": {
+    "title": "Hoegaarden white.JPG",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hoegaarden_white.JPG/500px-Hoegaarden_white.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Hoegaarden_white.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Hoegaarden_white.JPG",
+    "artist": "マギ",
+    "license": "CC BY 3.0",
+    "width": 1424,
+    "height": 2128,
+    "note": ""
+   }
+  },
+  {
+   "id": "blanche-de-bruxelles",
+   "name_ko": "블랑쉬 드 브뤼셀",
+   "name_en": "Blanche de Bruxelles",
+   "brewery": "Brasserie Lefebvre",
+   "type": "바이젠·화이트",
+   "region": "벨기에",
+   "country": "벨기에",
+   "abv": 4.5,
+   "ibu": 12,
+   "price_krw_band": "4천~6천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 14,
+    "malt_grain": 50,
+    "fruity_ester": 68,
+    "roast_chocolate": 2,
+    "sour_dry": 24
+   },
+   "tasting": {
+    "nose": "오렌지 껍질과 고수, 은은한 꿀",
+    "palate": "가볍고 부드러운 밀 바디, 청량한 산미",
+    "finish": "상쾌하고 짧은 마무리"
+   },
+   "craft_note": "벨기에 레페브르 양조장의 전통 화이트 에일. 밀·보리 몰트에 고수 씨와 오렌지 껍질을 넣어 향긋하고 가벼운 목넘김을 낸다.",
+   "serve": "2~4℃ · 화이트 잔",
+   "pairing": "해산물, 샐러드, 염소 치즈",
+   "tags": [
+    "벨지안 화이트",
+    "가벼움",
+    "상쾌"
+   ],
+   "image": null
+  },
+  {
+   "id": "blue-moon-belgian-white",
+   "name_ko": "블루문 벨지안 화이트",
+   "name_en": "Blue Moon Belgian White",
+   "brewery": "Blue Moon Brewing (Molson Coors)",
+   "type": "바이젠·화이트",
+   "region": "덴버",
+   "country": "미국",
+   "abv": 5.4,
+   "ibu": 9,
+   "price_krw_band": "3천~5천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 10,
+    "malt_grain": 54,
+    "fruity_ester": 66,
+    "roast_chocolate": 2,
+    "sour_dry": 20
+   },
+   "tasting": {
+    "nose": "오렌지 슬라이스·고수 씨·밀",
+    "palate": "부드럽고 크리미한 바디, 둥근 오렌지 단맛",
+    "finish": "부드럽고 약간 단맛이 남음"
+   },
+   "craft_note": "1995년 콜로라도 덴버에서 탄생한 미국식 벨지안 화이트. 귀리와 밀, 오렌지 껍질·고수 씨를 써서 부드러운 질감과 시트러스 향을 냈고, 오렌지 슬라이스를 곁들여 마신다.",
+   "serve": "3~5℃ · 화이트 잔",
+   "pairing": "버거, 타코, 샐러드",
+   "tags": [
+    "미국",
+    "화이트 에일",
+    "오렌지"
+   ],
+   "image": {
+    "title": "Blue Moon beer with orange.jpg",
+    "kind": "glass",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Blue_Moon_beer_with_orange.jpg/500px-Blue_Moon_beer_with_orange.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Blue_Moon_beer_with_orange.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_Moon_beer_with_orange.jpg",
+    "artist": "Secretlondon",
+    "license": "CC BY-SA 4.0",
+    "width": 1000,
+    "height": 1000,
+    "note": ""
+   }
+  },
+  {
+   "id": "franziskaner-weissbier",
+   "name_ko": "프란치스카너 바이스비어",
+   "name_en": "Franziskaner Weissbier",
+   "brewery": "Spaten-Franziskaner-Bräu",
+   "type": "바이젠·화이트",
+   "region": "뮌헨",
+   "country": "독일",
+   "abv": 5.0,
+   "ibu": 12,
+   "price_krw_band": "4천~6천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 14,
+    "malt_grain": 62,
+    "fruity_ester": 74,
+    "roast_chocolate": 3,
+    "sour_dry": 16
+   },
+   "tasting": {
+    "nose": "바나나·밀빵·약간의 정향",
+    "palate": "풍성한 거품과 크리미한 바디",
+    "finish": "둥근 과일 향이 부드럽게 남음"
+   },
+   "craft_note": "1363년 뮌헨에서 시작된 수도원 양조 전통을 잇는 프란치스카너. 밀 맥아의 비율이 높아 부드럽고 바나나 같은 향이 풍성한 남독일식 헤페바이젠이다.",
+   "serve": "8~10℃ · 바이젠 잔",
+   "pairing": "바이에른 소시지, 치즈, 샐러드",
+   "tags": [
+    "독일",
+    "밀맥주",
+    "부드러움"
+   ],
+   "image": {
+    "title": "Franziskaner Weissbier (Spaten-Franziskaner-Bräu).jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Franziskaner_Weissbier_%28Spaten-Franziskaner-Br%C3%A4u%29.jpg/500px-Franziskaner_Weissbier_%28Spaten-Franziskaner-Br%C3%A4u%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Franziskaner_Weissbier_%28Spaten-Franziskaner-Br%C3%A4u%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Franziskaner_Weissbier_(Spaten-Franziskaner-Br%C3%A4u).jpg",
+    "artist": "Pansebert",
+    "license": "CC0",
+    "width": 3024,
+    "height": 4032,
+    "note": ""
+   }
+  },
+  {
+   "id": "guinness-draught",
+   "name_ko": "기네스 드래프트",
+   "name_en": "Guinness Draught",
+   "brewery": "Guinness (Diageo)",
+   "type": "스타우트·포터",
+   "region": "더블린",
+   "country": "아일랜드",
+   "abv": 4.2,
+   "ibu": 45,
+   "price_krw_band": "4천~7천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 22,
+    "malt_grain": 52,
+    "fruity_ester": 30,
+    "roast_chocolate": 90,
+    "sour_dry": 26
+   },
+   "tasting": {
+    "nose": "구운 보리·커피·다크초콜릿",
+    "palate": "질소 거품의 크리미한 질감, 은은한 쓴맛",
+    "finish": "짧고 부드러운 로스트 쓴맛"
+   },
+   "craft_note": "1759년 더블린에서 시작된 기네스의 상징. 로스티드 보리와 질소 가스 서버로 벨벳 같은 거품과 크리미한 목넘김을 만들며, 로스트 보리 특유의 커피 향이 특징이다.",
+   "serve": "6~8℃ · 질소 파인트 잔",
+   "pairing": "굴, 아이리시 스튜, 비프 파이",
+   "tags": [
+    "드라이 스타우트",
+    "질소",
+    "클래식"
+   ],
+   "image": {
+    "title": "GuinnessPint.jpg",
+    "kind": "glass",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/GuinnessPint.jpg/500px-GuinnessPint.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/GuinnessPint.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:GuinnessPint.jpg",
+    "artist": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "width": 1600,
+    "height": 1200,
+    "note": ""
+   }
+  },
+  {
+   "id": "murphys-irish-stout",
+   "name_ko": "머피스 아이리시 스타우트",
+   "name_en": "Murphy's Irish Stout",
+   "brewery": "Murphy's Brewery",
+   "type": "스타우트·포터",
+   "region": "코크",
+   "country": "아일랜드",
+   "abv": 4.0,
+   "ibu": 40,
+   "price_krw_band": "4천~6천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 20,
+    "malt_grain": 50,
+    "fruity_ester": 28,
+    "roast_chocolate": 84,
+    "sour_dry": 24
+   },
+   "tasting": {
+    "nose": "커피·코코아·구운 곡물",
+    "palate": "기네스보다 가벼운 바디, 부드러운 로스트",
+    "finish": "깔끔한 커피 쓴맛"
+   },
+   "craft_note": "1856년 아일랜드 코크에서 시작된 머피스 스타우트. 로스티드 보리와 초콜릿 몰트를 써서 커피·코코아 향과 부드러운 질감을 낸다.",
+   "serve": "6~8℃ · 질소 파인트 잔",
+   "pairing": "굴, 로스트 비프, 초콜릿 디저트",
+   "tags": [
+    "스타우트",
+    "질소",
+    "아일랜드"
+   ],
+   "image": {
+    "title": "Murphy's Irish Stout 7.jpg",
+    "kind": "glass",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Murphy%27s_Irish_Stout_7.jpg/500px-Murphy%27s_Irish_Stout_7.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Murphy%27s_Irish_Stout_7.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Murphy%27s_Irish_Stout_7.jpg",
+    "artist": "Biosketch",
+    "license": "CC0",
+    "width": 4288,
+    "height": 3216,
+    "note": ""
+   }
+  },
+  {
+   "id": "samuel-smith-oatmeal-stout",
+   "name_ko": "사무엘 스미스 오트밀 스타우트",
+   "name_en": "Samuel Smith's Oatmeal Stout",
+   "brewery": "Samuel Smith Old Brewery",
+   "type": "스타우트·포터",
+   "region": "요크",
+   "country": "영국",
+   "abv": 5.0,
+   "ibu": 32,
+   "price_krw_band": "6천~1만원",
+   "price_tier": "중급",
+   "flavor": {
+    "hop_citrus": 22,
+    "malt_grain": 58,
+    "fruity_ester": 34,
+    "roast_chocolate": 78,
+    "sour_dry": 24
+   },
+   "tasting": {
+    "nose": "오트밀·다크초콜릿·커피·말린 과일",
+    "palate": "크리미하고 오일리한 바디, 부드러운 단맛",
+    "finish": "길고 둥근 로스트 여운"
+   },
+   "craft_note": "요크셔 타드캐스터의 사무엘 스미스 양조장. 오트밀을 더해 질감을 크리미하게 만들었고, 전통 유리병 발효와 요크셔 스퀘어 방식으로 병입한다.",
+   "serve": "10~12℃ · 파인트 잔",
+   "pairing": "스테이크 앤 키드니 파이, 다크초콜릿",
+   "tags": [
+    "오트밀 스타우트",
+    "영국",
+    "크리미"
+   ],
+   "image": {
+    "title": "SamuelSmithsOatmealStout.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/SamuelSmithsOatmealStout.jpg/500px-SamuelSmithsOatmealStout.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/SamuelSmithsOatmealStout.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SamuelSmithsOatmealStout.jpg",
+    "artist": "The original uploader was TimShell at English Wikipedia.",
+    "license": "CC BY-SA 2.5",
+    "width": 531,
+    "height": 800,
+    "note": ""
+   }
+  },
+  {
+   "id": "fullers-london-porter",
+   "name_ko": "풀러스 런던 포터",
+   "name_en": "Fuller's London Porter",
+   "brewery": "Fuller, Smith & Turner",
+   "type": "스타우트·포터",
+   "region": "런던",
+   "country": "영국",
+   "abv": 5.4,
+   "ibu": 38,
+   "price_krw_band": "5천~8천원",
+   "price_tier": "중급",
+   "flavor": {
+    "hop_citrus": 28,
+    "malt_grain": 58,
+    "fruity_ester": 36,
+    "roast_chocolate": 82,
+    "sour_dry": 22
+   },
+   "tasting": {
+    "nose": "다크초콜릿·커피·구운 몰트",
+    "palate": "중간 바디, 초콜릿 같은 단맛과 로스트 쓴맛",
+    "finish": "드라이하고 약간 쌉싸름한 여운"
+   },
+   "craft_note": "18세기 런던 포터 스타일을 복원한 풀러스의 대표작. 브라운·초콜릿·블랙 몰트를 조합해 깊은 색과 초콜릿·커피 풍미를 냈다.",
+   "serve": "10~12℃ · 파인트 잔",
+   "pairing": "스튜, 구운 고기, 체다 치즈",
+   "tags": [
+    "포터",
+    "런던",
+    "초콜릿"
+   ],
+   "image": {
+    "title": "Fuller's London Porter.1.JPG",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Fuller%27s_London_Porter.1.JPG/500px-Fuller%27s_London_Porter.1.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Fuller%27s_London_Porter.1.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Fuller%27s_London_Porter.1.JPG",
+    "artist": "LeeKeoma",
+    "license": "CC0",
+    "width": 2490,
+    "height": 3319,
+    "note": ""
+   }
+  },
+  {
+   "id": "black-butte-porter",
+   "name_ko": "블랙 뷰트 포터",
+   "name_en": "Black Butte Porter",
+   "brewery": "Deschutes Brewery",
+   "type": "스타우트·포터",
+   "region": "오리건",
+   "country": "미국",
+   "abv": 5.2,
+   "ibu": 30,
+   "price_krw_band": "5천~8천원",
+   "price_tier": "중급",
+   "flavor": {
+    "hop_citrus": 26,
+    "malt_grain": 56,
+    "fruity_ester": 34,
+    "roast_chocolate": 74,
+    "sour_dry": 20
+   },
+   "tasting": {
+    "nose": "다크초콜릿·커피·약간의 캐러멜",
+    "palate": "부드러운 바디, 둥근 초콜릿 단맛",
+    "finish": "깔끔하고 은은한 로스트"
+   },
+   "craft_note": "1988년 오리건 벤드의 데슈츠 브루어리가 만든 미국 포터의 고전. 초콜릿·카라멜 몰트와 부드러운 물을 써서 마시기 편한 포터를 완성했다.",
+   "serve": "8~10℃ · 파인트 잔",
+   "pairing": "버거, 바비큐, 초콜릿 브라우니",
+   "tags": [
+    "포터",
+    "미국",
+    "부드러움"
+   ],
+   "image": {
+    "title": "Deschutes Brewery.jpg",
+    "kind": "brewery",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Deschutes_Brewery.jpg/500px-Deschutes_Brewery.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Deschutes_Brewery.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Deschutes_Brewery.jpg",
+    "artist": "UpdateNerd",
+    "license": "CC0",
+    "width": 3312,
+    "height": 2099,
+    "note": ""
+   }
+  },
+  {
+   "id": "founders-breakfast-stout",
+   "name_ko": "파운더스 브렉퍼스트 스타우트",
+   "name_en": "Founders Breakfast Stout",
+   "brewery": "Founders Brewing",
+   "type": "스타우트·포터",
+   "region": "미시간",
+   "country": "미국",
+   "abv": 8.3,
+   "ibu": 60,
+   "price_krw_band": "7천~1.2만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "hop_citrus": 32,
+    "malt_grain": 56,
+    "fruity_ester": 40,
+    "roast_chocolate": 94,
+    "sour_dry": 20
+   },
+   "tasting": {
+    "nose": "에스프레소·다크초콜릿·귀리·약간의 카카오",
+    "palate": "묵직한 바디, 진한 커피와 초콜릿",
+    "finish": "길고 진한 로스트 비터"
+   },
+   "craft_note": "미시간 파운더스의 임페리얼 오트밀 스타우트. 두 종류의 커피 원두와 다크초콜릿, 귀리를 넣어 아침 식사 대용으로도 불리는 진한 풍미를 냈다.",
+   "serve": "12~14℃ · 스니프터",
+   "pairing": "다크초콜릿, 바닐라 아이스크림, 스테이크",
+   "tags": [
+    "임페리얼 스타우트",
+    "커피",
+    "묵직"
+   ],
+   "image": {
+    "title": "Founders Brewing Company 2022.jpg",
+    "kind": "brewery",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Founders_Brewing_Company_2022.jpg/500px-Founders_Brewing_Company_2022.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Founders_Brewing_Company_2022.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Founders_Brewing_Company_2022.jpg",
+    "artist": "WMrapids",
+    "license": "CC0",
+    "width": 4000,
+    "height": 2250,
+    "note": ""
+   }
+  },
+  {
+   "id": "old-rasputin",
+   "name_ko": "올드 라스푸틴 임페리얼 스타우트",
+   "name_en": "Old Rasputin Russian Imperial Stout",
+   "brewery": "North Coast Brewing",
+   "type": "스타우트·포터",
+   "region": "캘리포니아",
+   "country": "미국",
+   "abv": 9.0,
+   "ibu": 75,
+   "price_krw_band": "7천~1.2만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "hop_citrus": 36,
+    "malt_grain": 56,
+    "fruity_ester": 42,
+    "roast_chocolate": 96,
+    "sour_dry": 22
+   },
+   "tasting": {
+    "nose": "에스프레소·다크초콜릿·구운 보리·약간의 건과일",
+    "palate": "풀 바디, 묵직한 로스트와 따뜻한 알코올",
+    "finish": "길고 강렬한 쌉싸름함"
+   },
+   "craft_note": "북코스트 브루잉이 18세기 러시아 궁정에 납품되던 임페리얼 스타우트를 복원한 제품. 4가지 로스티드 몰트로 진한 커피·초콜릿 층을 만들고 오크 숙성한 것처럼 둥글게 마무리한다.",
+   "serve": "12~15℃ · 스니프터",
+   "pairing": "다크초콜릿, 숙성 치즈, 훈제 고기",
+   "tags": [
+    "임페리얼 스타우트",
+    "진한",
+    "겨울"
+   ],
+   "image": {
+    "title": "North Coast Old Rasputin (3880933902).jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/North_Coast_Old_Rasputin_%283880933902%29.jpg/500px-North_Coast_Old_Rasputin_%283880933902%29.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/North_Coast_Old_Rasputin_%283880933902%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:North_Coast_Old_Rasputin_(3880933902).jpg",
+    "artist": "Bernt Rostad from Oslo, Norway",
+    "license": "CC BY 2.0",
+    "width": 3648,
+    "height": 2736,
+    "note": ""
+   }
+  },
+  {
+   "id": "chimay-bleue",
+   "name_ko": "시메 블루",
+   "name_en": "Chimay Grande Réserve (Blue)",
+   "brewery": "Scourmont Abbey",
+   "type": "트라피스트·벨지안",
+   "region": "시메",
+   "country": "벨기에",
+   "abv": 9.0,
+   "ibu": 35,
+   "price_krw_band": "1.2만~2만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "hop_citrus": 16,
+    "malt_grain": 68,
+    "fruity_ester": 78,
+    "roast_chocolate": 28,
+    "sour_dry": 18
+   },
+   "tasting": {
+    "nose": "말린 과일·건포도·카라멜·약간의 초콜릿",
+    "palate": "묵직하고 따뜻한 바디, 과일·스파이스",
+    "finish": "길고 둥근 단맛과 알코올"
+   },
+   "craft_note": "벨기에 시메의 스쿠르몽 수도원에서 양조하는 트라피스트 맥주. 5년 이상 숙성한 뮤니에르 효모를 쓰고, 9%의 도수로 오래 숙성할수록 단맛과 복합미가 깊어진다.",
+   "serve": "10~12℃ · 시메 전용잔",
+   "pairing": "훈제 고기, 사냥 고기, 숙성 치즈",
+   "tags": [
+    "트라피스트",
+    "강한 도수",
+    "숙성"
+   ],
+   "image": {
+    "title": "Chimay bleue grande réserve Millésime 1999 Vintage magnum.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Chimay_bleue_grande_r%C3%A9serve_Mill%C3%A9sime_1999_Vintage_magnum.jpg/500px-Chimay_bleue_grande_r%C3%A9serve_Mill%C3%A9sime_1999_Vintage_magnum.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Chimay_bleue_grande_r%C3%A9serve_Mill%C3%A9sime_1999_Vintage_magnum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chimay_bleue_grande_r%C3%A9serve_Mill%C3%A9sime_1999_Vintage_magnum.jpg",
+    "artist": "(c) 2005 Zubro",
+    "license": "CC BY-SA 3.0",
+    "width": 746,
+    "height": 1554,
+    "note": ""
+   }
+  },
+  {
+   "id": "rochefort-10",
+   "name_ko": "로슈포르 10",
+   "name_en": "Rochefort 10",
+   "brewery": "Brasserie de Rochefort",
+   "type": "트라피스트·벨지안",
+   "region": "로슈포르",
+   "country": "벨기에",
+   "abv": 11.3,
+   "ibu": 27,
+   "price_krw_band": "1.5만~2.2만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "hop_citrus": 14,
+    "malt_grain": 70,
+    "fruity_ester": 82,
+    "roast_chocolate": 34,
+    "sour_dry": 16
+   },
+   "tasting": {
+    "nose": "건포도·무화과·다크초콜릿·스파이스",
+    "palate": "매우 풍성한 바디, 말린 과일과 캐러멜",
+    "finish": "길고 따뜻한 알코올과 달콤함"
+   },
+   "craft_note": "벨기에 로슈포르 수도원의 트라피스트 쿼드루펠. 11.3%의 높은 도수와 진한 색을 내며, 오랜 숙성으로 건과일·초콜릿 같은 복합적인 향을 뽐낸다.",
+   "serve": "12~14℃ · 트라피스트 잔",
+   "pairing": "스테이크, 스튜, 다크초콜릿",
+   "tags": [
+    "트라피스트",
+    "쿼드루펠",
+    "하이엔드"
+   ],
+   "image": {
+    "title": "Rochefort10.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Rochefort10.jpg/500px-Rochefort10.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Rochefort10.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rochefort10.jpg",
+    "artist": "Miguel Andrade",
+    "license": "CC0",
+    "width": 850,
+    "height": 2411,
+    "note": ""
+   }
+  },
+  {
+   "id": "westmalle-tripel",
+   "name_ko": "웨스트말레 트리플",
+   "name_en": "Westmalle Tripel",
+   "brewery": "Westmalle Abbey",
+   "type": "트라피스트·벨지안",
+   "region": "베스트말레",
+   "country": "벨기에",
+   "abv": 9.5,
+   "ibu": 36,
+   "price_krw_band": "1.2만~2만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "hop_citrus": 24,
+    "malt_grain": 58,
+    "fruity_ester": 80,
+    "roast_chocolate": 6,
+    "sour_dry": 24
+   },
+   "tasting": {
+    "nose": "바나나·복숭아·정향과 홉",
+    "palate": "드라이하고 복합적인 과일 에스테르",
+    "finish": "길고 약간 쌉싸름한 드라이함"
+   },
+   "craft_note": "1934년 벨기에 베스트말레 수도원에서 처음 트리플 스타일을 상업화한 맥주. 밝은 황금색과 9.5% 도수, 과일 에스테르와 드라이한 피니시가 특징이다.",
+   "serve": "10~12℃ · 트리플 잔",
+   "pairing": "치킨, 해산물, 크림 파스타",
+   "tags": [
+    "트라피스트",
+    "트리플",
+    "과일 향"
+   ],
+   "image": {
+    "title": "Westmalle tripel and glass.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Westmalle_tripel_and_glass.jpg/500px-Westmalle_tripel_and_glass.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Westmalle_tripel_and_glass.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Westmalle_tripel_and_glass.jpg",
+    "artist": "(c) 2005 Zubro",
+    "license": "CC BY-SA 3.0",
+    "width": 1536,
+    "height": 2048,
+    "note": ""
+   }
+  },
+  {
+   "id": "orval",
+   "name_ko": "오르발",
+   "name_en": "Orval",
+   "brewery": "Orval Abbey",
+   "type": "트라피스트·벨지안",
+   "region": "빌레르드방",
+   "country": "벨기에",
+   "abv": 6.2,
+   "ibu": 32,
+   "price_krw_band": "1만~1.6만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "hop_citrus": 36,
+    "malt_grain": 52,
+    "fruity_ester": 72,
+    "roast_chocolate": 12,
+    "sour_dry": 30
+   },
+   "tasting": {
+    "nose": "시트러스·꽃·약간의 브렛 향",
+    "palate": "가벼운 바디, 홉과 야생 효모의 복합미",
+    "finish": "드라이하고 약간 시큼한 여운"
+   },
+   "craft_note": "벨기에 오르발 수도원의 유일한 트라피스트 맥주. 브렛타노미세스 효모의 야생적 풍미와 홉을 함께 느낄 수 있으며, 병 숙성으로 시간에 따라 향이 변한다.",
+   "serve": "10~12℃ · 튤립 잔",
+   "pairing": "치즈, 훈제 연어, 가벼운 육류",
+   "tags": [
+    "트라피스트",
+    "브렛",
+    "개성파"
+   ],
+   "image": {
+    "title": "Orval beer bottle (2011).png",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Orval_beer_bottle_%282011%29.png/500px-Orval_beer_bottle_%282011%29.png",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Orval_beer_bottle_%282011%29.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Orval_beer_bottle_(2011).png",
+    "artist": "LeeKeoma edit by Bruce The Deus",
+    "license": "CC0",
+    "width": 1423,
+    "height": 3662,
+    "note": ""
+   }
+  },
+  {
+   "id": "westvleteren-12",
+   "name_ko": "베스트플레테렌 12",
+   "name_en": "Westvleteren 12",
+   "brewery": "Sint-Sixtusabdij Westvleteren",
+   "type": "트라피스트·벨지안",
+   "region": "베스트플레테렌",
+   "country": "벨기에",
+   "abv": 10.2,
+   "ibu": 38,
+   "price_krw_band": "3만~5만원",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "hop_citrus": 16,
+    "malt_grain": 70,
+    "fruity_ester": 84,
+    "roast_chocolate": 36,
+    "sour_dry": 18
+   },
+   "tasting": {
+    "nose": "다크초콜릿·말린 과일·카라멜·스파이스",
+    "palate": "진하고 크리미한 바디, 복합적인 단맛",
+    "finish": "길고 따뜻하며 우아한 여운"
+   },
+   "craft_note": "벨기에 베스트플레테렌의 시익스투스 수도원에서만 소량 양조하는 트라피스트 쿼드루펠. 여러 차례 세계 최고의 맥주로 꼽히며, 수도원 직판으로만 유통된다.",
+   "serve": "12~14℃ · 트라피스트 잔",
+   "pairing": "스테이크, 초콜릿 디저트, 숙성 치즈",
+   "tags": [
+    "트라피스트",
+    "희귀",
+    "하이엔드"
+   ],
+   "image": {
+    "title": "Trappist Westvleteren XII.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Trappist_Westvleteren_XII.jpg/500px-Trappist_Westvleteren_XII.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Trappist_Westvleteren_XII.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Trappist_Westvleteren_XII.jpg",
+    "artist": "Nacho from Oviedo, España",
+    "license": "CC BY 2.0",
+    "width": 768,
+    "height": 1024,
+    "note": ""
+   }
+  },
+  {
+   "id": "duvel",
+   "name_ko": "듀벨 벨지안 스트롱 골든 에일",
+   "name_en": "Duvel Belgian Strong Golden Ale",
+   "brewery": "Duvel Moortgat",
+   "type": "트라피스트·벨지안",
+   "region": "브레인돈크",
+   "country": "벨기에",
+   "abv": 8.5,
+   "ibu": 32,
+   "price_krw_band": "7천~1.1만원",
+   "price_tier": "중급",
+   "flavor": {
+    "hop_citrus": 28,
+    "malt_grain": 54,
+    "fruity_ester": 78,
+    "roast_chocolate": 4,
+    "sour_dry": 24
+   },
+   "tasting": {
+    "nose": "배·바나나·정향과 홉",
+    "palate": "크리미한 거품, 드라이하고 탄산감 강함",
+    "finish": "길고 약간 쌉싸름한 드라이함"
+   },
+   "craft_note": "1871년 벨기에 브레인돈크에서 시작된 스트롱 골든 에일. 특유의 듀벨 효모로 과일 향을 내고, 2차 병내 발효와 8.5%의 도수로 강하면서도 마시기 쉬운 맛을 낸다.",
+   "serve": "6~8℃ · 튤립 잔",
+   "pairing": "치킨, 홍합, 가벼운 해산물",
+   "tags": [
+    "벨지안 스트롱",
+    "과일 향",
+    "드라이"
+   ],
+   "image": {
+    "title": "Duvel beer and glass, 2024.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Duvel_beer_and_glass%2C_2024.jpg/500px-Duvel_beer_and_glass%2C_2024.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Duvel_beer_and_glass%2C_2024.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Duvel_beer_and_glass,_2024.jpg",
+    "artist": "Kgbo",
+    "license": "CC BY-SA 4.0",
+    "width": 5676,
+    "height": 7568,
+    "note": ""
+   }
+  },
+  {
+   "id": "delirium-tremens",
+   "name_ko": "델리리움 트레멘스",
+   "name_en": "Delirium Tremens",
+   "brewery": "Brouwerij Huyghe",
+   "type": "트라피스트·벨지안",
+   "region": "미헬렌",
+   "country": "벨기에",
+   "abv": 8.5,
+   "ibu": 26,
+   "price_krw_band": "8천~1.3만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "hop_citrus": 22,
+    "malt_grain": 56,
+    "fruity_ester": 76,
+    "roast_chocolate": 4,
+    "sour_dry": 20
+   },
+   "tasting": {
+    "nose": "배·바나나·꽃·정향",
+    "palate": "부드럽고 풍성한 거품, 달콤한 과일과 스파이스",
+    "finish": "따뜻하고 약간 단맛이 남는 여운"
+   },
+   "craft_note": "벨기에 하위흐 양조장의 스트롱 골든 에일. 3가지 효모를 사용해 복합적인 과일·스파이스 향을 내고, 상징적인 분홍 코끼리 유리잔과 함께 세계적으로 유명하다.",
+   "serve": "6~8℃ · 분홍 코끼리 잔",
+   "pairing": "치킨, 크림 요리, 과일 기반 디저트",
+   "tags": [
+    "벨지안 스트롱",
+    "분홍 코끼리",
+    "과일 향"
+   ],
+   "image": {
+    "title": "Delirium Tremens at home.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Delirium_Tremens_at_home.jpg/500px-Delirium_Tremens_at_home.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Delirium_Tremens_at_home.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Delirium_Tremens_at_home.jpg",
+    "artist": "JIP",
+    "license": "CC BY-SA 4.0",
+    "width": 3456,
+    "height": 4608,
+    "note": ""
+   }
+  },
+  {
+   "id": "lindemans-gueuze",
+   "name_ko": "린데만스 괴즈",
+   "name_en": "Lindemans Gueuze",
+   "brewery": "Brouwerij Lindemans",
+   "type": "사워·람빅",
+   "region": "빌보르데",
+   "country": "벨기에",
+   "abv": 5.5,
+   "ibu": 15,
+   "price_krw_band": "7천~1.1만원",
+   "price_tier": "중급",
+   "flavor": {
+    "hop_citrus": 12,
+    "malt_grain": 40,
+    "fruity_ester": 66,
+    "roast_chocolate": 4,
+    "sour_dry": 82
+   },
+   "tasting": {
+    "nose": "사과식초·레몬·건초·야생 효모",
+    "palate": "날카로운 산미와 가벼운 바디, 약간의 단맛",
+    "finish": "상쾌하고 길게 남는 산미"
+   },
+   "craft_note": "벨기에 빌보르데의 린데만스가 1~3년 숙성한 람빅을 블렌딩한 괴즈. 젊은 맥주와 오래된 맥주를 섞어 2차 발효하며 시트러스 같은 산미를 낸다.",
+   "serve": "6~8℃ · 샴페인 플루트",
+   "pairing": "염소 치즈, 샤커트리, 과일 타르트",
+   "tags": [
+    "괴즈",
+    "람빅",
+    "산미"
+   ],
+   "image": {
+    "title": "Lindemans Oude Geuze Glass.png",
+    "kind": "glass",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Lindemans_Oude_Geuze_Glass.png/500px-Lindemans_Oude_Geuze_Glass.png",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Lindemans_Oude_Geuze_Glass.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Lindemans_Oude_Geuze_Glass.png",
+    "artist": "Squirrelforest",
+    "license": "CC BY-SA 4.0",
+    "width": 3024,
+    "height": 4032,
+    "note": ""
+   }
+  },
+  {
+   "id": "lindemans-kriek",
+   "name_ko": "린데만스 크릭",
+   "name_en": "Lindemans Kriek",
+   "brewery": "Brouwerij Lindemans",
+   "type": "사워·람빅",
+   "region": "빌보르데",
+   "country": "벨기에",
+   "abv": 3.5,
+   "ibu": 15,
+   "price_krw_band": "6천~1만원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 8,
+    "malt_grain": 36,
+    "fruity_ester": 86,
+    "roast_chocolate": 4,
+    "sour_dry": 72
+   },
+   "tasting": {
+    "nose": "체리·마라스키노·아몬드",
+    "palate": "달콤하고 새콤한 체리 과즙, 가벼운 바디",
+    "finish": "상큼한 체리 여운"
+   },
+   "craft_note": "린데만스 람빅에 벨기에산 체리를 발효시켜 만든 과일 람빅. 체리의 달콤함과 람빅의 산미가 어우러져 입문자가 접근하기 쉬운 사워 스타일이다.",
+   "serve": "4~6℃ · 샴페인 플루트",
+   "pairing": "체리 디저트, 초콜릿, 숙성 치즈",
+   "tags": [
+    "체리",
+    "과일 람빅",
+    "입문자 추천"
+   ],
+   "image": {
+    "title": "Fles Lindemans Kriek.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Fles_Lindemans_Kriek.jpg/500px-Fles_Lindemans_Kriek.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fles_Lindemans_Kriek.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fles_Lindemans_Kriek.jpg",
+    "artist": "Fsteggink2",
+    "license": "CC BY-SA 4.0",
+    "width": 3024,
+    "height": 4032,
+    "note": ""
+   }
+  },
+  {
+   "id": "cantillon-gueuze",
+   "name_ko": "칸티용 괴즈",
+   "name_en": "Cantillon Gueuze",
+   "brewery": "Brasserie Cantillon",
+   "type": "사워·람빅",
+   "region": "브뤼셀",
+   "country": "벨기에",
+   "abv": 5.5,
+   "ibu": 20,
+   "price_krw_band": "1.5만~2.5만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "hop_citrus": 10,
+    "malt_grain": 42,
+    "fruity_ester": 60,
+    "roast_chocolate": 4,
+    "sour_dry": 94
+   },
+   "tasting": {
+    "nose": "레몬·사과식초·건초·젖은 나무",
+    "palate": "날카롭고 복합적인 산미, 드라이한 바디",
+    "finish": "길고 상쾌한 산미와 미네랄"
+   },
+   "craft_note": "브뤼셀 칸티용 양조장이 전통 방식 그대로 자연 발효한 람빅을 블렌딩한 괴즈. 1~3년 숙성한 람빅을 섞어 병내 2차 발효하며, 전통 괴즈의 정수를 보여준다.",
+   "serve": "8~10℃ · 튤립 잔",
+   "pairing": "숙성 치즈, 훈제 살몬, 굴",
+   "tags": [
+    "전통 괴즈",
+    "야생 발효",
+    "산미"
+   ],
+   "image": {
+    "title": "Cantillon gueze bottles.png",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cantillon_gueze_bottles.png/500px-Cantillon_gueze_bottles.png",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Cantillon_gueze_bottles.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Cantillon_gueze_bottles.png",
+    "artist": "Awjrichards",
+    "license": "CC BY-SA 3.0",
+    "width": 3504,
+    "height": 2336,
+    "note": ""
+   }
+  },
+  {
+   "id": "duchesse-de-bourgogne",
+   "name_ko": "뒤셰스 드 부르고뉴",
+   "name_en": "Duchesse de Bourgogne",
+   "brewery": "Brouwerij Verhaeghe",
+   "type": "사워·람빅",
+   "region": "룰레헤헴",
+   "country": "벨기에",
+   "abv": 6.2,
+   "ibu": 20,
+   "price_krw_band": "8천~1.3만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "hop_citrus": 8,
+    "malt_grain": 50,
+    "fruity_ester": 74,
+    "roast_chocolate": 16,
+    "sour_dry": 82
+   },
+   "tasting": {
+    "nose": "체리·발사믹·건포도·약간의 오크",
+    "palate": "플랑드르 레드 특유의 새콤달콤한 바디",
+    "finish": "길고 산뜻한 산미와 탄닌"
+   },
+   "craft_note": "벨기에 베르하헤 양조장의 플랑드르 레드 에일. 오크통에서 18개월 숙성한 맥주를 블렌딩해 체리·발사믹 같은 와인 같은 풍미를 낸다.",
+   "serve": "8~10℃ · 튤립 잔",
+   "pairing": "붉은 육류, 파테, 숙성 치즈",
+   "tags": [
+    "플랑드르 레드",
+    "오크 숙성",
+    "와인 같은"
+   ],
+   "image": {
+    "title": "Duchesse De Bourgogne.JPG",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Duchesse_De_Bourgogne.JPG/500px-Duchesse_De_Bourgogne.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Duchesse_De_Bourgogne.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Duchesse_De_Bourgogne.JPG",
+    "artist": "Gordito1869",
+    "license": "CC BY 3.0",
+    "width": 2736,
+    "height": 3648,
+    "note": ""
+   }
+  },
+  {
+   "id": "rodenbach-grand-cru",
+   "name_ko": "로덴바흐 그랑 크뤼",
+   "name_en": "Rodenbach Grand Cru",
+   "brewery": "Brouwerij Rodenbach",
+   "type": "사워·람빅",
+   "region": "루셀러",
+   "country": "벨기에",
+   "abv": 6.0,
+   "ibu": 25,
+   "price_krw_band": "8천~1.2만원",
+   "price_tier": "프리미엄",
+   "flavor": {
+    "hop_citrus": 10,
+    "malt_grain": 50,
+    "fruity_ester": 68,
+    "roast_chocolate": 18,
+    "sour_dry": 88
+   },
+   "tasting": {
+    "nose": "체리·발사믹·카라멜·오크",
+    "palate": "복합적인 새콤달콤함, 부드러운 탄산",
+    "finish": "드라이하고 길게 남는 산미"
+   },
+   "craft_note": "벨기에 루셀러의 로덴바흐가 오크통에서 장기 숙성한 플랑드르 레드 에일. 1/3의 어린 맥주와 2/3의 오크 숙성 맥주를 블렌딩해 와인처럼 복합적인 산미를 만든다.",
+   "serve": "8~10℃ · 볼 잔",
+   "pairing": "붉은 고기, 크림 치즈, 초콜릿",
+   "tags": [
+    "플랑드르 레드",
+    "오크",
+    "산미"
+   ],
+   "image": {
+    "title": "Rodenbach grand cru bottle.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Rodenbach_grand_cru_bottle.jpg/500px-Rodenbach_grand_cru_bottle.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Rodenbach_grand_cru_bottle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rodenbach_grand_cru_bottle.jpg",
+    "artist": "Bertrouf",
+    "license": "CC BY-SA 3.0",
+    "width": 1936,
+    "height": 2592,
+    "note": ""
+   }
+  },
+  {
+   "id": "russian-river-supplication",
+   "name_ko": "러시안 리버 서플리케이션",
+   "name_en": "Russian River Supplication",
+   "brewery": "Russian River Brewing",
+   "type": "사워·람빅",
+   "region": "캘리포니아",
+   "country": "미국",
+   "abv": 7.75,
+   "ibu": 20,
+   "price_krw_band": "1.8만~2.8만원",
+   "price_tier": "하이엔드",
+   "flavor": {
+    "hop_citrus": 10,
+    "malt_grain": 46,
+    "fruity_ester": 70,
+    "roast_chocolate": 8,
+    "sour_dry": 90
+   },
+   "tasting": {
+    "nose": "체리·바닐라·오크·젖은 풀",
+    "palate": "복합적인 산미와 체리 과일, 드라이한 바디",
+    "finish": "길고 상쾌한 산미"
+   },
+   "craft_note": "러시안 리버가 피노 누아 와인·체리와 함께 야생 효모로 오크통 숙성한 아메리칸 와일드 에일. 와인과 맥주의 경계를 넘나드는 복합미가 특징이다.",
+   "serve": "10℃ · 튤립 잔",
+   "pairing": "훈제 오리, 숙성 치즈, 체리 디저트",
+   "tags": [
+    "와일드 에일",
+    "체리",
+    "하이엔드"
+   ],
+   "image": null
+  },
+  {
+   "id": "jeju-wit-ale",
+   "name_ko": "제주 위트 에일",
+   "name_en": "Jeju Wit Ale",
+   "brewery": "제주맥주",
+   "type": "한국 크래프트",
+   "region": "제주",
+   "country": "한국",
+   "abv": 5.3,
+   "ibu": 15,
+   "price_krw_band": "3천~5천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 14,
+    "malt_grain": 52,
+    "fruity_ester": 66,
+    "roast_chocolate": 2,
+    "sour_dry": 22
+   },
+   "tasting": {
+    "nose": "제주 감귤 껍질·고수·밀향",
+    "palate": "부드러운 밀 바디, 상쾌한 시트러스",
+    "finish": "깔끔하고 은은한 감귤 여운"
+   },
+   "craft_note": "2017년 제주에서 시작한 제주맥주의 대표 위트 에일. 제주산 감귤 껍질과 고수 씨를 더해 지역 특색을 살렸고, 부드러운 밀 맥아로 마시기 편한 바디를 냈다.",
+   "serve": "4~6℃ · 화이트 잔",
+   "pairing": "흑돼지 구이, 해산물, 샐러드",
+   "tags": [
+    "한국",
+    "제주",
+    "위트 에일"
+   ],
+   "image": {
+    "title": "Jeju beer.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Jeju_beer.jpg/500px-Jeju_beer.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Jeju_beer.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jeju_beer.jpg",
+    "artist": "Sgroey",
+    "license": "CC BY-SA 4.0",
+    "width": 3024,
+    "height": 4032,
+    "note": ""
+   }
+  },
+  {
+   "id": "jeju-pellong-ale",
+   "name_ko": "제주 펠롱 에일",
+   "name_en": "Jeju Pellong Ale",
+   "brewery": "제주맥주",
+   "type": "한국 크래프트",
+   "region": "제주",
+   "country": "한국",
+   "abv": 5.3,
+   "ibu": 22,
+   "price_krw_band": "3천~5천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 32,
+    "malt_grain": 54,
+    "fruity_ester": 48,
+    "roast_chocolate": 4,
+    "sour_dry": 20
+   },
+   "tasting": {
+    "nose": "곡물·은은한 과일·약한 홉",
+    "palate": "균형 잡힌 몰트와 홉, 가벼운 바디",
+    "finish": "깔끔하고 부드러운 마무리"
+   },
+   "craft_note": "제주맥주가 \"펠롱(바람)\"이라는 이름으로 내놓은 에일. 제주의 바람을 떠올리는 산뜻한 탄산과 균형 잡힌 몰트·홉을 지향한다.",
+   "serve": "6~8℃ · 에일 잔",
+   "pairing": "고기 구이, 해산물, 매운 요리",
+   "tags": [
+    "한국",
+    "제주",
+    "에일"
+   ],
+   "image": {
+    "title": "Jeju beer 03.jpg",
+    "kind": "brewery",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Jeju_beer_03.jpg/500px-Jeju_beer_03.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Jeju_beer_03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jeju_beer_03.jpg",
+    "artist": "Republic of  Korea",
+    "license": "CC BY-SA 2.0",
+    "width": 4191,
+    "height": 2603,
+    "note": ""
+   }
+  },
+  {
+   "id": "kloud",
+   "name_ko": "클라우드",
+   "name_en": "Kloud Original Gravity",
+   "brewery": "롯데칠성음료",
+   "type": "한국 크래프트",
+   "region": "서울",
+   "country": "한국",
+   "abv": 5.0,
+   "ibu": 20,
+   "price_krw_band": "2천~4천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 26,
+    "malt_grain": 50,
+    "fruity_ester": 12,
+    "roast_chocolate": 2,
+    "sour_dry": 26
+   },
+   "tasting": {
+    "nose": "깨끗한 곡물향과 옅은 홉",
+    "palate": "부드럽고 청량한 바디",
+    "finish": "깔끔하고 짧은 여운"
+   },
+   "craft_note": "롯데칠성음료가 오리지널 그래비티 공법으로 만든 라거. 100% 발아 맥아와 1차 발효만을 거쳐 기존 대중 라거보다 풍부한 몰트감을 낸다.",
+   "serve": "3~6℃ · 필스너 잔",
+   "pairing": "치킨, 삼겹살, 매운 안주",
+   "tags": [
+    "한국",
+    "라거",
+    "가성비"
+   ],
+   "image": {
+    "title": "Kloud, 클라우드.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kloud%2C_%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C.jpg/500px-Kloud%2C_%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Kloud%2C_%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kloud,_%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C.jpg",
+    "artist": "Beatlehoon",
+    "license": "CC BY-SA 4.0",
+    "width": 2976,
+    "height": 2976,
+    "note": ""
+   }
+  },
+  {
+   "id": "capri",
+   "name_ko": "카프리",
+   "name_en": "Capri Lager",
+   "brewery": "오비맥주",
+   "type": "한국 크래프트",
+   "region": "서울",
+   "country": "한국",
+   "abv": 4.9,
+   "ibu": 18,
+   "price_krw_band": "2천~4천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 22,
+    "malt_grain": 48,
+    "fruity_ester": 14,
+    "roast_chocolate": 1,
+    "sour_dry": 24
+   },
+   "tasting": {
+    "nose": "가벼운 곡물과 시트러스",
+    "palate": "부드럽고 산뜻한 라거",
+    "finish": "깨끗하고 짧은 마무리"
+   },
+   "craft_note": "오비맥주가 2000년대 선보인 프리미엄 라거. 긴 저온 숙성과 부드러운 물로 가볍고 깔끔한 목넘김을 만들었다.",
+   "serve": "3~6℃ · 유리잔",
+   "pairing": "치킨, 바비큐, 샐러드",
+   "tags": [
+    "한국",
+    "라거",
+    "가성비"
+   ],
+   "image": null
+  },
+  {
+   "id": "terra",
+   "name_ko": "테라",
+   "name_en": "Terra",
+   "brewery": "하이트진로",
+   "type": "한국 크래프트",
+   "region": "서울",
+   "country": "한국",
+   "abv": 4.6,
+   "ibu": 12,
+   "price_krw_band": "2천~4천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 18,
+    "malt_grain": 46,
+    "fruity_ester": 10,
+    "roast_chocolate": 1,
+    "sour_dry": 22
+   },
+   "tasting": {
+    "nose": "청정한 곡물 향과 옅은 꽃 홉",
+    "palate": "매우 가볍고 청량한 바디",
+    "finish": "깔끔하고 드라이한 여운"
+   },
+   "craft_note": "하이트진로가 2019년 출시한 라거. 100% 리얼 탄산과 청정 지하 암반수, 장기 저온 숙성을 사용해 잡미 없는 깔끔함을 강조했다.",
+   "serve": "2~5℃ · 전용 잔",
+   "pairing": "삼겹살, 치킨, 매운탕",
+   "tags": [
+    "한국",
+    "라거",
+    "청량감"
+   ],
+   "image": {
+    "title": "Terra beer korean supermarket.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Terra_beer_korean_supermarket.jpg/500px-Terra_beer_korean_supermarket.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Terra_beer_korean_supermarket.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Terra_beer_korean_supermarket.jpg",
+    "artist": "Sgroey",
+    "license": "CC BY-SA 4.0",
+    "width": 2038,
+    "height": 2529,
+    "note": ""
+   }
+  },
+  {
+   "id": "kelly",
+   "name_ko": "켈리",
+   "name_en": "Kelly",
+   "brewery": "하이트진로",
+   "type": "한국 크래프트",
+   "region": "서울",
+   "country": "한국",
+   "abv": 5.0,
+   "ibu": 22,
+   "price_krw_band": "2천~4천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 24,
+    "malt_grain": 50,
+    "fruity_ester": 16,
+    "roast_chocolate": 2,
+    "sour_dry": 24
+   },
+   "tasting": {
+    "nose": "구운 곡물과 은은한 홉",
+    "palate": "부드러운 몰트감이 있는 라거",
+    "finish": "깔끔하고 약간 드라이한 여운"
+   },
+   "craft_note": "하이트진로가 유럽식 스타일을 지향해 만든 라거. 고온 단시간 발효와 리얼 탄산을 통해 부드러운 거품과 은은한 몰트감을 냈다.",
+   "serve": "3~6℃ · 유리잔",
+   "pairing": "고기 구이, 치킨, 해산물",
+   "tags": [
+    "한국",
+    "라거",
+    "부드러움"
+   ],
+   "image": null
+  },
+  {
+   "id": "fitz-super-clear",
+   "name_ko": "피츠 슈퍼클리어",
+   "name_en": "Fitz Super Clear",
+   "brewery": "하이트진로",
+   "type": "한국 크래프트",
+   "region": "서울",
+   "country": "한국",
+   "abv": 5.0,
+   "ibu": 15,
+   "price_krw_band": "2천~4천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 16,
+    "malt_grain": 46,
+    "fruity_ester": 12,
+    "roast_chocolate": 1,
+    "sour_dry": 26
+   },
+   "tasting": {
+    "nose": "깨끗한 곡물과 약한 홉",
+    "palate": "매우 가볍고 청량한 바디",
+    "finish": "깨끗하고 짧은 여운"
+   },
+   "craft_note": "하이트진로의 라거 브랜드 피츠의 슈퍼클리어. 고순도 여과와 저온 발효로 맑고 깨끗한 외관과 가벼운 목넘김을 강조한다.",
+   "serve": "2~5℃ · 유리잔",
+   "pairing": "튀김, 치킨, 가벼운 안주",
+   "tags": [
+    "한국",
+    "라거",
+    "가벼움"
+   ],
+   "image": null
+  },
+  {
+   "id": "max-beer",
+   "name_ko": "맥스",
+   "name_en": "Max",
+   "brewery": "오비맥주",
+   "type": "한국 크래프트",
+   "region": "서울",
+   "country": "한국",
+   "abv": 4.5,
+   "ibu": 15,
+   "price_krw_band": "2천~4천원",
+   "price_tier": "입문",
+   "flavor": {
+    "hop_citrus": 18,
+    "malt_grain": 46,
+    "fruity_ester": 12,
+    "roast_chocolate": 1,
+    "sour_dry": 24
+   },
+   "tasting": {
+    "nose": "가벼운 곡물향과 옅은 홉",
+    "palate": "부드럽고 산뜻한 라거",
+    "finish": "짧고 깔끔한 마무리"
+   },
+   "craft_note": "오비맥주가 선보인 라거. 부드러운 물과 청정 공법으로 가볍고 마시기 편한 맛을 내어 식사와 잘 어울린다.",
+   "serve": "3~6℃ · 유리잔",
+   "pairing": "치킨, 삼겹살, 전 요리",
+   "tags": [
+    "한국",
+    "라거",
+    "가성비"
+   ],
+   "image": {
+    "title": "Max, 맥스.jpg",
+    "kind": "bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Max%2C_%EB%A7%A5%EC%8A%A4.jpg/500px-Max%2C_%EB%A7%A5%EC%8A%A4.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Max%2C_%EB%A7%A5%EC%8A%A4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Max,_%EB%A7%A5%EC%8A%A4.jpg",
+    "artist": "Beatlehoon",
+    "license": "CC BY-SA 4.0",
+    "width": 2976,
+    "height": 2976,
+    "note": ""
+   }
+  }
+ ]
+}
