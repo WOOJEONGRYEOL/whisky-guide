@@ -246,10 +246,12 @@ def verify_urls(all_docs):
     urls = set()
     for doc in all_docs:
         for w in doc.get("whiskies", []) + doc.get("beers", []) + doc.get("wines", []) + doc.get("sakes", []):
-            if w.get("image", {}).get("url"):
-                urls.add(w["image"]["url"])
-            if w.get("distillery_image", {}) and w["distillery_image"].get("url"):
-                urls.add(w["distillery_image"]["url"])
+            img = w.get("image") or {}
+            if img.get("url"):
+                urls.add(img["url"])
+            dimg = w.get("distillery_image") or {}
+            if dimg.get("url"):
+                urls.add(dimg["url"])
     bad = []
     with cf.ThreadPoolExecutor(max_workers=4) as ex:
         futs = {ex.submit(check_url, u): u for u in urls}
