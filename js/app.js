@@ -678,12 +678,12 @@
         { key: 'type', label: '종류', allLabel: '전체 종류', options: items => optList(orderedUnique(items, 'type', BEER_TYPE_ORDER)), match: (i, v) => i.type === v, chip: v => v },
         { key: 'country', label: '산지', allLabel: '전체 산지', options: items => optList(orderedUnique(items, 'country', BEER_COUNTRY_ORDER)), match: (i, v) => i.country === v, chip: v => v },
         { key: 'abv', label: '도수', allLabel: '도수 무관', options: () => [
-            { value: '', label: '도수 무관' }, { value: 'low', label: '4.5% 이하' }, { value: 'mid', label: '4.5~6%' },
+            { value: 'low', label: '4.5% 이하' }, { value: 'mid', label: '4.5~6%' },
             { value: 'high', label: '6~8%' }, { value: 'strong', label: '8% 이상' }
           ], match: (i, v) => v === 'low' ? i.abv <= 4.5 : v === 'mid' ? (i.abv > 4.5 && i.abv < 6) : v === 'high' ? (i.abv >= 6 && i.abv < 8) : i.abv >= 8,
           chip: v => '도수: ' + ({ low: '4.5% 이하', mid: '4.5~6%', high: '6~8%', strong: '8% 이상' }[v] || v) },
         { key: 'ibu', label: 'IBU', allLabel: 'IBU 무관', options: () => [
-            { value: '', label: 'IBU 무관' }, { value: 'low', label: '20 이하 (순함)' }, { value: 'mid', label: '21~40' },
+            { value: 'low', label: '20 이하 (순함)' }, { value: 'mid', label: '21~40' },
             { value: 'high', label: '41~60' }, { value: 'very', label: '61 이상 (쌉싸름)' }
           ], match: (i, v) => v === 'low' ? i.ibu <= 20 : v === 'mid' ? (i.ibu > 20 && i.ibu <= 40) : v === 'high' ? (i.ibu > 40 && i.ibu <= 60) : i.ibu > 60,
           chip: v => 'IBU: ' + ({ low: '20 이하', mid: '21~40', high: '41~60', very: '61 이상' }[v] || v) },
@@ -1159,12 +1159,12 @@
         { key: 'type', label: '등급', allLabel: '전체 등급', options: items => optList(orderedUnique(items, 'type', SAKE_TYPE_ORDER)), match: (i, v) => i.type === v, chip: v => v },
         { key: 'region', label: '산지', allLabel: '전체 산지', options: items => optList(orderedUnique(items, 'region', SAKE_REGION_ORDER)), match: (i, v) => i.region === v, chip: v => v },
         { key: 'seimaibuai', label: '정미보합률', allLabel: '정미보합률 무관', options: () => [
-            { value: '', label: '정미보합률 무관' }, { value: '50', label: '50% 이하 (다이긴조급)' }, { value: '60', label: '51~60%' },
+            { value: '50', label: '50% 이하 (다이긴조급)' }, { value: '60', label: '51~60%' },
             { value: '70', label: '61~70%' }, { value: '71', label: '71% 이상' }
           ], match: (i, v) => v === '50' ? i.seimaibuai <= 50 : v === '60' ? (i.seimaibuai > 50 && i.seimaibuai <= 60) : v === '70' ? (i.seimaibuai > 60 && i.seimaibuai <= 70) : i.seimaibuai >= 71,
           chip: v => '정미보합률 ' + ({ 50: '50% 이하', 60: '51~60%', 70: '61~70%', 71: '71% 이상' }[v] || v) },
         { key: 'nihonshu', label: '일본주도', allLabel: '일본주도 무관', options: () => [
-            { value: '', label: '일본주도 무관' }, { value: 'dry', label: '드라이 (-)' }, { value: 'medium', label: '보통 (0~+4)' }, { value: 'sweet', label: '단맛 (+5~)' }
+            { value: 'dry', label: '드라이 (-)' }, { value: 'medium', label: '보통 (0~+4)' }, { value: 'sweet', label: '단맛 (+5~)' }
           ], match: (i, v) => v === 'dry' ? i.nihonshu_do <= -1 : v === 'medium' ? (i.nihonshu_do >= 0 && i.nihonshu_do <= 4) : i.nihonshu_do >= 5,
           chip: v => '일본주도 ' + ({ dry: '드라이', medium: '보통', sweet: '단맛' }[v] || v) },
         { key: 'price', label: '가격대', allLabel: '전체 가격대', options: items => optList(sortedBands(items)), match: (i, v) => i.price_krw_band === v, chip: v => '가격: ' + v }
@@ -2143,7 +2143,7 @@
       const list = cat.items.filter(it => cat.regionMatch(it, g.key));
       if (!list.length) return '';
       const avg = cat.axes.map(a => Math.round(list.reduce((s, w) => s + w.flavor[a.key], 0) / list.length));
-      const bars = cat.axes.map((a, i) => '<div class="fm-row"><span>' + esc(a.short) + '</span><span class="fm-bar"><i style="width:' + avg[i] + '%"></i></span></div>').join('');
+      const bars = cat.axes.map((a, i) => '<div class="fm-row"><span>' + esc(cat.id === 'whisky' ? a.label : (a.short || a.label)) + '</span><span class="fm-bar"><i style="width:' + avg[i] + '%"></i></span></div>').join('');
       return '<button type="button" class="region-card" data-region="' + esc(g.key) + '">' +
         '<span class="region-top"><span><span class="region-name">' + esc(g.key) + '</span><br><span class="region-en">' + esc(g.en) + '</span></span><span class="region-count">' + list.length + '종</span></span>' +
         '<span class="region-desc">' + esc(g.desc) + '</span>' +
